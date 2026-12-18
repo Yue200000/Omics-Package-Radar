@@ -1,0 +1,134 @@
+# Omics Package Radar
+
+**An installable, agent-compatible R environment manager for omics and biomedical research.**
+
+Omics Package Radar locates R installations, builds isolated R package libraries, checks software updates, discovers new packages and papers, and schedules recurring maintenance on the user's own computer. It works as a standalone command-line utility and as an Agent Skill for compatible assistants.
+
+## Features
+- R runtime inventory: executable path, version, R_HOME, platform, system and user library paths; explicit runtime selection.
+- R runtime release check against official CRAN. Explicit OS-package-manager installation/upgrade, where supported.
+- 498 initial candidate R packages across 17 domains, including proteomics and Olink, transcriptomics, metabolomics, spatial and single-cell, genomics, multi-omics, biostatistics and machine learning.
+- Profiles: minimal `starter`, `core`, category-based, and `all` (curated candidates and official CRAN Omics Task View).
+- CRAN/Bioconductor-compatible installation, per-generation package-version manifest and namespace health check, guarded promotion, rollback and R-minor-version migration.
+- Weekly updates of **catalog and already-installed packages**, plus R release checks and GitHub/Europe PMC surveillance.
+- Agent Skills-compatible `SKILL.md`, no LLM API key required for the CLI.
+
+## Supported environments
+| OS | R installation helper | Scheduler |
+|---|---|---|
+| Windows 10/11 with supported R builds | winget, or the official CRAN R installer | Task Scheduler |
+| macOS with supported R builds | Homebrew, or official CRAN framework installer | LaunchAgent |
+| Linux with supported R builds | apt/dnf, or official distro/CRAN instructions | user systemd timer or cron |
+
+You need Python 3.9+, network access to package repositories, and a supported R/Bioconductor release. A package may require a compiler, system library, vendor software, license or administrator permissions. No installer can guarantee that every R package runs on every OS/architecture or obsolete R version. Omics Package Radar detects and reports unmet prerequisites rather than silently marking setup successful.
+
+## Install
+
+1. Clone the [public repository](https://github.com/Yue200000/Omics-Package-Radar) or download its source archive, extract it, and keep the extracted files together.
+
+   ```bash
+   git clone https://github.com/Yue200000/Omics-Package-Radar.git
+   cd Omics-Package-Radar
+   ```
+2. **Windows:** double-click `install.cmd`, or run `powershell -NoProfile -File .\install.ps1`.
+3. **macOS/Linux:** open a terminal in the extracted folder and run `sh install.sh`.
+4. The installer locates R. If R is missing and a supported package manager is detected, it asks before installing system-level R. Otherwise it points you to [official CRAN downloads](https://cran.r-project.org/). Windows setup can prompt to install Python using winget if needed.
+5. The installer copies a local runner into `~/.omics-package-radar/runtime`, registers a skill under `~/.agents/skills/omics-package-radar` (and detects Claude Code's directory if present), refreshes the official directory, builds the starter R package library and enables the weekly job. It reports **ready only after the final checks succeed**.
+
+For a specific profile, non-default scheduler, custom state or another agent:
+
+```bash
+python scripts/bootstrap.py --profile proteomics --agent both --day Monday --hour 8
+python scripts/bootstrap.py --profile all
+python scripts/bootstrap.py --rscript "/absolute/path/to/Rscript" --agent none
+python scripts/bootstrap.py --no-schedule
+```
+
+The `all` profile can take many hours and substantial disk space. A failed stage leaves the previous library intact; unresolved or unavailable packages are listed. Start with `starter`, then install relevant domain profiles. `--no-packages` and `--no-schedule` intentionally disable those steps; they do not prove those capabilities are ready.
+
+### Activate R packages in RStudio
+
+```r
+source("~/.omics-package-radar/activate.R")
+.libPaths()
+```
+
+On Windows, R’s home directory can differ from Python’s user home. Use the exact absolute activation path printed by the installer if this example does not resolve. Check the RStudio interpreter using `R.home()`, `R.version.string` and `.libPaths()`. This adds the tested library ahead of existing libraries without changing your project. To lock a manuscript analysis, create a project-local `renv` environment and record a lockfile; do not rely on an automatically updated library for reproducibility.
+
+## CLI reference
+
+From the repository folder (or use `~/.omics-package-radar/runtime/scripts/manage.py` after installation):
+
+```bash
+python scripts/manage.py doctor
+python scripts/manage.py r-info
+python scripts/manage.py r-update
+python scripts/manage.py list
+python scripts/manage.py catalog
+python scripts/manage.py plan --profile proteomics
+python scripts/manage.py install --profile proteomics,biomarker_ml
+python scripts/manage.py install --profile none --package OlinkAnalyze
+python scripts/manage.py check
+python scripts/manage.py update
+python scripts/manage.py rollback
+python scripts/manage.py weekly --apply-updates
+python scripts/manage.py schedule
+python scripts/manage.py schedule-status
+python scripts/manage.py schedule-test
+python scripts/manage.py unschedule
+```
+
+Use a global option before the command to choose a different state or Rscript:
+
+```bash
+python scripts/manage.py --rscript "/path/to/Rscript" r-select
+python scripts/manage.py --state "/path/to/my-state" doctor
+```
+
+### R version updates and migration
+
+`r-info` prints all detected Rscript paths, versions, R_HOME and library paths. `r-update` checks the newest stable official R release; a distro package manager may lag behind it. The weekly task also performs this check. **R itself is not upgraded unattended**, because upgrading an interpreter can invalidate Bioconductor releases and compiled packages.
+
+An explicit command previews or applies an OS-level change:
+```bash
+python scripts/manage.py r-install --manager winget --apply
+python scripts/manage.py r-update --manager winget --apply
+# macOS: --manager brew; Linux: --manager apt or dnf
+```
+
+Use only the manager that actually owns the selected R installation. Manual CRAN installation may be preferable when keeping several R versions. After upgrading, re-run `r-info`. If R's minor version changed, rebuild the previous package list:
+```bash
+python scripts/manage.py --rscript "/path/to/new/Rscript" migrate
+```
+Migration installs into a new R-version-specific library. It does not copy compiled binaries across R minor versions. The old library is retained; OS package managers might remove/replace the old R executable, so its availability is not guaranteed. Unavailable packages block migration unless the user deliberately allows partial migration after reviewing the report.
+
+## Weekly maintenance
+
+Default: **Monday at 08:00, local computer time**. The user-scoped job survives closing the original terminal. The computer must be running and connected; missed runs depend on the OS scheduler's behavior.
+
+1. Refresh official CRAN/Bioconductor indexes and the Omics Task View.
+2. Find recently updated R repositories and relevant recent papers through GitHub and Europe PMC metadata.
+3. Record new registry items, release changes and candidate research leads. Inspect up to 30 unreviewed GitHub DESCRIPTION files per run as metadata only.
+4. Check R's latest stable release.
+5. If primary official metadata refresh succeeded, clone the existing managed package library, install compatible updates, test namespaces, preserve a manifest and atomically promote only a passing generation.
+6. Retain the previous generation for rollback. New GitHub-only or literature-derived packages require review and explicit installation; they are never executed merely because they were discovered.
+
+Use `schedule --discover-only` for directory updates without package changes. `schedule-status` verifies the actual registration. Run `schedule-test` to create a temporary native timed task that writes a harmless local marker, verifies a real trigger and removes itself; it does not change the weekly job. Remove the job with `unschedule`. The current state contains scheduler configuration and reports. On Windows and systemd, also inspect native scheduler logs; macOS/cron output is written to weekly.log.
+
+## Evidence, outputs and security
+
+- `references/catalog-seed.csv`: curated starter candidate directory; not an installation-certified catalog.
+- `catalog.csv`, `catalog-refresh.json`, `research-leads.json`: refreshed index and sources.
+- `r-release.json`, `r-selected.json`, `doctor.json`, `weekly-last-run.json`: runtime/update reports.
+- `libraries/R-X.Y/<generation>`, `current-library.txt`, `promoted.json`, `reports/`: managed library, versions, checks and history.
+- `references/sources.md`: official registries and research anchors.
+
+Only package-search metadata is sent to discovery services. Do not put clinical data in installation commands. A local GitHub token is optional for API limits and is never printed. Official repositories are preferred; arbitrary code from recently discovered repositories or articles is not automatically executed. No automatic self-replacement of this installer or OS-level R runtime.
+
+## Validation
+
+Run `python scripts/test_smoke.py` for offline tests. GitHub Actions is configured to run Python tests on Windows, macOS and Linux, install R, and exercise an actual starter CRAN/Bioconductor installation and health check, and run a real one-shot native scheduler test. See the [CI runs](https://github.com/Yue200000/Omics-Package-Radar/actions). These workflows must run successfully in the published repository before claiming cross-platform verification; they are not a guarantee of all 498 candidate packages. See [operations.md](references/operations.md) for troubleshooting.
+
+## License
+
+MIT for Omics Package Radar's original source code. R and each third-party package retain their own licenses and terms. Omics Package Radar does not redistribute R or third-party package binaries.
