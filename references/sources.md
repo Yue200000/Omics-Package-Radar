@@ -9,7 +9,7 @@
 - BiocManager: https://bioconductor.org/install/ — resolve the Bioconductor release compatible with the user's R version. Latest discovery metadata may differ from the locally installable release.
 
 ## GitHub collections and targeted upstream sources
-- GPTomics/bioSkills: https://github.com/GPTomics/bioSkills — broad technical workflows, package references and tool choices.
+- GPTomics/bioSkills: https://github.com/GPTomics/bioSkills — broad technical workflows, package references and tool choices. See `bioskills-benchmark.csv` for the targeted 73-name package cross-check and upstream evidence.
 - ClawBio: https://github.com/ClawBio/ClawBio — reproducible execution, dependencies, tests.
 - K-Dense-AI/scientific-agent-skills: https://github.com/K-Dense-AI/scientific-agent-skills — scientific package-specific guidance.
 - Olink-Proteomics/OlinkRPackage: https://github.com/Olink-Proteomics/OlinkRPackage — Olink NPX workflow; prefer CRAN OlinkAnalyze and OlinkAnalyzeVignettes.

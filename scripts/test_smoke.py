@@ -45,7 +45,7 @@ class Smoke(unittest.TestCase):
    self.assertEqual(rows["FixtureOmics"]["status"],"github_candidate")
  def test_catalog_seed(self):
   rows=manage.seed_rows()
-  self.assertEqual(len(rows),498)
+  self.assertEqual(len(rows),534)
   self.assertEqual(len({r["package"] for r in rows}),len(rows))
   self.assertTrue(all(discover.PKG_RE.fullmatch(r["package"]) for r in rows))
   selected=manage.select(Path("/nonexistent"),"proteomics")
