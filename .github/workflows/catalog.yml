@@ -1,25 +1,53 @@
-name: Weekly catalog discovery audit
+name: Weekly public catalog discovery
 on:
+  push:
+    paths:
+      - '.github/workflows/catalog.yml'
+      - 'scripts/discover.py'
+      - 'references/catalog-seed.csv'
   schedule:
     - cron: "0 7 * * 1"
   workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: public-catalog
+  cancel-in-progress: false
 jobs:
   discover:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Restore previous public catalog
+        run: |
+          mkdir -p test-state
+          if test -d catalog/current; then cp catalog/current/*.csv catalog/current/*.json test-state/; fi
       - name: Refresh public research metadata
-        run: python scripts/manage.py --state test-state catalog
+        run: python scripts/manage.py --state test-state catalog --days 7
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Prepare public catalog snapshot
+        run: python scripts/public_snapshot.py test-state catalog/current
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: public-catalog
           path: |
             test-state/catalog.csv
+            test-state/registry.csv
             test-state/catalog-refresh.json
             test-state/research-leads.json
+      - name: Publish latest successful snapshot
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog/current
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh weekly public package catalog"
+          git pull --rebase origin main
+          git push origin HEAD:main

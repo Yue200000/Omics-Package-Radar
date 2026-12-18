@@ -7,10 +7,10 @@ Omics Package Radar locates R installations, builds isolated R package libraries
 ## Features
 - R runtime inventory: executable path, version, R_HOME, platform, system and user library paths; explicit runtime selection.
 - R runtime release check against official CRAN. Explicit OS-package-manager installation/upgrade, where supported.
-- 498 initial candidate R packages across 17 domains, including proteomics and Olink, transcriptomics, metabolomics, spatial and single-cell, genomics, multi-omics, biostatistics and machine learning.
+- 498 manually screened seed candidates across 17 domains, a dynamically expanded research catalog spanning complete Bioconductor indexes and 22 relevant CRAN Task Views, and a separate comprehensive official CRAN/Bioconductor registry, including proteomics and Olink, transcriptomics, metabolomics, spatial and single-cell, genomics, multi-omics, biostatistics and machine learning.
 - Profiles: minimal `starter`, `core`, category-based, and `all` (curated candidates and official CRAN Omics Task View).
 - CRAN/Bioconductor-compatible installation, per-generation package-version manifest and namespace health check, guarded promotion, rollback and R-minor-version migration.
-- Weekly updates of **catalog and already-installed packages**, plus R release checks and GitHub/Europe PMC surveillance.
+- Weekly updates of **the research catalog, full official registry and already-installed packages**, plus R release checks and GitHub/Europe PMC surveillance.
 - Agent Skills-compatible `SKILL.md`, no LLM API key required for the CLI.
 
 ## Supported environments
@@ -64,6 +64,8 @@ python scripts/manage.py doctor
 python scripts/manage.py r-info
 python scripts/manage.py r-update
 python scripts/manage.py list
+python scripts/manage.py list --query Olink
+python scripts/manage.py list --registry --query Seurat
 python scripts/manage.py catalog
 python scripts/manage.py plan --profile proteomics
 python scripts/manage.py install --profile proteomics,biomarker_ml
@@ -118,7 +120,9 @@ Use `schedule --discover-only` for directory updates without package changes. `s
 ## Evidence, outputs and security
 
 - `references/catalog-seed.csv`: curated starter candidate directory; not an installation-certified catalog.
-- `catalog.csv`, `catalog-refresh.json`, `research-leads.json`: refreshed index and sources.
+- `catalog.csv`: research-oriented candidates from the seed, all Bioconductor indexes, Omics and 21 related CRAN task views.
+- `registry.csv`: complete official registry entries including dependency metadata; unrelated CRAN packages are not counted as research recommendations.
+- `catalog-refresh.json`, `research-leads.json`: actual counts by source, update status and review leads. The [weekly public catalog workflow](https://github.com/Yue200000/Omics-Package-Radar/actions) publishes successful snapshots to `catalog/current/`.
 - `r-release.json`, `r-selected.json`, `doctor.json`, `weekly-last-run.json`: runtime/update reports.
 - `libraries/R-X.Y/<generation>`, `current-library.txt`, `promoted.json`, `reports/`: managed library, versions, checks and history.
 - `references/sources.md`: official registries and research anchors.
@@ -127,7 +131,7 @@ Only package-search metadata is sent to discovery services. Do not put clinical 
 
 ## Validation
 
-Run `python scripts/test_smoke.py` for offline tests. GitHub Actions is configured to run Python tests on Windows, macOS and Linux, install R, and exercise an actual starter CRAN/Bioconductor installation and health check, and run a real one-shot native scheduler test. See the [CI runs](https://github.com/Yue200000/Omics-Package-Radar/actions). These workflows must run successfully in the published repository before claiming cross-platform verification; they are not a guarantee of all 498 candidate packages. See [operations.md](references/operations.md) for troubleshooting.
+Run `python scripts/test_smoke.py` for offline tests. GitHub Actions is configured to run Python tests on Windows, macOS and Linux, install R, and exercise an actual starter CRAN/Bioconductor installation and health check, and run a real one-shot native scheduler test. See the [CI runs](https://github.com/Yue200000/Omics-Package-Radar/actions). These workflows must run successfully in the published repository before claiming cross-platform verification; they are not a guarantee of all 498 candidate packages. A separate workflow tests priority Olink, differential-expression and single-cell packages; installation/MD5 checks alone do not prove package loading. See [operations.md](references/operations.md) for troubleshooting.
 
 ## License
 

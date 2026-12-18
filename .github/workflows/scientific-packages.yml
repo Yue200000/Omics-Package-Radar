@@ -1,0 +1,44 @@
+name: Priority scientific package installation and load
+on:
+  push:
+    paths:
+      - '.github/workflows/scientific-packages.yml'
+      - 'scripts/manage.R'
+      - 'scripts/manage.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  priority:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            group: olink
+            args: --package OlinkAnalyze
+          - os: ubuntu-latest
+            group: differential
+            args: --package limma --package DESeq2 --package edgeR
+          - os: ubuntu-latest
+            group: single-cell
+            args: --package Seurat --package SingleCellExperiment --package scater --package scran
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: release
+      - name: Install priority package set
+        run: python scripts/manage.py --state test-priority install --profile none ${{ matrix.args }}
+      - name: Verify every requested package and its installed dependencies
+        run: python scripts/manage.py --state test-priority check ${{ matrix.args }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: priority-${{ matrix.group }}-${{ matrix.os }}
+          path: test-priority/reports/

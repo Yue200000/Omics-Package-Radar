@@ -3,6 +3,7 @@
 import argparse,csv,datetime as dt,gzip,json,os,re,sys,time,urllib.request,urllib.parse
 from pathlib import Path
 from html.parser import HTMLParser
+from concurrent.futures import ThreadPoolExecutor
 HERE=Path(__file__).resolve().parent
 SOURCES={
  "cran":"https://cran.r-project.org/src/contrib/PACKAGES.gz",
@@ -11,6 +12,13 @@ SOURCES={
  "bioc_experiment":"https://bioconductor.org/packages/release/data/experiment/src/contrib/PACKAGES.gz",
  "omics_taskview":"https://cran.r-project.org/web/views/Omics.html",
 }
+# Official curated task views for biomedical research and cross-cutting analyses.
+RELATED_VIEWS=("ChemPhys","ClinicalTrials","Cluster","CompositionalData","Epidemiology",
+ "ExperimentalDesign","GraphicalModels","MachineLearning","MedicalImaging","MetaAnalysis",
+ "MissingData","MixedModels","NetworkAnalysis","Phylogenetics","ReproducibleResearch",
+ "Robust","Spatial","Survival","Bayesian","CausalInference","HighPerformanceComputing")
+SOURCES.update({"taskview_"+name:"https://cran.r-project.org/web/views/"+name+".html" for name in RELATED_VIEWS})
+REGISTRY_FIELDS=["package","origin","version","depends","imports","linking_to","suggests","status","last_seen","url"]
 FIELDS=["package","categories","tier","origin","version","status","evidence","url","last_seen"]
 PKG_RE=re.compile(r"^[A-Za-z][A-Za-z0-9.]*$")
 def now(): return dt.datetime.now(dt.timezone.utc)
@@ -41,9 +49,11 @@ def dcf(s):
  out={}
  for block in re.split(r"\r?\n\s*\r?\n",s.strip()):
   d={}
+  last=None
   for l in block.splitlines():
    m=re.match(r"^([A-Za-z][A-Za-z0-9./_-]*):\s*(.*)$",l)
-   if m:d[m[1]]=m[2].strip()
+   if m:last=m[1];d[last]=m[2].strip()
+   elif last and l[:1].isspace():d[last]+=" "+l.strip()
   if PKG_RE.fullmatch(d.get("Package","")):out[d["Package"]]=d
  return out
 class Links(HTMLParser):
@@ -67,27 +77,52 @@ def refresh(state,fixture=None,days=7,skip_leads=False):
  stamp=now().date().isoformat()
  seed={r["package"]:r for r in csv_read(HERE.parent/"references/catalog-seed.csv")}
  old={r["package"]:r for r in csv_read(state/"catalog.csv")}
- catalog=dict(old); idx={}; errors={}; results={}; tv=set()
- for key,url in SOURCES.items():
+ catalog=dict(old); idx={}; errors={}; results={}; views={}
+ def load_source(item):
+  key,url=item
   try:
    content=fetch(url,fixture,key)
-   if key=="omics_taskview":
-    tv=taskview(content);results[key]=len(tv)
-    if not tv:raise ValueError("No packages parsed")
-   else:
-    idx[key]=dcf(content);results[key]=len(idx[key])
-    if not idx[key]:raise ValueError("No packages parsed")
-  except Exception as e: errors[key]=str(e)
- allpkgs=set(seed)|tv|set(old)
+   parsed=taskview(content) if key=="omics_taskview" or key.startswith("taskview_") else dcf(content)
+   if not parsed:raise ValueError("No packages parsed")
+   return key,parsed,None
+  except Exception as exc:return key,None,str(exc)
+ with ThreadPoolExecutor(max_workers=8) as pool:
+  for key,parsed,error in pool.map(load_source,SOURCES.items()):
+   if error:errors[key]=error;continue
+   results[key]=len(parsed)
+   if key=="omics_taskview" or key.startswith("taskview_"):views[key]=parsed
+   else:idx[key]=parsed
+ tv=views.get("omics_taskview",set())
+ related={}
+ for view,members in views.items():
+  if view=="omics_taskview":continue
+  for pkg in members:related.setdefault(pkg,set()).add(view.removeprefix("taskview_"))
+ # Keep a complete official registry distinct from the omics/research catalog.
+ # Deduplicate by (package, repository) and retain stale rows on source errors.
+ old_registry={(r["package"],r["origin"]):r for r in csv_read(state/"registry.csv")}
+ registry={}
+ for origin,source in idx.items():
+  for pkg,meta in source.items():
+   url=("https://cran.r-project.org/package="+pkg if origin=="cran" else
+     "https://bioconductor.org/packages/release/"+{"bioc_software":"bioc","bioc_annotation":"data/annotation","bioc_experiment":"data/experiment"}[origin]+"/html/"+pkg+".html")
+   registry[(pkg,origin)]=dict(package=pkg,origin=origin,version=meta.get("Version",""),
+    depends=meta.get("Depends",""),imports=meta.get("Imports",""),linking_to=meta.get("LinkingTo",""),
+    suggests=meta.get("Suggests",""),status="official_index",last_seen=stamp,url=url)
+ for key,r in old_registry.items():
+  if key not in registry:
+   registry[key]=dict(r,status="not_in_current_index" if key[1] in idx else "stale_index")
+ write_csv(state/"registry.csv",sorted(registry.values(),key=lambda r:(r["package"].lower(),r["origin"])),REGISTRY_FIELDS)
+ allpkgs=set(seed)|tv|set(related)|set(old)
  for key in ["bioc_software","bioc_annotation","bioc_experiment"]:
   allpkgs|=set(idx.get(key,{}))
  for p in sorted(allpkgs,key=str.lower):
   s=seed.get(p,{})
   prev=old.get(p,{})
   cat=s.get("categories","") or prev.get("categories","")
-  tier=s.get("tier","") or ("taskview" if p in tv else prev.get("tier","discovery"))
+  tier=s.get("tier","") or ("taskview" if p in tv else "related_taskview" if p in related else prev.get("tier","discovery"))
   evidence=set(filter(None,[s.get("evidence",""),*prev.get("evidence","").split(";")]))
   if p in tv:evidence.add("CRAN_Omics_Task_View")
+  evidence.update("CRAN_Task_View_"+v for v in related.get(p,()))
   found=[]
   for key,source in idx.items():
    if p in source:found.append((key,source[p]))
@@ -95,7 +130,7 @@ def refresh(state,fixture=None,days=7,skip_leads=False):
    # Prefer Bioconductor repository for its own package; CRAN only if absent.
    found.sort(key=lambda v:v[0]=="cran")
    origin,meta=found[0];evidence.add(origin)
-   if not cat:cat="bioconductor_catalog" if origin.startswith("bioc") else "omics_taskview"
+   if not cat:cat="bioconductor_catalog" if origin.startswith("bioc") else "omics_taskview" if p in tv else ";".join("taskview_"+v for v in sorted(related.get(p,()))) or "research_catalog"
    url=("https://cran.r-project.org/package="+p if origin=="cran" else
      "https://bioconductor.org/packages/release/"+{"bioc_software":"bioc","bioc_annotation":"data/annotation","bioc_experiment":"data/experiment"}[origin]+"/html/"+p+".html")
    catalog[p]=dict(package=p,categories=cat,tier=tier,origin=origin,version=meta.get("Version",""),
@@ -119,7 +154,7 @@ def refresh(state,fixture=None,days=7,skip_leads=False):
   except (ValueError,KeyError):pass
  since=(now().date()-dt.timedelta(days=days)).isoformat()
  if not skip_leads:
-  queries=["omics","proteomics","transcriptomics","metabolomics","single-cell","spatial-transcriptomics","biomarker","multiomics"]
+  queries=["omics","proteomics","transcriptomics","metabolomics","single-cell","spatial-transcriptomics","biomarker","multiomics","lipidomics","epigenomics","genomics","mass-spectrometry","metagenomics","glycomics","immunopeptidomics","bioinformatics","Olink","phosphoproteomics"]
   for q in queries:
    key="github_"+q
    try:
@@ -178,7 +213,14 @@ def refresh(state,fixture=None,days=7,skip_leads=False):
  write_csv(state/"catalog.csv",current)
  atomic_text(oldlead,json.dumps(sorted(leads.values(),key=lambda x:x["id"]),ensure_ascii=False,indent=2))
  changes=[dict(package=p,event=("new" if p not in old else "changed"),old_version=old.get(p,{}).get("version"),new_version=r.get("version"),status=r.get("status")) for p,r in catalog.items() if p not in old or any(r.get(f)!=old[p].get(f) for f in ("version","status","origin"))]
- report={"date":stamp,"source_counts":results,"source_errors":errors,"catalog_count":len(current),"official_count":sum(r["status"]=="official_index" for r in current),"seed_count":len(seed),"review_leads":len(leads),"changes":changes}
+ report={"date":stamp,"source_counts":results,"source_errors":errors,"catalog_count":len(current),
+  "official_count":sum(r["status"]=="official_index" for r in current),"seed_count":len(seed),
+  "registry_unique_current":len({r["package"] for r in registry.values() if r["status"]=="official_index"}),
+  "registry_records_current":sum(r["status"]=="official_index" for r in registry.values()),
+  "registry_records_total":len(registry),"omics_taskview_count":len(tv),
+  "related_taskview_unique_count":len(related),"related_taskviews_success":sum(k.startswith("taskview_") for k in views),
+  "github_candidate_count":sum(r["status"]=="github_candidate" for r in current),
+  "review_leads":len(leads),"changes":changes}
  atomic_text(state/"catalog-refresh.json",json.dumps(report,indent=2,ensure_ascii=False))
  print(json.dumps({k:v for k,v in report.items() if k!="changes"},ensure_ascii=False,indent=2))
  return 0 if all(k in results and results[k]>0 for k in ("cran","bioc_software","omics_taskview")) else 2

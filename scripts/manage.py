@@ -156,18 +156,27 @@ def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument("--state",type=Path,default=DEFAULT);p.add_argument("--rscript");sp=p.add_subparsers(dest="command",required=True)
  for c in ("plan","install","update","check","migrate"):
   s=sp.add_parser(c);s.add_argument("--profile",default="starter" if c in ("plan","install") else "none");s.add_argument("--package",action="append",default=[]);s.add_argument("--allow-partial",action="store_true")
- s=sp.add_parser("catalog");s.add_argument("--fixture-dir",type=Path);s.add_argument("--skip-leads",action="store_true")
+ s=sp.add_parser("catalog");s.add_argument("--fixture-dir",type=Path);s.add_argument("--skip-leads",action="store_true");s.add_argument("--days",type=int,default=7)
  s=sp.add_parser("weekly");s.add_argument("--apply-updates",action="store_true");s.add_argument("--fixture-dir",type=Path)
  s=sp.add_parser("schedule");s.add_argument("--day",choices=scheduler.DAYS,default="Monday");s.add_argument("--hour",type=int,choices=range(24),default=8);s.add_argument("--discover-only",action="store_true")
  s=sp.add_parser("schedule-test");s.add_argument("--timeout",type=int,default=150)
  s=sp.add_parser("doctor");s.add_argument("--require-library",action="store_true");s.add_argument("--require-schedule",action="store_true")
  for c in ("r-install","r-update"):
   s=sp.add_parser(c);s.add_argument("--manager",choices=["winget","brew","apt","dnf"]);s.add_argument("--apply",action="store_true")
- for c in ("list","r-info","r-select","schedule-status","unschedule","rollback"):sp.add_parser(c)
+ for c in ("r-info","r-select","schedule-status","unschedule","rollback"):sp.add_parser(c)
+ s=sp.add_parser("list");s.add_argument("--query");s.add_argument("--registry",action="store_true")
  a=p.parse_args();state=a.state.expanduser().resolve();state.mkdir(parents=True,exist_ok=True)
- if a.command=="catalog":return discover.refresh(state,a.fixture_dir,7,a.skip_leads)
+ if a.command=="catalog":return discover.refresh(state,a.fixture_dir,a.days,a.skip_leads)
  if a.command=="list":
-  rows=discover.csv_read(state/"catalog.csv") or seed_rows();print("Catalog entries:",len(rows),"Active library:",active(state) or "not initialized");print("Profiles: starter, core, all, none, "+", ".join(sorted({c for r in seed_rows() for c in r["categories"].split(";")})));return 0
+  rows=discover.csv_read(state/"catalog.csv") or seed_rows()
+  registry=discover.csv_read(state/"registry.csv")
+  print("Research catalog:",len(rows),"Full registry unique current names:",len({r["package"] for r in registry if r["status"]=="official_index"}),"Active library:",active(state) or "not initialized")
+  if a.query:
+   q=a.query.casefold()
+   matches=[r for r in (registry if a.registry else rows) if q in r["package"].casefold() or q in r.get("categories","").casefold()]
+   print(json.dumps(matches,indent=2,ensure_ascii=False))
+  else:print("Profiles: starter, core, all, none, "+", ".join(sorted({c for r in seed_rows() for c in r["categories"].split(";")})))
+  return 0
  if a.command=="r-info":
   data={"installed":runtime.inventory(a.rscript)}
   try:data["selected"]=runtime.choose(state,a.rscript)

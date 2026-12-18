@@ -10,11 +10,12 @@ class Smoke(unittest.TestCase):
   with tempfile.TemporaryDirectory() as t:
    root=Path(t);f=root/"fixture";f.mkdir();state=root/"state"
    sources={
-    "cran":"Package: OlinkAnalyze\nVersion: 5.1.0\n\nPackage: NewOmics\nVersion: 1.0.0\n",
+    "cran":"Package: OlinkAnalyze\nVersion: 5.1.0\n\nPackage: NewOmics\nVersion: 1.0.0\n\nPackage: SupportPkg\nVersion: 1.2\nImports: stats,\n utils\n\nPackage: UnrelatedPkg\nVersion: 1.0\n",
     "bioc_software":"Package: limma\nVersion: 3.64.1\n\nPackage: NewBioc\nVersion: 1.0\n",
     "bioc_annotation":"Package: org.Hs.eg.db\nVersion: 3.21\n",
     "bioc_experiment":"Package: DemoData\nVersion: 1.2\n",
     "omics_taskview":'<a href="https://CRAN.R-project.org/package=NewOmics">NewOmics</a>',
+    "taskview_MachineLearning":'<a href="https://CRAN.R-project.org/package=SupportPkg">SupportPkg</a>',
     "europepmc":json.dumps({"resultList":{"result":[{"id":"123","doi":"10.1234/fixture","title":"NewOmics: A fixture R package"}]}})
    }
    for key in ["omics","proteomics","transcriptomics","metabolomics","single-cell","spatial-transcriptomics","biomarker","multiomics"]:
@@ -24,6 +25,12 @@ class Smoke(unittest.TestCase):
    self.assertEqual(discover.refresh(state,f),0)
    rows={r["package"]:r for r in discover.csv_read(state/"catalog.csv")}
    self.assertEqual(rows["OlinkAnalyze"]["origin"],"cran")
+   self.assertEqual(rows["SupportPkg"]["tier"],"related_taskview")
+   self.assertNotIn("UnrelatedPkg",rows)
+   registry={r["package"]:r for r in discover.csv_read(state/"registry.csv")}
+   self.assertEqual(registry["SupportPkg"]["imports"],"stats, utils")
+   self.assertIn("UnrelatedPkg",registry)
+   self.assertNotIn("SupportPkg",manage.select(state,"all"))
    self.assertEqual(rows["NewOmics"]["tier"],"taskview")
    self.assertEqual(rows["NewBioc"]["status"],"official_index")
    self.assertEqual(rows["FixtureOmics"]["status"],"github_candidate")
