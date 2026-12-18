@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "source_counts": {
-    "cran": 26109,
+    "cran": 26110,
     "bioc_software": 2488,
     "bioc_annotation": 929,
     "bioc_experiment": 436,
@@ -30,7 +30,7 @@
     "github_omics": 50,
     "github_proteomics": 50,
     "github_transcriptomics": 50,
-    "github_metabolomics": 29,
+    "github_metabolomics": 30,
     "github_single-cell": 50,
     "github_spatial-transcriptomics": 27,
     "github_biomarker": 44,
@@ -38,7 +38,7 @@
     "github_lipidomics": 7,
     "github_epigenomics": 9,
     "github_genomics": 50,
-    "github_mass-spectrometry": 24,
+    "github_mass-spectrometry": 26,
     "github_metagenomics": 22,
     "github_glycomics": 8,
     "github_immunopeptidomics": 1,
@@ -48,15 +48,15 @@
     "europepmc": 100
   },
   "source_errors": {},
-  "catalog_count": 6691,
-  "official_count": 6559,
-  "seed_count": 498,
-  "registry_unique_current": 29962,
-  "registry_records_current": 29962,
-  "registry_records_total": 29962,
+  "catalog_count": 6724,
+  "official_count": 6571,
+  "seed_count": 534,
+  "registry_unique_current": 29963,
+  "registry_records_current": 29963,
+  "registry_records_total": 29963,
   "omics_taskview_count": 222,
   "related_taskview_unique_count": 2468,
   "related_taskviews_success": 21,
-  "github_candidate_count": 15,
-  "review_leads": 501
+  "github_candidate_count": 27,
+  "review_leads": 505
 }

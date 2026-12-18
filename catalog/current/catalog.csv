@@ -126,7 +126,7 @@ alabaster.spatial,bioconductor_catalog,discovery,bioc_software,1.14.0,official_i
 alabaster.string,bioconductor_catalog,discovery,bioc_software,1.14.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/alabaster.string.html,2026-12-18
 alabaster.treese,bioconductor_catalog,discovery,bioc_software,1.0.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/alabaster.treese.html,2026-12-18
 alabaster.vcf,bioconductor_catalog,discovery,bioc_software,1.14.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/alabaster.vcf.html,2026-12-18
-alakazam,omics_taskview,taskview,cran,1.6.0,official_index,CRAN_Omics_Task_View;cran,https://cran.r-project.org/package=alakazam,2026-12-18
+alakazam,single_cell;genomics_variants,extended,cran,1.6.0,official_index,CRAN_Omics_Task_View;cran;curated_seed;GPTomics_bioSkills_primary_tools,https://cran.r-project.org/package=alakazam,2026-12-18
 albatross,taskview_ChemPhys,related_taskview,cran,0.3-9,official_index,CRAN_Task_View_ChemPhys;cran,https://cran.r-project.org/package=albatross,2026-12-18
 ALDEx2,microbiome,extended,bioc_software,1.46.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/ALDEx2.html,2026-12-18
 alevinQC,bioconductor_catalog,discovery,bioc_software,1.30.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/alevinQC.html,2026-12-18
@@ -159,6 +159,7 @@ AmpAffyExample,bioconductor_catalog,discovery,bioc_experiment,1.54.0,official_in
 ampir,omics_taskview,taskview,cran,1.1.0,official_index,CRAN_Omics_Task_View;cran,https://cran.r-project.org/package=ampir,2026-12-18
 amplican,bioconductor_catalog,discovery,bioc_software,1.36.2,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/amplican.html,2026-12-18
 AMR,taskview_Epidemiology,related_taskview,cran,3.1.1,official_index,CRAN_Task_View_Epidemiology;cran,https://cran.r-project.org/package=AMR,2026-12-18
+AMRgen,github_discovery,discovery,github,0.1.0.9000,github_candidate,github_description;review_required,https://github.com/AMRverse/AMRgen,2026-12-18
 AnalyzeFMRI,taskview_ChemPhys;taskview_MedicalImaging,related_taskview,cran,1.1-26,official_index,CRAN_Task_View_ChemPhys;CRAN_Task_View_MedicalImaging;cran,https://cran.r-project.org/package=AnalyzeFMRI,2026-12-18
 anansi,bioconductor_catalog,discovery,bioc_software,1.3.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/anansi.html,2026-12-18
 Anaquin,bioconductor_catalog,discovery,bioc_software,2.38.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/Anaquin.html,2026-12-18
@@ -203,7 +204,7 @@ apbCatalogR,bioconductor_catalog,discovery,bioc_software,1.0.0,official_index,bi
 apcluster,taskview_Cluster,related_taskview,cran,1.4.14,official_index,CRAN_Task_View_Cluster;cran,https://cran.r-project.org/package=apcluster,2026-12-18
 apComplex,bioconductor_catalog,discovery,bioc_software,2.80.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/apComplex.html,2026-12-18
 ape,taskview_Phylogenetics,related_taskview,cran,5.8-1,official_index,CRAN_Task_View_Phylogenetics;cran,https://cran.r-project.org/package=ape,2026-12-18
-apeglm,bioconductor_catalog,discovery,bioc_software,1.36.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/apeglm.html,2026-12-18
+apeglm,bulk_transcriptomics,extended,bioc_software,1.36.0,official_index,bioc_software;curated_seed;GPTomics_bioSkills_primary_tools,https://bioconductor.org/packages/release/bioc/html/apeglm.html,2026-12-18
 apex,taskview_Phylogenetics,related_taskview,cran,1.0.7,official_index,CRAN_Task_View_Phylogenetics;cran,https://cran.r-project.org/package=apex,2026-12-18
 APFr,taskview_Bayesian,related_taskview,cran,1.0.2,official_index,CRAN_Task_View_Bayesian;cran,https://cran.r-project.org/package=APFr,2026-12-18
 aphid,taskview_Phylogenetics,related_taskview,cran,1.3.6,official_index,CRAN_Task_View_Phylogenetics;cran,https://cran.r-project.org/package=aphid,2026-12-18
@@ -242,7 +243,7 @@ asd,taskview_ClinicalTrials;taskview_ExperimentalDesign,related_taskview,cran,2.
 ASEB,bioconductor_catalog,discovery,bioc_software,1.58.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ASEB.html,2026-12-18
 ASGSCA,bioconductor_catalog,discovery,bioc_software,1.48.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ASGSCA.html,2026-12-18
 AshkenazimSonChr21,bioconductor_catalog,discovery,bioc_experiment,1.44.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/AshkenazimSonChr21.html,2026-12-18
-ashr,taskview_Bayesian,related_taskview,cran,2.2-63,official_index,CRAN_Task_View_Bayesian;cran,https://cran.r-project.org/package=ashr,2026-12-18
+ashr,clinical_statistics,extended,cran,2.2-63,official_index,CRAN_Task_View_Bayesian;cran;curated_seed;GPTomics_bioSkills_primary_tools,https://cran.r-project.org/package=ashr,2026-12-18
 ASICS,bioconductor_catalog,discovery,bioc_software,2.30.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ASICS.html,2026-12-18
 ASICSdata,bioconductor_catalog,discovery,bioc_experiment,1.34.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/ASICSdata.html,2026-12-18
 asnipe,taskview_NetworkAnalysis,related_taskview,cran,1.1.17,official_index,CRAN_Task_View_NetworkAnalysis;cran,https://cran.r-project.org/package=asnipe,2026-12-18
@@ -814,7 +815,7 @@ canine2cdf,bioconductor_catalog,discovery,bioc_annotation,2.18.0,official_index,
 canine2probe,bioconductor_catalog,discovery,bioc_annotation,2.18.0,official_index,bioc_annotation,https://bioconductor.org/packages/release/data/annotation/html/canine2probe.html,2026-12-18
 caninecdf,bioconductor_catalog,discovery,bioc_annotation,2.18.0,official_index,bioc_annotation,https://bioconductor.org/packages/release/data/annotation/html/caninecdf.html,2026-12-18
 canineprobe,bioconductor_catalog,discovery,bioc_annotation,2.18.0,official_index,bioc_annotation,https://bioconductor.org/packages/release/data/annotation/html/canineprobe.html,2026-12-18
-canvasXpress,github_discovery,discovery,github,1.76.0,github_candidate,github_description;review_required,https://github.com/neuhausi/canvasXpress,2026-12-18
+canvasXpress,github_discovery,discovery,cran,1.76.0,official_index,cran;github_description;review_required,https://cran.r-project.org/package=canvasXpress,2026-12-18
 CanvasXpressBio,bioconductor_catalog,discovery,bioc_software,1.0.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/CanvasXpressBio.html,2026-12-18
 caper,taskview_Phylogenetics,related_taskview,cran,1.0.4,official_index,CRAN_Task_View_Phylogenetics;cran,https://cran.r-project.org/package=caper,2026-12-18
 car,taskview_MixedModels,related_taskview,cran,3.1-5,official_index,CRAN_Task_View_MixedModels;cran,https://cran.r-project.org/package=car,2026-12-18
@@ -834,13 +835,14 @@ carnation,bioconductor_catalog,discovery,bioc_software,1.2.0,official_index,bioc
 CARNIVAL,bioconductor_catalog,discovery,bioc_software,2.24.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/CARNIVAL.html,2026-12-18
 cartogram,taskview_Spatial,related_taskview,cran,0.3.0,official_index,CRAN_Task_View_Spatial;cran,https://cran.r-project.org/package=cartogram,2026-12-18
 Cascade,omics_taskview,taskview,cran,2.4,official_index,CRAN_Omics_Task_View;CRAN_Task_View_NetworkAnalysis;cran,https://cran.r-project.org/package=Cascade,2026-12-18
+cascade,github_discovery,discovery,github,"0.0.0.9003 person(""Adriano"", ""Rutz"", , ""adafede@gmail.com"", role = c(""aut"", ""cre""), comment = c(ORCID = ""0000-0003-0443-9902""))",github_candidate,github_description;review_required,https://github.com/Adafede/cascade,2026-12-18
 CascadeData,omics_taskview,taskview,cran,1.6,official_index,CRAN_Omics_Task_View;cran,https://cran.r-project.org/package=CascadeData,2026-12-18
 casper,bioconductor_catalog,discovery,bioc_software,2.48.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/casper.html,2026-12-18
 cassandRa,taskview_NetworkAnalysis,related_taskview,cran,0.2.0,official_index,CRAN_Task_View_NetworkAnalysis;cran,https://cran.r-project.org/package=cassandRa,2026-12-18
 CAST,taskview_Spatial,related_taskview,cran,1.1.2,official_index,CRAN_Task_View_Spatial;cran,https://cran.r-project.org/package=CAST,2026-12-18
 castor,taskview_Phylogenetics,related_taskview,cran,1.8.9,official_index,CRAN_Task_View_Phylogenetics;cran,https://cran.r-project.org/package=castor,2026-12-18
 cat,taskview_MissingData,related_taskview,cran,0.0-9,official_index,CRAN_Task_View_MissingData;cran,https://cran.r-project.org/package=cat,2026-12-18
-CATALYST,bioconductor_catalog,discovery,bioc_software,1.38.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/CATALYST.html,2026-12-18
+CATALYST,single_cell;proteomics,extended,bioc_software,1.38.0,official_index,bioc_software;curated_seed;GPTomics_bioSkills_primary_tools,https://bioconductor.org/packages/release/bioc/html/CATALYST.html,2026-12-18
 catboost,biomarker_ml,extended,unresolved,,candidate,curated_seed,,
 Category,bioconductor_catalog,discovery,bioc_software,2.80.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/Category.html,2026-12-18
 categoryCompare,bioconductor_catalog,discovery,bioc_software,1.58.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/categoryCompare.html,2026-12-18
@@ -1268,6 +1270,7 @@ CRISPRball,bioconductor_catalog,discovery,bioc_software,1.10.0,official_index,bi
 crisprBase,bioconductor_catalog,discovery,bioc_software,1.18.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/crisprBase.html,2026-12-18
 crisprBowtie,bioconductor_catalog,discovery,bioc_software,1.18.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/crisprBowtie.html,2026-12-18
 crisprBwa,bioconductor_catalog,discovery,bioc_software,1.18.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/crisprBwa.html,2026-12-18
+CRISPRcleanR,genomics_variants,extended,unresolved,,candidate,curated_seed;GPTomics_bioSkills_primary_tools,,
 crisprDesign,bioconductor_catalog,discovery,bioc_software,1.16.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/crisprDesign.html,2026-12-18
 crisprScore,bioconductor_catalog,discovery,bioc_software,1.18.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/crisprScore.html,2026-12-18
 crisprScoreData,bioconductor_catalog,discovery,bioc_experiment,1.18.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/crisprScoreData.html,2026-12-18
@@ -1342,7 +1345,7 @@ cytomapper,spatial_omics,extended,bioc_software,1.26.0,official_index,bioc_softw
 CytoMDS,bioconductor_catalog,discovery,bioc_software,1.10.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/CytoMDS.html,2026-12-18
 cytoMEM,bioconductor_catalog,discovery,bioc_software,1.18.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/cytoMEM.html,2026-12-18
 CytoMethIC,bioconductor_catalog,discovery,bioc_experiment,1.10.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/CytoMethIC.html,2026-12-18
-CytoML,bioconductor_catalog,discovery,bioc_software,2.26.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/CytoML.html,2026-12-18
+CytoML,single_cell;data_io,extended,bioc_software,2.26.0,official_index,bioc_software;curated_seed;GPTomics_bioSkills_primary_tools,https://bioconductor.org/packages/release/bioc/html/CytoML.html,2026-12-18
 CytoPipeline,bioconductor_catalog,discovery,bioc_software,1.14.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/CytoPipeline.html,2026-12-18
 CytoPipelineGUI,bioconductor_catalog,discovery,bioc_software,1.12.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/CytoPipelineGUI.html,2026-12-18
 CytoscapeRPC,pathways_networks,extended,unresolved,,candidate,curated_seed,,
@@ -1455,6 +1458,7 @@ DEScan2,bioconductor_catalog,discovery,bioc_software,1.34.0,official_index,bioc_
 DescTools,taskview_MissingData,related_taskview,cran,0.99.60,official_index,CRAN_Task_View_MissingData;cran,https://cran.r-project.org/package=DescTools,2026-12-18
 DESeq,bulk_transcriptomics,extended,unresolved,,candidate,curated_seed,,
 DESeq2,bulk_transcriptomics,core,bioc_software,1.54.1,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/DESeq2.html,2026-12-18
+designit,clinical_statistics,extended,cran,0.5.1,official_index,cran;curated_seed;GPTomics_bioSkills_primary_tools,https://cran.r-project.org/package=designit,2026-12-18
 designmatch,taskview_ExperimentalDesign,related_taskview,cran,0.5.5,official_index,CRAN_Task_View_ExperimentalDesign;cran,https://cran.r-project.org/package=designmatch,2026-12-18
 DEsingle,bioconductor_catalog,discovery,bioc_software,1.34.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/DEsingle.html,2026-12-18
 desiR,omics_taskview,taskview,cran,1.2.2,official_index,CRAN_Omics_Task_View;cran,https://cran.r-project.org/package=desiR,2026-12-18
@@ -1465,7 +1469,7 @@ DESpace,bioconductor_catalog,discovery,bioc_software,2.6.0,official_index,bioc_s
 desplot,taskview_ExperimentalDesign,related_taskview,cran,1.11,official_index,CRAN_Task_View_ExperimentalDesign;cran,https://cran.r-project.org/package=desplot,2026-12-18
 destiny,single_cell,extended,bioc_software,3.28.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/destiny.html,2026-12-18
 DEsubs,bioconductor_catalog,discovery,bioc_software,1.40.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/DEsubs.html,2026-12-18
-DEWSeq,bioconductor_catalog,discovery,bioc_software,1.28.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/DEWSeq.html,2026-12-18
+DEWSeq,bulk_transcriptomics;genomics_variants,extended,bioc_software,1.28.0,official_index,bioc_software;curated_seed;GPTomics_bioSkills_primary_tools,https://bioconductor.org/packages/release/bioc/html/DEWSeq.html,2026-12-18
 DExMA,bioconductor_catalog,discovery,bioc_software,1.22.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/DExMA.html,2026-12-18
 DExMAdata,bioconductor_catalog,discovery,bioc_experiment,1.22.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/DExMAdata.html,2026-12-18
 DEXSeq,bulk_transcriptomics,extended,bioc_software,1.60.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/DEXSeq.html,2026-12-18
@@ -1494,7 +1498,7 @@ didimputation,taskview_MissingData,related_taskview,cran,0.5.1,official_index,CR
 DiffBind,bulk_transcriptomics,extended,bioc_software,3.24.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/DiffBind.html,2026-12-18
 diffcoexp,bioconductor_catalog,discovery,bioc_software,1.34.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/diffcoexp.html,2026-12-18
 DiffCorr,omics_taskview,taskview,cran,0.4.5,official_index,CRAN_Omics_Task_View;cran,https://cran.r-project.org/package=DiffCorr,2026-12-18
-diffcyt,bioconductor_catalog,discovery,bioc_software,1.34.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/diffcyt.html,2026-12-18
+diffcyt,single_cell;proteomics,extended,bioc_software,1.34.0,official_index,bioc_software;curated_seed;GPTomics_bioSkills_primary_tools,https://bioconductor.org/packages/release/bioc/html/diffcyt.html,2026-12-18
 diffEnrich,omics_taskview,taskview,cran,0.1.2,official_index,CRAN_Omics_Task_View;cran,https://cran.r-project.org/package=diffEnrich,2026-12-18
 DifferentialRegulation,bioconductor_catalog,discovery,bioc_software,2.12.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/DifferentialRegulation.html,2026-12-18
 diffGeneAnalysis,bioconductor_catalog,discovery,bioc_software,1.96.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/diffGeneAnalysis.html,2026-12-18
@@ -1552,7 +1556,7 @@ DMRcate,genomics_variants,extended,bioc_software,3.10.0,official_index,bioc_soft
 DMRcatedata,bioconductor_catalog,discovery,bioc_experiment,2.32.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/DMRcatedata.html,2026-12-18
 DMRScan,bioconductor_catalog,discovery,bioc_software,1.36.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/DMRScan.html,2026-12-18
 DMRsegaldata,bioconductor_catalog,discovery,bioc_experiment,1.2.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/DMRsegaldata.html,2026-12-18
-dmrseq,bioconductor_catalog,discovery,bioc_software,1.34.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/dmrseq.html,2026-12-18
+dmrseq,genomics_variants,extended,bioc_software,1.34.0,official_index,bioc_software;curated_seed;GPTomics_bioSkills_primary_tools,https://bioconductor.org/packages/release/bioc/html/dmrseq.html,2026-12-18
 DNABarcodeCompatibility,bioconductor_catalog,discovery,bioc_software,1.30.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/DNABarcodeCompatibility.html,2026-12-18
 DNABarcodes,bioconductor_catalog,discovery,bioc_software,1.44.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/DNABarcodes.html,2026-12-18
 DNAcopy,genomics_variants,extended,bioc_software,1.88.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/DNAcopy.html,2026-12-18
@@ -1594,6 +1598,7 @@ DOTSeq,bioconductor_catalog,discovery,bioc_software,1.2.0,official_index,bioc_so
 dotwhisker,taskview_MixedModels,related_taskview,cran,0.8.6,official_index,CRAN_Task_View_MixedModels;cran,https://cran.r-project.org/package=dotwhisker,2026-12-18
 DoubleML,taskview_CausalInference;taskview_MachineLearning,related_taskview,cran,1.0.3,official_index,CRAN_Task_View_CausalInference;CRAN_Task_View_MachineLearning;cran,https://cran.r-project.org/package=DoubleML,2026-12-18
 doubletrouble,bioconductor_catalog,discovery,bioc_software,1.14.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/doubletrouble.html,2026-12-18
+dowser,single_cell;genomics_variants,extended,cran,2.5.2,official_index,cran;curated_seed;GPTomics_bioSkills_primary_tools,https://cran.r-project.org/package=dowser,2026-12-18
 DPComb,taskview_MetaAnalysis,related_taskview,cran,1.0.1,official_index,CRAN_Task_View_MetaAnalysis;cran,https://cran.r-project.org/package=DPComb,2026-12-18
 dplyr,data_io,core,cran,1.2.1,official_index,cran;curated_seed,https://cran.r-project.org/package=dplyr,2026-12-18
 dqrng,taskview_HighPerformanceComputing,related_taskview,cran,0.4.1,official_index,CRAN_Task_View_HighPerformanceComputing;cran,https://cran.r-project.org/package=dqrng,2026-12-18
@@ -1622,7 +1627,7 @@ drosophila2cdf,bioconductor_catalog,discovery,bioc_annotation,2.18.0,official_in
 drosophila2probe,bioconductor_catalog,discovery,bioc_annotation,2.18.0,official_index,bioc_annotation,https://bioconductor.org/packages/release/data/annotation/html/drosophila2probe.html,2026-12-18
 drtmle,taskview_CausalInference,related_taskview,cran,1.1.2,official_index,CRAN_Task_View_CausalInference;cran,https://cran.r-project.org/package=drtmle,2026-12-18
 drugdevelopR,taskview_ClinicalTrials,related_taskview,cran,1.0.2,official_index,CRAN_Task_View_ClinicalTrials;cran,https://cran.r-project.org/package=drugdevelopR,2026-12-18
-drugfindR,bioconductor_catalog,discovery,bioc_software,1.2.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/drugfindR.html,2026-12-18
+drugfindR,bioconductor_catalog,discovery,bioc_software,1.2.0,official_index,bioc_software;github_description,https://bioconductor.org/packages/release/bioc/html/drugfindR.html,2026-12-18
 drugTargetInteractions,bioconductor_catalog,discovery,bioc_software,1.22.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/drugTargetInteractions.html,2026-12-18
 DrugVsDisease,bioconductor_catalog,discovery,bioc_software,2.56.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/DrugVsDisease.html,2026-12-18
 DrugVsDiseasedata,bioconductor_catalog,discovery,bioc_experiment,1.50.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/DrugVsDiseasedata.html,2026-12-18
@@ -1652,6 +1657,7 @@ DuckDBDataFrame,bioconductor_catalog,discovery,bioc_software,1.0.15,official_ind
 DuckDBGRanges,bioconductor_catalog,discovery,bioc_software,1.0.5,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/DuckDBGRanges.html,2026-12-18
 DuckDBSpatial,bioconductor_catalog,discovery,bioc_software,1.0.4,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/DuckDBSpatial.html,2026-12-18
 duckspatial,taskview_Spatial,related_taskview,cran,1.4.0,official_index,CRAN_Task_View_Spatial;cran,https://cran.r-project.org/package=duckspatial,2026-12-18
+DuffyTools,github_discovery,discovery,github,1.9.3,github_candidate,github_description;review_required,https://github.com/robertdouglasmorrison/DuffyTools,2026-12-18
 Dune,bioconductor_catalog,discovery,bioc_software,1.26.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/Dune.html,2026-12-18
 DuoClustering2018,bioconductor_catalog,discovery,bioc_experiment,1.31.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/DuoClustering2018.html,2026-12-18
 DuplexDiscovereR,bioconductor_catalog,discovery,bioc_software,1.8.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/DuplexDiscovereR.html,2026-12-18
@@ -1796,7 +1802,7 @@ EpiCurve,taskview_Epidemiology,related_taskview,cran,2.4-2,official_index,CRAN_T
 EPICv2manifest,bioconductor_catalog,discovery,bioc_annotation,0.99.7,official_index,bioc_annotation,https://bioconductor.org/packages/release/data/annotation/html/EPICv2manifest.html,2026-12-18
 epidatr,taskview_Epidemiology,related_taskview,cran,1.5.0,official_index,CRAN_Task_View_Epidemiology;cran,https://cran.r-project.org/package=epidatr,2026-12-18
 epidecodeR,bioconductor_catalog,discovery,bioc_software,1.22.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/epidecodeR.html,2026-12-18
-EpiDISH,bioconductor_catalog,discovery,bioc_software,2.30.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/EpiDISH.html,2026-12-18
+EpiDISH,genomics_variants;single_cell,extended,bioc_software,2.30.0,official_index,bioc_software;curated_seed;GPTomics_bioSkills_primary_tools,https://bioconductor.org/packages/release/bioc/html/EpiDISH.html,2026-12-18
 epiDisplay,taskview_Epidemiology,related_taskview,cran,3.7.0.0,official_index,CRAN_Task_View_Epidemiology;cran,https://cran.r-project.org/package=epiDisplay,2026-12-18
 epidm,taskview_Epidemiology,related_taskview,cran,1.0.6,official_index,CRAN_Task_View_Epidemiology;cran,https://cran.r-project.org/package=epidm,2026-12-18
 EpiDynamics,taskview_Epidemiology,related_taskview,cran,0.3.1,official_index,CRAN_Task_View_Epidemiology;cran,https://cran.r-project.org/package=EpiDynamics,2026-12-18
@@ -1904,6 +1910,7 @@ excluderanges,bioconductor_catalog,discovery,bioc_annotation,0.99.11,official_in
 ExCluster,bioconductor_catalog,discovery,bioc_software,1.32.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ExCluster.html,2026-12-18
 exdex,taskview_MissingData,related_taskview,cran,1.2.4,official_index,CRAN_Task_View_MissingData;cran,https://cran.r-project.org/package=exdex,2026-12-18
 ExiMiR,bioconductor_catalog,discovery,bioc_software,2.56.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ExiMiR.html,2026-12-18
+exomePeak2,bulk_transcriptomics;genomics_variants,extended,unresolved,,candidate,curated_seed;GPTomics_bioSkills_primary_tools,,
 experiment,taskview_CausalInference;taskview_ClinicalTrials;taskview_ExperimentalDesign;taskview_MissingData,related_taskview,cran,1.2.1,official_index,CRAN_Task_View_CausalInference;CRAN_Task_View_ClinicalTrials;CRAN_Task_View_ExperimentalDesign;CRAN_Task_View_MissingData;cran,https://cran.r-project.org/package=experiment,2026-12-18
 ExperimentHub,omics_infrastructure,core,bioc_software,3.4.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/ExperimentHub.html,2026-12-18
 ExperimentHubData,bioconductor_catalog,discovery,bioc_software,1.40.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ExperimentHubData.html,2026-12-18
@@ -2001,6 +2008,7 @@ FLAME,taskview_CausalInference,related_taskview,cran,2.1.1,official_index,CRAN_T
 FLAMES,bioconductor_catalog,discovery,bioc_software,2.8.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/FLAMES.html,2026-12-18
 flare,taskview_MissingData,related_taskview,cran,1.8,official_index,CRAN_Task_View_MissingData;cran,https://cran.r-project.org/package=flare,2026-12-18
 flashClust,taskview_Cluster,related_taskview,cran,1.1-4,official_index,CRAN_Task_View_Cluster;cran,https://cran.r-project.org/package=flashClust,2026-12-18
+FLASHMM,github_discovery,discovery,github,"2.0.0 person(""Changjiang"", ""Xu"", email = ""changjiang.xu@utoronto.ca"", role = c(""aut"", ""cre"")), person(""Delaram"", ""Pouyabahar"", email = ""d.pouyabahar@mail.utoronto.ca"", role = ""ctb""), person(""Veronique"", ""Voisin"", email = ""veronique.voisin@gmail.com"", role = ""ctb""), person(""Gary"", ""Bader"", email = ""gary.bader@utoronto.ca"", role = ""ctb""))",github_candidate,github_description;review_required,https://github.com/BaderLab/FLASHMM,2026-12-18
 Fletcher2013a,bioconductor_catalog,discovery,bioc_experiment,1.49.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/Fletcher2013a.html,2026-12-18
 flexclust,taskview_Cluster,related_taskview,cran,1.5.0,official_index,CRAN_Task_View_Cluster;cran,https://cran.r-project.org/package=flexclust,2026-12-18
 flexiblas,taskview_HighPerformanceComputing,related_taskview,cran,3.4.0,official_index,CRAN_Task_View_HighPerformanceComputing;cran,https://cran.r-project.org/package=flexiblas,2026-12-18
@@ -2019,7 +2027,7 @@ flowcatchR,bioconductor_catalog,discovery,bioc_software,1.48.0,official_index,bi
 flowCHIC,bioconductor_catalog,discovery,bioc_software,1.48.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/flowCHIC.html,2026-12-18
 flowClean,bioconductor_catalog,discovery,bioc_software,1.52.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/flowClean.html,2026-12-18
 flowClust,bioconductor_catalog,discovery,bioc_software,3.52.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/flowClust.html,2026-12-18
-flowCore,bioconductor_catalog,discovery,bioc_software,2.26.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/flowCore.html,2026-12-18
+flowCore,single_cell;data_io,extended,bioc_software,2.26.0,official_index,bioc_software;curated_seed;GPTomics_bioSkills_primary_tools,https://bioconductor.org/packages/release/bioc/html/flowCore.html,2026-12-18
 flowCut,bioconductor_catalog,discovery,bioc_software,1.24.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/flowCut.html,2026-12-18
 flowCyBar,bioconductor_catalog,discovery,bioc_software,1.50.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/flowCyBar.html,2026-12-18
 flowDensity,bioconductor_catalog,discovery,bioc_software,1.48.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/flowDensity.html,2026-12-18
@@ -2133,6 +2141,7 @@ garfield,bioconductor_catalog,discovery,bioc_software,1.42.0,official_index,bioc
 GARS,bioconductor_catalog,discovery,bioc_software,1.34.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/GARS.html,2026-12-18
 gaschYHS,bioconductor_catalog,discovery,bioc_experiment,1.52.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/gaschYHS.html,2026-12-18
 GateFinder,bioconductor_catalog,discovery,bioc_software,1.34.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/GateFinder.html,2026-12-18
+GateLabR,github_discovery,discovery,github,"1.6.11 person(""David"", ""Priest"", email = ""david.priest898@gmail.com"", role = c(""aut"", ""cre""), comment = c(ORCID = ""0000-0003-0095-6718""))",github_candidate,github_description;review_required,https://github.com/david-priest/GateLabR,2026-12-18
 gatom,bioconductor_catalog,discovery,bioc_software,1.12.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/gatom.html,2026-12-18
 gbm,biomarker_ml,extended,cran,2.3.1,official_index,CRAN_Task_View_MachineLearning;CRAN_Task_View_Survival;cran;curated_seed,https://cran.r-project.org/package=gbm,2026-12-18
 gbmt,taskview_MissingData,related_taskview,cran,0.1.4,official_index,CRAN_Task_View_MissingData;cran,https://cran.r-project.org/package=gbmt,2026-12-18
@@ -2294,6 +2303,7 @@ ggalluvial,visualization,extended,cran,0.12.6,official_index,cran;curated_seed,h
 ggbeeswarm,visualization,extended,cran,0.7.3,official_index,cran;curated_seed,https://cran.r-project.org/package=ggbeeswarm,2026-12-18
 ggbio,bioconductor_catalog,discovery,bioc_software,1.61.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ggbio.html,2026-12-18
 ggchangepoint,taskview_Bayesian,related_taskview,cran,0.8.0,official_index,CRAN_Task_View_Bayesian;cran,https://cran.r-project.org/package=ggchangepoint,2026-12-18
+ggcoverage,visualization;genomics_variants,extended,unresolved,,candidate,curated_seed;GPTomics_bioSkills_primary_tools,,
 ggcyto,bioconductor_catalog,discovery,bioc_software,1.42.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ggcyto.html,2026-12-18
 ggdag,taskview_CausalInference,related_taskview,cran,0.2.13,official_index,CRAN_Task_View_CausalInference;cran,https://cran.r-project.org/package=ggdag,2026-12-18
 ggdendro,taskview_NetworkAnalysis,related_taskview,cran,0.2.0,official_index,CRAN_Task_View_NetworkAnalysis;cran,https://cran.r-project.org/package=ggdendro,2026-12-18
@@ -2324,6 +2334,7 @@ ggResidpanel,taskview_MixedModels,related_taskview,cran,0.4.1,official_index,CRA
 ggridges,visualization,extended,cran,0.5.7,official_index,cran;curated_seed,https://cran.r-project.org/package=ggridges,2026-12-18
 ggsc,bioconductor_catalog,discovery,bioc_software,1.12.0,official_index,bioc_software;github_description,https://bioconductor.org/packages/release/bioc/html/ggsc.html,2026-12-18
 ggseqalign,bioconductor_catalog,discovery,bioc_software,1.8.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ggseqalign.html,2026-12-18
+ggseqlogo,visualization;genomics_variants,extended,cran,0.2.2,official_index,cran;curated_seed;GPTomics_bioSkills_primary_tools,https://cran.r-project.org/package=ggseqlogo,2026-12-18
 ggsom,taskview_NetworkAnalysis,related_taskview,cran,0.4.0,official_index,CRAN_Task_View_NetworkAnalysis;cran,https://cran.r-project.org/package=ggsom,2026-12-18
 ggspatial,taskview_Spatial,related_taskview,cran,1.1.11,official_index,CRAN_Task_View_Spatial;cran,https://cran.r-project.org/package=ggspatial,2026-12-18
 ggspavis,bioconductor_catalog,discovery,bioc_software,1.20.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ggspavis.html,2026-12-18
@@ -2335,7 +2346,7 @@ ggtree,bioconductor_catalog,discovery,bioc_software,4.4.0,official_index,bioc_so
 ggtreeDendro,bioconductor_catalog,discovery,bioc_software,1.16.1,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ggtreeDendro.html,2026-12-18
 ggtreeExtra,bioconductor_catalog,discovery,bioc_software,1.24.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ggtreeExtra.html,2026-12-18
 ggtreeSpace,bioconductor_catalog,discovery,bioc_software,1.10.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ggtreeSpace.html,2026-12-18
-ggvolc,github_discovery,discovery,github,"0.4.0 email = ""theodosiou@evolbio.mpg.de"", role = c(""aut"", ""cre""), comment = c(ORCID = ""0000-0001-6418-4652""))",github_candidate,github_description;review_required,https://github.com/loukesio/ggvolc,2026-12-18
+ggvolc,github_discovery,discovery,cran,0.4.0,official_index,cran;github_description;review_required,https://cran.r-project.org/package=ggvolc,2026-12-18
 gifti,taskview_MedicalImaging,related_taskview,cran,0.9.0,official_index,CRAN_Task_View_MedicalImaging;cran,https://cran.r-project.org/package=gifti,2026-12-18
 GIGSEA,bioconductor_catalog,discovery,bioc_software,1.32.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/GIGSEA.html,2026-12-18
 GIGSEAdata,bioconductor_catalog,discovery,bioc_experiment,1.32.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/GIGSEAdata.html,2026-12-18
@@ -2375,6 +2386,7 @@ globalSeq,bioconductor_catalog,discovery,bioc_software,1.42.0,official_index,bio
 globaltest,bioconductor_catalog,discovery,bioc_software,5.68.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/globaltest.html,2026-12-18
 GloScope,bioconductor_catalog,discovery,bioc_software,2.4.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/GloScope.html,2026-12-18
 glycoTraitR,bioconductor_catalog,discovery,bioc_software,1.2.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/glycoTraitR.html,2026-12-18
+glycoverse,github_discovery,discovery,github,"0.3.5.9000 person(""Bin"", ""Fu"", , ""23110220018@m.fudan.edu.cn"", role = c(""aut"", ""cre""), comment = c(ORCID = ""0000-0001-8567-2997""))",github_candidate,github_description;review_required,https://github.com/glycoverse/glycoverse,2026-12-18
 gmapR,bioconductor_catalog,discovery,bioc_software,1.56.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/gmapR.html,2026-12-18
 GMCM,taskview_Cluster;taskview_MetaAnalysis,related_taskview,cran,1.4.1,official_index,CRAN_Task_View_Cluster;CRAN_Task_View_MetaAnalysis;cran,https://cran.r-project.org/package=GMCM,2026-12-18
 gMCP,taskview_ClinicalTrials,related_taskview,cran,0.8-17,official_index,CRAN_Task_View_ClinicalTrials;cran,https://cran.r-project.org/package=gMCP,2026-12-18
@@ -2491,7 +2503,7 @@ gte,taskview_Survival,related_taskview,cran,1.2-4,official_index,CRAN_Task_View_
 gtrellis,bioconductor_catalog,discovery,bioc_software,1.46.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/gtrellis.html,2026-12-18
 gtsummary,clinical_statistics,extended,cran,2.7.0,official_index,CRAN_Task_View_ReproducibleResearch;cran;curated_seed,https://cran.r-project.org/package=gtsummary,2026-12-18
 GUIDEseq,bioconductor_catalog,discovery,bioc_software,1.44.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/GUIDEseq.html,2026-12-18
-Guitar,bioconductor_catalog,discovery,bioc_software,2.30.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/Guitar.html,2026-12-18
+Guitar,visualization;genomics_variants,extended,bioc_software,2.30.0,official_index,bioc_software;curated_seed;GPTomics_bioSkills_primary_tools,https://bioconductor.org/packages/release/bioc/html/Guitar.html,2026-12-18
 GUniFrac,taskview_Phylogenetics,related_taskview,cran,1.9,official_index,CRAN_Task_View_Phylogenetics;cran,https://cran.r-project.org/package=GUniFrac,2026-12-18
 gVenn,bioconductor_catalog,discovery,bioc_software,1.99.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/gVenn.html,2026-12-18
 Gviz,genomics_variants,extended,bioc_software,1.58.0,official_index,bioc_software;curated_seed;github_description,https://bioconductor.org/packages/release/bioc/html/Gviz.html,2026-12-18
@@ -2672,6 +2684,7 @@ HMP16SData,bioconductor_catalog,discovery,bioc_experiment,1.34.0,official_index,
 hmsidwR,taskview_Epidemiology,related_taskview,cran,1.1.2,official_index,CRAN_Task_View_Epidemiology;cran,https://cran.r-project.org/package=hmsidwR,2026-12-18
 hobbs,taskview_Bayesian,related_taskview,cran,0.4.5,official_index,CRAN_Task_View_Bayesian;cran,https://cran.r-project.org/package=hobbs,2026-12-18
 HoloFoodR,bioconductor_catalog,discovery,bioc_software,1.8.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/HoloFoodR.html,2026-12-18
+holoReg,github_discovery,discovery,github,"2.0.6 person(given = ""Yabing"", family = ""Song"", role = c(""aut"", ""cre""), email = ""songyb0519@gmail.com"")",github_candidate,github_description;review_required,https://github.com/showteeth/holoReg,2026-12-18
 homals,taskview_ChemPhys,related_taskview,cran,1.0-11,official_index,CRAN_Task_View_ChemPhys;cran,https://cran.r-project.org/package=homals,2026-12-18
 hommel,omics_taskview,taskview,cran,1.8,official_index,CRAN_Omics_Task_View;cran,https://cran.r-project.org/package=hommel,2026-12-18
 Homo.sapiens,bioconductor_catalog,discovery,bioc_annotation,1.3.1,official_index,bioc_annotation,https://bioconductor.org/packages/release/data/annotation/html/Homo.sapiens.html,2026-12-18
@@ -2892,7 +2905,7 @@ immApex,bioconductor_catalog,discovery,bioc_software,1.8.0,official_index,bioc_s
 immGLIPH,bioconductor_catalog,discovery,bioc_software,1.0.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/immGLIPH.html,2026-12-18
 immLynx,bioconductor_catalog,discovery,bioc_software,1.2.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/immLynx.html,2026-12-18
 immReferent,bioconductor_catalog,discovery,bioc_software,1.2.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/immReferent.html,2026-12-18
-immunarch,omics_taskview,taskview,cran,0.11.0,official_index,CRAN_Omics_Task_View;cran,https://cran.r-project.org/package=immunarch,2026-12-18
+immunarch,single_cell;genomics_variants,extended,cran,0.11.0,official_index,CRAN_Omics_Task_View;cran;curated_seed;GPTomics_bioSkills_primary_tools,https://cran.r-project.org/package=immunarch,2026-12-18
 immunoClust,bioconductor_catalog,discovery,bioc_software,1.46.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/immunoClust.html,2026-12-18
 immunogenViewer,bioconductor_catalog,discovery,bioc_software,1.8.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/immunogenViewer.html,2026-12-18
 immunotation,bioconductor_catalog,discovery,bioc_software,1.21.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/immunotation.html,2026-12-18
@@ -3187,7 +3200,7 @@ LOBSTAHS,metabolomics_lipidomics,extended,bioc_software,1.40.0,official_index,bi
 localboot,taskview_NetworkAnalysis,related_taskview,cran,0.9.2,official_index,CRAN_Task_View_NetworkAnalysis;cran,https://cran.r-project.org/package=localboot,2026-12-18
 locfit,taskview_Survival,related_taskview,cran,1.5-9.12,official_index,CRAN_Task_View_Survival;cran,https://cran.r-project.org/package=locfit,2026-12-18
 loci2path,bioconductor_catalog,discovery,bioc_software,1.34.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/loci2path.html,2026-12-18
-locuszoomr,omics_taskview,taskview,cran,1.4.0,official_index,CRAN_Omics_Task_View;cran;github_description,https://cran.r-project.org/package=locuszoomr,2026-12-18
+locuszoomr,visualization;genomics_variants,extended,cran,1.4.0,official_index,CRAN_Omics_Task_View;cran;curated_seed;GPTomics_bioSkills_primary_tools;github_description,https://cran.r-project.org/package=locuszoomr,2026-12-18
 logconcens,taskview_Survival,related_taskview,cran,0.17-4,official_index,CRAN_Task_View_Survival;cran,https://cran.r-project.org/package=logconcens,2026-12-18
 logicFS,bioconductor_catalog,discovery,bioc_software,2.34.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/logicFS.html,2026-12-18
 LogicReg,taskview_Survival,related_taskview,cran,1.6.6,official_index,CRAN_Task_View_Survival;cran,https://cran.r-project.org/package=LogicReg,2026-12-18
@@ -3417,6 +3430,7 @@ MEDIPS,bioconductor_catalog,discovery,bioc_software,1.66.0,official_index,bioc_s
 MEDIPSData,bioconductor_catalog,discovery,bioc_experiment,1.50.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/MEDIPSData.html,2026-12-18
 MEDME,bioconductor_catalog,discovery,bioc_software,1.74.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/MEDME.html,2026-12-18
 MEEBOdata,bioconductor_catalog,discovery,bioc_experiment,1.52.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/MEEBOdata.html,2026-12-18
+meffil,genomics_variants,extended,unresolved,,candidate,curated_seed;GPTomics_bioSkills_primary_tools,,
 megadepth,bioconductor_catalog,discovery,bioc_software,1.24.10,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/megadepth.html,2026-12-18
 MEIGOR,bioconductor_catalog,discovery,bioc_software,1.48.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/MEIGOR.html,2026-12-18
 MeLSI,bioconductor_catalog,discovery,bioc_software,1.2.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/MeLSI.html,2026-12-18
@@ -3535,6 +3549,7 @@ metaviz,taskview_MetaAnalysis,related_taskview,cran,0.4.0,official_index,CRAN_Ta
 metawho,taskview_MetaAnalysis,related_taskview,cran,0.2.0,official_index,CRAN_Task_View_MetaAnalysis;cran,https://cran.r-project.org/package=metawho,2026-12-18
 MetCirc,bioconductor_catalog,discovery,bioc_software,1.44.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/MetCirc.html,2026-12-18
 meteo,taskview_Spatial,related_taskview,cran,2.0-5,official_index,CRAN_Task_View_Spatial;cran,https://cran.r-project.org/package=meteo,2026-12-18
+MetFamily,github_discovery,discovery,github,0.99.16,github_candidate,github_description;review_required,https://github.com/ipb-halle/MetFamily,2026-12-18
 methimpute,bioconductor_catalog,discovery,bioc_software,1.36.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/methimpute.html,2026-12-18
 methInheritSim,bioconductor_catalog,discovery,bioc_software,1.36.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/methInheritSim.html,2026-12-18
 methodical,bioconductor_catalog,discovery,bioc_software,1.10.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/methodical.html,2026-12-18
@@ -3544,7 +3559,7 @@ MethTargetedNGS,bioconductor_catalog,discovery,bioc_software,1.46.0,official_ind
 MethylAid,bioconductor_catalog,discovery,bioc_software,1.48.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/MethylAid.html,2026-12-18
 MethylAidData,bioconductor_catalog,discovery,bioc_experiment,1.46.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/MethylAidData.html,2026-12-18
 methylCC,bioconductor_catalog,discovery,bioc_software,1.28.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/methylCC.html,2026-12-18
-methylclock,bioconductor_catalog,discovery,bioc_software,2.0.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/methylclock.html,2026-12-18
+methylclock,genomics_variants,extended,bioc_software,2.0.0,official_index,bioc_software;curated_seed;GPTomics_bioSkills_primary_tools,https://bioconductor.org/packages/release/bioc/html/methylclock.html,2026-12-18
 methylclockData,bioconductor_catalog,discovery,bioc_experiment,1.22.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/methylclockData.html,2026-12-18
 methylGSA,bioconductor_catalog,discovery,bioc_software,1.32.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/methylGSA.html,2026-12-18
 methyLImp2,bioconductor_catalog,discovery,bioc_software,1.10.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/methyLImp2.html,2026-12-18
@@ -3564,6 +3579,7 @@ methylumi,bioconductor_catalog,discovery,bioc_software,2.60.0,official_index,bio
 MetID,bioconductor_catalog,discovery,bioc_software,1.32.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/MetID.html,2026-12-18
 MetMashR,bioconductor_catalog,discovery,bioc_software,1.8.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/MetMashR.html,2026-12-18
 MetNet,bioconductor_catalog,discovery,bioc_software,1.32.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/MetNet.html,2026-12-18
+MeTPeak,bulk_transcriptomics;genomics_variants,extended,unresolved,,candidate,curated_seed;GPTomics_bioSkills_primary_tools,,
 metRology,taskview_ChemPhys,related_taskview,cran,0.9-29-2,official_index,CRAN_Task_View_ChemPhys;cran,https://cran.r-project.org/package=metRology,2026-12-18
 mets,taskview_Survival,related_taskview,cran,1.3.12,official_index,CRAN_Task_View_Survival;cran,https://cran.r-project.org/package=mets,2026-12-18
 MetSizeR,omics_taskview,taskview,cran,2.0.0,official_index,CRAN_Omics_Task_View;cran,https://cran.r-project.org/package=MetSizeR,2026-12-18
@@ -3628,7 +3644,7 @@ MicrobiomeProfiler,bioconductor_catalog,discovery,bioc_software,1.20.0,official_
 MicrobiomeStat,taskview_CompositionalData,related_taskview,cran,1.4,official_index,CRAN_Task_View_CompositionalData;cran,https://cran.r-project.org/package=MicrobiomeStat,2026-12-18
 microbiomeutilities,microbiome,extended,unresolved,,candidate,curated_seed,,
 MicrobiotaProcess,bioconductor_catalog,discovery,bioc_software,1.26.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/MicrobiotaProcess.html,2026-12-18
-microeco,github_discovery,discovery,github,"2.5.1 person(""Felipe"", ""R. P. Mansoldo"", role = ""ctb"", email = ""mansoldo@micro.ufrj.br""), person(""Minjie"", ""Yao"", role = ""ctb"", email = ""yaomj@fafu.edu.cn""), person(""Xiangzhen"", ""Li"", role = ""ctb"", email = ""lixz@fafu.edu.cn"") )",github_candidate,github_description;review_required,https://github.com/ChiLiubio/microeco,2026-12-18
+microeco,github_discovery,discovery,cran,2.5.0,official_index,cran;github_description;review_required,https://cran.r-project.org/package=microeco,2026-12-18
 micromap,taskview_Spatial,related_taskview,cran,1.9.12,official_index,CRAN_Task_View_Spatial;cran,https://cran.r-project.org/package=micromap,2026-12-18
 microRNA,bioconductor_catalog,discovery,bioc_software,1.72.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/microRNA.html,2026-12-18
 microRNAome,bioconductor_catalog,discovery,bioc_experiment,1.36.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/microRNAome.html,2026-12-18
@@ -3827,6 +3843,7 @@ MotifPeeker,bioconductor_catalog,discovery,bioc_software,1.6.0,official_index,bi
 motifStack,bioconductor_catalog,discovery,bioc_software,1.58.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/motifStack.html,2026-12-18
 motifTestR,bioconductor_catalog,discovery,bioc_software,1.10.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/motifTestR.html,2026-12-18
 motmot,taskview_Phylogenetics,related_taskview,cran,2.1.4,official_index,CRAN_Task_View_Phylogenetics;cran,https://cran.r-project.org/package=motmot,2026-12-18
+MotrpacBicQC,github_discovery,discovery,github,2.1.0,github_candidate,github_description;review_required,https://github.com/MoTrPAC/MotrpacBicQC,2026-12-18
 mouse.db0,bioconductor_catalog,discovery,bioc_annotation,3.22.0,official_index,bioc_annotation,https://bioconductor.org/packages/release/data/annotation/html/mouse.db0.html,2026-12-18
 mouse4302.db,bioconductor_catalog,discovery,bioc_annotation,3.13.0,official_index,bioc_annotation,https://bioconductor.org/packages/release/data/annotation/html/mouse4302.db.html,2026-12-18
 mouse4302barcodevecs,bioconductor_catalog,discovery,bioc_experiment,1.52.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/mouse4302barcodevecs.html,2026-12-18
@@ -3879,7 +3896,7 @@ MSCquartets,taskview_Phylogenetics,related_taskview,cran,3.3,official_index,CRAN
 msd16s,bioconductor_catalog,discovery,bioc_experiment,1.34.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/msd16s.html,2026-12-18
 msdata,bioconductor_catalog,discovery,bioc_experiment,0.53.1,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/msdata.html,2026-12-18
 MsDataHub,bioconductor_catalog,discovery,bioc_software,1.14.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/MsDataHub.html,2026-12-18
-MsExperiment,proteomics,extended,bioc_software,1.16.1,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/MsExperiment.html,2026-12-18
+MsExperiment,proteomics,extended,bioc_software,1.16.1,official_index,bioc_software;curated_seed;github_description,https://bioconductor.org/packages/release/bioc/html/MsExperiment.html,2026-12-18
 MsFeatures,bioconductor_catalog,discovery,bioc_software,1.22.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/MsFeatures.html,2026-12-18
 msgbsR,bioconductor_catalog,discovery,bioc_software,1.37.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/msgbsR.html,2026-12-18
 msigdb,bioconductor_catalog,discovery,bioc_experiment,1.22.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/msigdb.html,2026-12-18
@@ -4014,7 +4031,7 @@ MWASTools,bioconductor_catalog,discovery,bioc_software,1.38.0,official_index,bio
 mwgcod.db,bioconductor_catalog,discovery,bioc_annotation,3.4.0,official_index,bioc_annotation,https://bioconductor.org/packages/release/data/annotation/html/mwgcod.db.html,2026-12-18
 mxkssd,taskview_ExperimentalDesign,related_taskview,cran,1.2,official_index,CRAN_Task_View_ExperimentalDesign;cran,https://cran.r-project.org/package=mxkssd,2026-12-18
 mygene,bioconductor_catalog,discovery,bioc_software,1.50.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/mygene.html,2026-12-18
-myTAI,github_discovery,discovery,github,2.3.8,github_candidate,github_description;review_required,https://github.com/drostlab/myTAI,2026-12-18
+myTAI,github_discovery,discovery,cran,2.3.8,official_index,cran;github_description;review_required,https://cran.r-project.org/package=myTAI,2026-12-18
 myvariant,bioconductor_catalog,discovery,bioc_software,1.44.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/myvariant.html,2026-12-18
 mzID,bioconductor_catalog,discovery,bioc_software,1.52.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/mzID.html,2026-12-18
 mzR,metabolomics_lipidomics;proteomics,extended,bioc_software,2.48.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/mzR.html,2026-12-18
@@ -4197,10 +4214,12 @@ OmicCircos,bioconductor_catalog,discovery,bioc_software,1.52.0,official_index,bi
 OmicNavigator,omics_taskview,taskview,cran,1.19.0,official_index,CRAN_Omics_Task_View;cran,https://cran.r-project.org/package=OmicNavigator,2026-12-18
 omicplotR,bioconductor_catalog,discovery,bioc_software,1.34.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/omicplotR.html,2026-12-18
 omicRexposome,bioconductor_catalog,discovery,bioc_software,1.36.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/omicRexposome.html,2026-12-18
+OmicsAnalystR,github_discovery,discovery,github,"1.0.0 person(given = ""Guangyan"", family = ""Zhou"", role = c(""aut"", ""cre""), email = ""guangyan.zhou@mail.mcgill.ca"" ) )",github_candidate,github_description;review_required,https://github.com/xia-lab/OmicsAnalystR,2026-12-18
 OmicSelector,github_discovery,discovery,github,2.6.12,github_candidate,github_description;review_required,https://github.com/kstawiski/OmicSelector,2026-12-18
 omicsGMF,multiomics,extended,bioc_software,1.4.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/omicsGMF.html,2026-12-18
 OmicsLonDA,multiomics,extended,unresolved,,candidate,curated_seed,,
 OmicsMLRepoR,bioconductor_catalog,discovery,bioc_software,1.8.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/OmicsMLRepoR.html,2026-12-18
+OmicsNetR,github_discovery,discovery,github,"1.0.0 person(given = ""Guangyan"", family = ""Zhou"", role = c(""aut"", ""cre""), email = ""guangyan.zhou@mail.mcgill.ca"" ) )",github_candidate,github_description;review_required,https://github.com/xia-lab/OmicsNetR,2026-12-18
 OMICsPCA,bioconductor_catalog,discovery,bioc_software,1.31.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/OMICsPCA.html,2026-12-18
 OMICsPCAdata,bioconductor_catalog,discovery,bioc_experiment,1.32.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/OMICsPCAdata.html,2026-12-18
 omicsplayground,github_discovery,discovery,github,{VERSION},github_candidate,github_description;review_required,https://github.com/bigomics/omicsplayground,2026-12-18
@@ -4334,6 +4353,7 @@ pak,environment,core,cran,0.11.2,official_index,cran;curated_seed,https://cran.r
 paleobuddy,taskview_Phylogenetics,related_taskview,cran,1.1.0,official_index,CRAN_Task_View_Phylogenetics;cran,https://cran.r-project.org/package=paleobuddy,2026-12-18
 paleotree,taskview_Phylogenetics,related_taskview,cran,3.4.7,official_index,CRAN_Task_View_Phylogenetics;cran,https://cran.r-project.org/package=paleotree,2026-12-18
 paleoTS,taskview_Phylogenetics,related_taskview,cran,0.6.2,official_index,CRAN_Task_View_Phylogenetics;cran,https://cran.r-project.org/package=paleoTS,2026-12-18
+PAMES,github_discovery,discovery,github,"4.1.1 email=""dario.romagnoli@unifi.it""), person(""Matteo"", ""Benelli"", role=""aut""), person(""Francesca"", ""Demichelis"", role=""aut""))",github_candidate,github_description;review_required,https://github.com/cgplab/PAMES,2026-12-18
 pamr,taskview_MachineLearning;taskview_Survival,related_taskview,cran,1.57,official_index,CRAN_Task_View_MachineLearning;CRAN_Task_View_Survival;cran,https://cran.r-project.org/package=pamr,2026-12-18
 pan,taskview_MissingData;taskview_MixedModels,related_taskview,cran,2.0,official_index,CRAN_Task_View_MissingData;CRAN_Task_View_MixedModels;cran,https://cran.r-project.org/package=pan,2026-12-18
 pandaR,bioconductor_catalog,discovery,bioc_software,1.46.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/pandaR.html,2026-12-18
@@ -4813,7 +4833,7 @@ projects,taskview_ReproducibleResearch,related_taskview,cran,2.1.3,official_inde
 ProjectTemplate,taskview_ReproducibleResearch,related_taskview,cran,0.11.2,official_index,CRAN_Task_View_ReproducibleResearch;cran,https://cran.r-project.org/package=ProjectTemplate,2026-12-18
 prolfqua,proteomics,extended,bioc_software,1.0.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/prolfqua.html,2026-12-18
 prolfquapp,proteomics,extended,unresolved,,candidate,curated_seed,,
-pRoloc,proteomics,extended,bioc_software,1.54.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/pRoloc.html,2026-12-18
+pRoloc,proteomics,extended,bioc_software,1.54.0,official_index,bioc_software;curated_seed;github_description,https://bioconductor.org/packages/release/bioc/html/pRoloc.html,2026-12-18
 pRolocdata,proteomics,extended,bioc_experiment,1.52.0,official_index,bioc_experiment;curated_seed,https://bioconductor.org/packages/release/data/experiment/html/pRolocdata.html,2026-12-18
 pRolocGUI,bioconductor_catalog,discovery,bioc_software,2.24.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/pRolocGUI.html,2026-12-18
 PROMISE,bioconductor_catalog,discovery,bioc_software,1.66.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/PROMISE.html,2026-12-18
@@ -4834,6 +4854,7 @@ proteinProfiles,bioconductor_catalog,discovery,bioc_software,1.54.0,official_ind
 ProteoDisco,bioconductor_catalog,discovery,bioc_software,1.20.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ProteoDisco.html,2026-12-18
 ProteomicsAnnotation,proteomics,extended,unresolved,,candidate,curated_seed,,
 ProteoMM,bioconductor_catalog,discovery,bioc_software,1.32.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ProteoMM.html,2026-12-18
+proteoQ,github_discovery,discovery,github,"2.1.4 person(given = ""Qiang"", family = ""Zhang"", role = c(""aut"", ""cre""), email = ""qzhang503@gmail.com"", comment = c(ORCID = ""0000-0001-7046-4378""))",github_candidate,github_description;review_required,https://github.com/qzhang503/proteoQ,2026-12-18
 protGear,bioconductor_catalog,discovery,bioc_software,1.18.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/protGear.html,2026-12-18
 ProtGenerics,proteomics,extended,bioc_software,1.46.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/ProtGenerics.html,2026-12-18
 protoclust,taskview_Cluster,related_taskview,cran,1.6.4,official_index,CRAN_Task_View_Cluster;cran,https://cran.r-project.org/package=protoclust,2026-12-18
@@ -4904,11 +4925,13 @@ qgraph,taskview_GraphicalModels;taskview_NetworkAnalysis,related_taskview,cran,1
 qiime2R,microbiome,extended,unresolved,,candidate,curated_seed,,
 qMRI,taskview_MedicalImaging,related_taskview,cran,1.2.8,official_index,CRAN_Task_View_MedicalImaging;cran,https://cran.r-project.org/package=qMRI,2026-12-18
 qmtools,bioconductor_catalog,discovery,bioc_software,1.18.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/qmtools.html,2026-12-18
+QNB,bulk_transcriptomics;genomics_variants,extended,unresolved,,candidate,curated_seed;GPTomics_bioSkills_primary_tools,,
 qpcrNorm,bioconductor_catalog,discovery,bioc_software,1.72.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/qpcrNorm.html,2026-12-18
 qpgraph,bioconductor_catalog,discovery,bioc_software,2.48.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/qpgraph.html,2026-12-18
 qPLEXanalyzer,bioconductor_catalog,discovery,bioc_software,1.32.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/qPLEXanalyzer.html,2026-12-18
 qPLEXdata,bioconductor_catalog,discovery,bioc_experiment,1.32.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/qPLEXdata.html,2026-12-18
 qpNCA,taskview_MissingData,related_taskview,cran,1.1.6,official_index,CRAN_Task_View_MissingData;cran,https://cran.r-project.org/package=qpNCA,2026-12-18
+qqman,visualization;genomics_variants,extended,cran,0.1.9,official_index,cran;curated_seed;GPTomics_bioSkills_primary_tools,https://cran.r-project.org/package=qqman,2026-12-18
 qrLMM,taskview_MixedModels,related_taskview,cran,2.3,official_index,CRAN_Task_View_MixedModels;cran,https://cran.r-project.org/package=qrLMM,2026-12-18
 qrNLMM,taskview_MixedModels,related_taskview,cran,4.0,official_index,CRAN_Task_View_MixedModels;cran,https://cran.r-project.org/package=qrNLMM,2026-12-18
 QRscore,bioconductor_catalog,discovery,bioc_software,1.6.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/QRscore.html,2026-12-18
@@ -4945,7 +4968,7 @@ queeems,bioconductor_catalog,discovery,bioc_software,1.2.0,official_index,bioc_s
 quickr,taskview_HighPerformanceComputing,related_taskview,cran,0.3.0,official_index,CRAN_Task_View_HighPerformanceComputing;cran,https://cran.r-project.org/package=quickr,2026-12-18
 quint,taskview_MachineLearning,related_taskview,cran,2.2.2,official_index,CRAN_Task_View_MachineLearning;cran,https://cran.r-project.org/package=quint,2026-12-18
 qusage,bioconductor_catalog,discovery,bioc_software,2.48.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/qusage.html,2026-12-18
-qvalue,bioconductor_catalog,discovery,bioc_software,2.46.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/qvalue.html,2026-12-18
+qvalue,clinical_statistics,extended,bioc_software,2.46.0,official_index,bioc_software;curated_seed;GPTomics_bioSkills_primary_tools,https://bioconductor.org/packages/release/bioc/html/qvalue.html,2026-12-18
 R.cache,taskview_ReproducibleResearch,related_taskview,cran,0.17.0,official_index,CRAN_Task_View_ReproducibleResearch;cran,https://cran.r-project.org/package=R.cache,2026-12-18
 R.rsp,taskview_ReproducibleResearch,related_taskview,cran,0.46.0,official_index,CRAN_Task_View_ReproducibleResearch;cran,https://cran.r-project.org/package=R.rsp,2026-12-18
 R0,taskview_Epidemiology,related_taskview,cran,1.3-1,official_index,CRAN_Task_View_Epidemiology;cran,https://cran.r-project.org/package=R0,2026-12-18
@@ -4967,6 +4990,7 @@ R6causal,taskview_MissingData,related_taskview,cran,0.8.4,official_index,CRAN_Ta
 ra4bayesmeta,taskview_MetaAnalysis,related_taskview,cran,1.0-8,official_index,CRAN_Task_View_MetaAnalysis;cran,https://cran.r-project.org/package=ra4bayesmeta,2026-12-18
 RABR,taskview_ClinicalTrials,related_taskview,cran,0.1.1,official_index,CRAN_Task_View_ClinicalTrials;cran,https://cran.r-project.org/package=RABR,2026-12-18
 RaCE.NMA,taskview_MetaAnalysis,related_taskview,cran,1.2.0,official_index,CRAN_Task_View_MetaAnalysis;cran,https://cran.r-project.org/package=RaCE.NMA,2026-12-18
+RADAR,bulk_transcriptomics;genomics_variants,extended,unresolved,,candidate,curated_seed;GPTomics_bioSkills_primary_tools,,
 RadData,taskview_ChemPhys,related_taskview,cran,1.0.2,official_index,CRAN_Task_View_ChemPhys;cran,https://cran.r-project.org/package=RadData,2026-12-18
 RadioGx,bioconductor_catalog,discovery,bioc_software,2.18.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/RadioGx.html,2026-12-18
 radsafer,taskview_ChemPhys,related_taskview,cran,2.4.1,official_index,CRAN_Task_View_ChemPhys;cran,https://cran.r-project.org/package=radsafer,2026-12-18
@@ -5181,6 +5205,7 @@ RFGeneRank,bioconductor_catalog,discovery,bioc_software,1.1.0,official_index,bio
 rflexscan,taskview_Spatial,related_taskview,cran,1.2.0,official_index,CRAN_Task_View_Spatial;cran,https://cran.r-project.org/package=rflexscan,2026-12-18
 RFLOMICS,multiomics,extended,bioc_software,1.6.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/RFLOMICS.html,2026-12-18
 Rforestry,taskview_MissingData,related_taskview,cran,0.11.1.0,official_index,CRAN_Task_View_MissingData;cran,https://cran.r-project.org/package=Rforestry,2026-12-18
+RforMassSpectrometry,github_discovery,discovery,github,0.2.5,github_candidate,github_description;review_required,https://github.com/rformassspectrometry/RforMassSpectrometry,2026-12-18
 RforProteomics,bioconductor_catalog,discovery,bioc_experiment,1.51.1,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/RforProteomics.html,2026-12-18
 rfPred,bioconductor_catalog,discovery,bioc_software,1.52.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/rfPred.html,2026-12-18
 rgbif,taskview_Spatial,related_taskview,cran,3.9.0,official_index,CRAN_Task_View_Spatial;cran,https://cran.r-project.org/package=rgbif,2026-12-18
@@ -5236,8 +5261,10 @@ ri16cod.db,bioconductor_catalog,discovery,bioc_annotation,3.4.0,official_index,b
 RiboCrypt,bioconductor_catalog,discovery,bioc_software,1.19.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/RiboCrypt.html,2026-12-18
 RiboDiPA,bioconductor_catalog,discovery,bioc_software,1.22.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/RiboDiPA.html,2026-12-18
 ribor,bioconductor_catalog,discovery,bioc_software,1.26.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ribor.html,2026-12-18
+riborex,bulk_transcriptomics,extended,unresolved,,candidate,curated_seed;GPTomics_bioSkills_primary_tools,,
 riboSeqR,bioconductor_catalog,discovery,bioc_software,1.48.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/riboSeqR.html,2026-12-18
 ribosomeProfilingQC,bioconductor_catalog,discovery,bioc_software,1.26.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ribosomeProfilingQC.html,2026-12-18
+riboWaltz,bulk_transcriptomics,extended,unresolved,,candidate,curated_seed;GPTomics_bioSkills_primary_tools,,
 ricecdf,bioconductor_catalog,discovery,bioc_annotation,2.18.0,official_index,bioc_annotation,https://bioconductor.org/packages/release/data/annotation/html/ricecdf.html,2026-12-18
 riceidconverter,omics_taskview,taskview,cran,1.1.1,official_index,CRAN_Omics_Task_View;cran,https://cran.r-project.org/package=riceidconverter,2026-12-18
 riceprobe,bioconductor_catalog,discovery,bioc_annotation,2.18.0,official_index,bioc_annotation,https://bioconductor.org/packages/release/data/annotation/html/riceprobe.html,2026-12-18
@@ -5304,7 +5331,7 @@ rnaseqcomp,bioconductor_catalog,discovery,bioc_software,1.44.0,official_index,bi
 RNAseqCovarImpute,bioconductor_catalog,discovery,bioc_software,1.12.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/RNAseqCovarImpute.html,2026-12-18
 RNAseqData.HNRNPC.bam.chr14,bioconductor_catalog,discovery,bioc_experiment,0.52.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/RNAseqData.HNRNPC.bam.chr14.html,2026-12-18
 RNAseqNet,omics_taskview,taskview,cran,0.1.5,official_index,CRAN_Omics_Task_View;CRAN_Task_View_MissingData;cran,https://cran.r-project.org/package=RNAseqNet,2026-12-18
-RNASeqPower,bioconductor_catalog,discovery,bioc_software,1.54.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/RNASeqPower.html,2026-12-18
+RNASeqPower,bulk_transcriptomics;clinical_statistics,extended,bioc_software,1.54.0,official_index,bioc_software;curated_seed;GPTomics_bioSkills_primary_tools,https://bioconductor.org/packages/release/bioc/html/RNASeqPower.html,2026-12-18
 RnaSeqSampleSize,bioconductor_catalog,discovery,bioc_software,2.24.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/RnaSeqSampleSize.html,2026-12-18
 RnaSeqSampleSizeData,bioconductor_catalog,discovery,bioc_experiment,1.46.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/RnaSeqSampleSizeData.html,2026-12-18
 RNAshapeQC,bioconductor_catalog,discovery,bioc_software,1.2.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/RNAshapeQC.html,2026-12-18
@@ -5484,7 +5511,7 @@ RVS,bioconductor_catalog,discovery,bioc_software,1.36.0,official_index,bioc_soft
 RweaveExtra,taskview_ReproducibleResearch,related_taskview,cran,1.3-1,official_index,CRAN_Task_View_ReproducibleResearch;cran,https://cran.r-project.org/package=RweaveExtra,2026-12-18
 RWeka,taskview_MachineLearning,related_taskview,cran,0.4-50,official_index,CRAN_Task_View_MachineLearning;cran,https://cran.r-project.org/package=RWeka,2026-12-18
 rwgcod.db,bioconductor_catalog,discovery,bioc_annotation,3.4.0,official_index,bioc_annotation,https://bioconductor.org/packages/release/data/annotation/html/rwgcod.db.html,2026-12-18
-rWikiPathways,bioconductor_catalog,discovery,bioc_software,1.34.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/rWikiPathways.html,2026-12-18
+rWikiPathways,pathways_networks,extended,bioc_software,1.34.0,official_index,bioc_software;curated_seed;GPTomics_bioSkills_primary_tools,https://bioconductor.org/packages/release/bioc/html/rWikiPathways.html,2026-12-18
 rxode2,taskview_HighPerformanceComputing;taskview_MixedModels,related_taskview,cran,5.1.8,official_index,CRAN_Task_View_HighPerformanceComputing;CRAN_Task_View_MixedModels;cran,https://cran.r-project.org/package=rxode2,2026-12-18
 s2,taskview_Spatial,related_taskview,cran,1.1.13,official_index,CRAN_Task_View_Spatial;cran,https://cran.r-project.org/package=s2,2026-12-18
 S4Arrays,bioconductor_catalog,discovery,bioc_software,1.14.3,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/S4Arrays.html,2026-12-18
@@ -5576,12 +5603,14 @@ scGraphVerse,bioconductor_catalog,discovery,bioc_software,1.4.0,official_index,b
 schex,bioconductor_catalog,discovery,bioc_software,1.28.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/schex.html,2026-12-18
 scHiCcompare,bioconductor_catalog,discovery,bioc_software,1.6.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/scHiCcompare.html,2026-12-18
 scHOT,single_cell,extended,bioc_software,1.26.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/scHOT.html,2026-12-18
+scico,visualization,extended,cran,1.5.0,official_index,cran;curated_seed;GPTomics_bioSkills_primary_tools,https://cran.r-project.org/package=scico,2026-12-18
 scider,bioconductor_catalog,discovery,bioc_software,1.12.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/scider.html,2026-12-18
 scifer,bioconductor_catalog,discovery,bioc_software,1.16.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/scifer.html,2026-12-18
 scINSIGHT,omics_taskview,taskview,cran,0.1.5,official_index,CRAN_Omics_Task_View;cran,https://cran.r-project.org/package=scINSIGHT,2026-12-18
 scLANE,bioconductor_catalog,discovery,bioc_software,1.3.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/scLANE.html,2026-12-18
 scLang,bioconductor_catalog,discovery,bioc_software,1.2.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/scLang.html,2026-12-18
 SCLCBam,bioconductor_catalog,discovery,bioc_experiment,1.46.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/SCLCBam.html,2026-12-18
+sclet,github_discovery,discovery,github,"1.3.0 person(given = ""Guangchuang"", family = ""Yu"", email = ""guangchuangyu@gmail.com"", role  = c(""aut"", ""cre""), comment = c(ORCID = ""0000-0002-6485-8781"")), person(given = ""Kaijia"", family = ""Huang"", email = ""2947569391@qq.com"", role  = ""ctb""), person(given = ""Nan"", family = ""He"", email = ""hinna@i.smu.edu.cn"", role  = ""ctb""), person(given = ""Ming"", family = ""Li"", email = ""limiang929@gmail.com"", role = ""ctb""), person(given = ""Junrui"", family = ""Li"", email = ""1523467190@qq.com"", role = ""ctb"") )",github_candidate,github_description;review_required,https://github.com/YuLab-SMU/sclet,2026-12-18
 scmap,single_cell,extended,bioc_software,1.36.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/scmap.html,2026-12-18
 scMerge,bioconductor_catalog,discovery,bioc_software,1.30.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/scMerge.html,2026-12-18
 scMET,bioconductor_catalog,discovery,bioc_software,1.15.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/scMET.html,2026-12-18
@@ -5594,7 +5623,7 @@ scone,bioconductor_catalog,discovery,bioc_software,1.38.0,official_index,bioc_so
 Sconify,bioconductor_catalog,discovery,bioc_software,1.34.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/Sconify.html,2026-12-18
 scop,github_discovery,discovery,github,0.9.2,github_candidate,github_description;review_required,https://github.com/mengxu98/scop,2026-12-18
 SCOPE,bioconductor_catalog,discovery,bioc_software,1.26.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/SCOPE.html,2026-12-18
-scoper,omics_taskview,taskview,cran,1.7.0,official_index,CRAN_Omics_Task_View;cran,https://cran.r-project.org/package=scoper,2026-12-18
+scoper,single_cell;genomics_variants,extended,cran,1.7.0,official_index,CRAN_Omics_Task_View;cran;curated_seed;GPTomics_bioSkills_primary_tools,https://cran.r-project.org/package=scoper,2026-12-18
 scorecardModelUtils,taskview_MissingData,related_taskview,cran,0.0.1.0,official_index,CRAN_Task_View_MissingData;cran,https://cran.r-project.org/package=scorecardModelUtils,2026-12-18
 scoreInvHap,bioconductor_catalog,discovery,bioc_software,1.36.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/scoreInvHap.html,2026-12-18
 scoup,bioconductor_catalog,discovery,bioc_software,1.8.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/scoup.html,2026-12-18
@@ -5616,7 +5645,7 @@ screenCounter,bioconductor_catalog,discovery,bioc_software,1.14.0,official_index
 ScreenR,bioconductor_catalog,discovery,bioc_software,1.16.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ScreenR.html,2026-12-18
 scRepertoire,single_cell,extended,bioc_software,2.10.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/scRepertoire.html,2026-12-18
 scRNAseq,single_cell,extended,bioc_experiment,2.28.0,official_index,bioc_experiment;curated_seed,https://bioconductor.org/packages/release/data/experiment/html/scRNAseq.html,2026-12-18
-scRNAseqApp,bioconductor_catalog,discovery,bioc_software,1.14.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/scRNAseqApp.html,2026-12-18
+scRNAseqApp,bioconductor_catalog,discovery,bioc_software,1.14.0,official_index,bioc_software;github_description,https://bioconductor.org/packages/release/bioc/html/scRNAseqApp.html,2026-12-18
 scruff,bioconductor_catalog,discovery,bioc_software,1.32.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/scruff.html,2026-12-18
 scry,bioconductor_catalog,discovery,bioc_software,1.26.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/scry.html,2026-12-18
 scShapes,bioconductor_catalog,discovery,bioc_software,1.20.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/scShapes.html,2026-12-18
@@ -5706,6 +5735,7 @@ shapr,taskview_MachineLearning,related_taskview,cran,1.1.0,official_index,CRAN_T
 shapviz,biomarker_ml,extended,cran,0.10.4,official_index,CRAN_Task_View_MachineLearning;cran;curated_seed,https://cran.r-project.org/package=shapviz,2026-12-18
 shard,taskview_HighPerformanceComputing,related_taskview,cran,0.2.0,official_index,CRAN_Task_View_HighPerformanceComputing;cran,https://cran.r-project.org/package=shard,2026-12-18
 SharedObject,bioconductor_catalog,discovery,bioc_software,1.28.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/SharedObject.html,2026-12-18
+shazam,single_cell;genomics_variants,extended,cran,1.4.0,official_index,cran;curated_seed;GPTomics_bioSkills_primary_tools,https://cran.r-project.org/package=shazam,2026-12-18
 SHDZ.db,bioconductor_catalog,discovery,bioc_annotation,3.2.3,official_index,bioc_annotation,https://bioconductor.org/packages/release/data/annotation/html/SHDZ.db.html,2026-12-18
 shiny.gosling,bioconductor_catalog,discovery,bioc_software,1.10.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/shiny.gosling.html,2026-12-18
 shinybiocloader,bioconductor_catalog,discovery,bioc_software,1.4.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/shinybiocloader.html,2026-12-18
@@ -5731,6 +5761,7 @@ sights,bioconductor_catalog,discovery,bioc_software,1.40.0,official_index,bioc_s
 sigminer,genomics_variants,extended,cran,2.4.1,official_index,CRAN_Omics_Task_View;cran;curated_seed;github_description,https://cran.r-project.org/package=sigminer,2026-12-18
 Signac,omics_taskview,taskview,cran,1.17.1,official_index,CRAN_Omics_Task_View;cran,https://cran.r-project.org/package=Signac,2026-12-18
 SignacX,omics_taskview,taskview,cran,2.2.5,official_index,CRAN_Omics_Task_View;cran,https://cran.r-project.org/package=SignacX,2026-12-18
+SignalingProfiler,github_discovery,discovery,github,"0.99.1 person(given = ""Veronica"", family = ""Venafra"", email = ""veronica.venafra@uniroma1.it"", role = c(""aut"", ""cre""), comment = c(ORCID = ""0000-0003-3830-618X"")), person(given = ""Francesca"", family = ""Sacco"", email = ""francesca.sacco@uniroma2.it"", role = c(""aut""), comment = c(ORCID = ""0000-0001-5586-9529"")), person(given = ""Livia"", family = ""Perfetto"", email = ""livia.perfetto@uniroma1.it"", role = c(""aut""), comment = c(ORCID = ""0000-0003-4392-8725"")))",github_candidate,github_description;review_required,https://github.com/SaccoPerfettoLab/SignalingProfiler,2026-12-18
 signatureSearch,bioconductor_catalog,discovery,bioc_software,1.28.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/signatureSearch.html,2026-12-18
 signatureSearchData,bioconductor_catalog,discovery,bioc_experiment,1.28.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/signatureSearchData.html,2026-12-18
 signeR,bioconductor_catalog,discovery,bioc_software,2.16.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/signeR.html,2026-12-18
@@ -5878,7 +5909,7 @@ soybeanprobe,bioconductor_catalog,discovery,bioc_annotation,2.18.0,official_inde
 sp,taskview_Spatial,related_taskview,cran,2.2-4,official_index,CRAN_Task_View_Spatial;cran,https://cran.r-project.org/package=sp,2026-12-18
 sp23design,taskview_ExperimentalDesign,related_taskview,cran,0.9-1,official_index,CRAN_Task_View_ExperimentalDesign;cran,https://cran.r-project.org/package=sp23design,2026-12-18
 spacedeconv,github_discovery,discovery,github,1.0.0,github_candidate,github_description;review_required,https://github.com/omnideconv/spacedeconv,2026-12-18
-SpaceMarkers,bioconductor_catalog,discovery,bioc_software,2.4.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/SpaceMarkers.html,2026-12-18
+SpaceMarkers,bioconductor_catalog,discovery,bioc_software,2.4.0,official_index,bioc_software;github_description,https://bioconductor.org/packages/release/bioc/html/SpaceMarkers.html,2026-12-18
 spacetime,taskview_MissingData;taskview_Spatial,related_taskview,cran,1.3-4,official_index,CRAN_Task_View_MissingData;CRAN_Task_View_Spatial;cran,https://cran.r-project.org/package=spacetime,2026-12-18
 SpaceTrooper,bioconductor_catalog,discovery,bioc_software,1.4.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/SpaceTrooper.html,2026-12-18
 spacexr,spatial_omics,extended,bioc_software,1.6.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/spacexr.html,2026-12-18
@@ -5954,7 +5985,7 @@ speff2trial,taskview_ClinicalTrials,related_taskview,cran,1.0.5,official_index,C
 SPEM,bioconductor_catalog,discovery,bioc_software,1.54.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/SPEM.html,2026-12-18
 sperrorest,taskview_Spatial,related_taskview,cran,3.0.5,official_index,CRAN_Task_View_Spatial;cran,https://cran.r-project.org/package=sperrorest,2026-12-18
 sphet,taskview_MixedModels;taskview_Spatial,related_taskview,cran,2.1-1,official_index,CRAN_Task_View_MixedModels;CRAN_Task_View_Spatial;cran,https://cran.r-project.org/package=sphet,2026-12-18
-SPIA,bioconductor_catalog,discovery,bioc_software,2.66.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/SPIA.html,2026-12-18
+SPIA,pathways_networks,extended,bioc_software,2.66.0,official_index,bioc_software;curated_seed;GPTomics_bioSkills_primary_tools,https://bioconductor.org/packages/release/bioc/html/SPIA.html,2026-12-18
 SPIAT,spatial_omics,extended,bioc_software,1.16.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/SPIAT.html,2026-12-18
 SPICEY,bioconductor_catalog,discovery,bioc_software,1.4.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/SPICEY.html,2026-12-18
 spicyR,spatial_omics,extended,bioc_software,2.0.3,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/spicyR.html,2026-12-18
@@ -6017,7 +6048,7 @@ ssgraph,taskview_Bayesian;taskview_HighPerformanceComputing;taskview_MachineLear
 ssifs,taskview_MetaAnalysis,related_taskview,cran,1.0.5,official_index,CRAN_Task_View_MetaAnalysis;cran,https://cran.r-project.org/package=ssifs,2026-12-18
 ssize,bioconductor_catalog,discovery,bioc_software,1.88.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ssize.html,2026-12-18
 ssize.fdr,omics_taskview,taskview,cran,1.3,official_index,CRAN_Omics_Task_View;CRAN_Task_View_ExperimentalDesign;cran,https://cran.r-project.org/package=ssize.fdr,2026-12-18
-ssizeRNA,taskview_ExperimentalDesign,related_taskview,cran,1.3.3,official_index,CRAN_Task_View_ExperimentalDesign;cran,https://cran.r-project.org/package=ssizeRNA,2026-12-18
+ssizeRNA,bulk_transcriptomics;clinical_statistics,extended,cran,1.3.3,official_index,CRAN_Task_View_ExperimentalDesign;cran;curated_seed;GPTomics_bioSkills_primary_tools,https://cran.r-project.org/package=ssizeRNA,2026-12-18
 ssMousetrack,taskview_Bayesian,related_taskview,cran,1.1.7,official_index,CRAN_Task_View_Bayesian;cran,https://cran.r-project.org/package=ssMousetrack,2026-12-18
 ssmrob,taskview_Robust,related_taskview,cran,1.0,official_index,CRAN_Task_View_Robust;cran,https://cran.r-project.org/package=ssmrob,2026-12-18
 SSN2,taskview_Spatial,related_taskview,cran,0.5.0,official_index,CRAN_Task_View_Spatial;cran,https://cran.r-project.org/package=SSN2,2026-12-18
@@ -6261,7 +6292,7 @@ tidyCoverage,bioconductor_catalog,discovery,bioc_software,1.10.0,official_index,
 tidyestimate,omics_taskview,taskview,cran,1.1.1,official_index,CRAN_Omics_Task_View;cran,https://cran.r-project.org/package=tidyestimate,2026-12-18
 tidyexposomics,bioconductor_catalog,discovery,bioc_software,1.2.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/tidyexposomics.html,2026-12-18
 tidyFlowCore,bioconductor_catalog,discovery,bioc_software,1.8.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/tidyFlowCore.html,2026-12-18
-tidygate,github_discovery,discovery,github,"1.0.20 c(person(given = ""Stefano"", family = ""Mangiola"", role = ""aut"", email = ""mangiolastefano@gmail.com""), person(given = ""Wajid"", family = ""Jawaid"", role = ""ctb""), person(given = ""William"", family = ""Hutchison"", role = c(""cre"", ""aut""), email = ""hutchison.w@wehi.edu.au"", comment = c(ORCID = ""0009-0001-6242-4269"")) )",github_candidate,github_description;review_required,https://github.com/stemangiola/tidygate,2026-12-18
+tidygate,github_discovery,discovery,cran,1.0.19,official_index,cran;github_description;review_required,https://cran.r-project.org/package=tidygate,2026-12-18
 tidygraph,taskview_NetworkAnalysis;taskview_Spatial,related_taskview,cran,1.3.1,official_index,CRAN_Task_View_NetworkAnalysis;CRAN_Task_View_Spatial;cran,https://cran.r-project.org/package=tidygraph,2026-12-18
 tidymodels,biomarker_ml,core,cran,1.5.0,official_index,CRAN_Task_View_MachineLearning;CRAN_Task_View_Spatial;cran;curated_seed,https://cran.r-project.org/package=tidymodels,2026-12-18
 tidyomics,omics_infrastructure,extended,bioc_software,1.10.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/tidyomics.html,2026-12-18
@@ -6279,11 +6310,13 @@ tidyterra,taskview_Spatial,related_taskview,cran,1.3.1,official_index,CRAN_Task_
 tidytlg,taskview_ClinicalTrials,related_taskview,cran,0.12.0,official_index,CRAN_Task_View_ClinicalTrials;cran,https://cran.r-project.org/package=tidytlg,2026-12-18
 tidytree,taskview_Phylogenetics,related_taskview,cran,0.5.0,official_index,CRAN_Task_View_Phylogenetics;cran,https://cran.r-project.org/package=tidytree,2026-12-18
 tidyverse,data_io,core,cran,2.0.0,official_index,CRAN_Task_View_ChemPhys;cran;curated_seed,https://cran.r-project.org/package=tidyverse,2026-12-18
+tigger,single_cell;genomics_variants,extended,cran,1.2.0,official_index,cran;curated_seed;GPTomics_bioSkills_primary_tools,https://cran.r-project.org/package=tigger,2026-12-18
 tigre,bioconductor_catalog,discovery,bioc_software,1.68.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/tigre.html,2026-12-18
 tigris,taskview_Spatial,related_taskview,cran,2.3.0,official_index,CRAN_Task_View_Spatial;cran,https://cran.r-project.org/package=tigris,2026-12-18
 tikzDevice,taskview_ReproducibleResearch,related_taskview,cran,0.12.6,official_index,CRAN_Task_View_ReproducibleResearch;cran,https://cran.r-project.org/package=tikzDevice,2026-12-18
 TileDBArray,bioconductor_catalog,discovery,bioc_software,1.24.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/TileDBArray.html,2026-12-18
 tilingArray,bioconductor_catalog,discovery,bioc_software,1.92.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/tilingArray.html,2026-12-18
+tima,github_discovery,discovery,github,"2.13.0.9000 person( given = ""Adriano"", family = ""Rutz"", email = ""adafede@gmail.com"", role = c(""aut"", ""cre""), comment = c(ORCID = ""0000-0003-0443-9902"") ), person( given = ""Pierre-Marie"", family = ""Allard"", email = ""pierre-marie.allard@unifr.ch"", role = ""ctb"", comment = c(ORCID = ""0000-0003-3389-2191"") ) )",github_candidate,github_description;review_required,https://github.com/taxonomicallyinformedannotation/tima,2026-12-18
 timecourse,bulk_transcriptomics,extended,bioc_software,1.86.0,official_index,bioc_software;curated_seed,https://bioconductor.org/packages/release/bioc/html/timecourse.html,2026-12-18
 timecoursedata,bioconductor_catalog,discovery,bioc_experiment,1.24.0,official_index,bioc_experiment,https://bioconductor.org/packages/release/data/experiment/html/timecoursedata.html,2026-12-18
 timeOmics,bioconductor_catalog,discovery,bioc_software,1.26.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/timeOmics.html,2026-12-18
@@ -6556,7 +6589,7 @@ viridis,visualization,extended,cran,0.6.5,official_index,CRAN_Task_View_Spatial;
 viscomp,taskview_MetaAnalysis,related_taskview,cran,1.0.0,official_index,CRAN_Task_View_MetaAnalysis;cran,https://cran.r-project.org/package=viscomp,2026-12-18
 ViSEAGO,bioconductor_catalog,discovery,bioc_software,1.28.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/ViSEAGO.html,2026-12-18
 VisiumIO,bioconductor_catalog,discovery,bioc_software,1.10.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/VisiumIO.html,2026-12-18
-visiumStitched,bioconductor_catalog,discovery,bioc_software,1.6.1,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/visiumStitched.html,2026-12-18
+visiumStitched,bioconductor_catalog,discovery,bioc_software,1.6.1,official_index,bioc_software;github_description,https://bioconductor.org/packages/release/bioc/html/visiumStitched.html,2026-12-18
 visNetwork,taskview_NetworkAnalysis,related_taskview,cran,2.1.4,official_index,CRAN_Task_View_NetworkAnalysis;cran,https://cran.r-project.org/package=visNetwork,2026-12-18
 vissE,bioconductor_catalog,discovery,bioc_software,1.22.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/vissE.html,2026-12-18
 VISTA,bioconductor_catalog,discovery,bioc_software,1.2.0,official_index,bioc_software,https://bioconductor.org/packages/release/bioc/html/VISTA.html,2026-12-18

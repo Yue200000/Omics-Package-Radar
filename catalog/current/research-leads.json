@@ -33,10 +33,12 @@
     "updated": "2026-12-18T13:53:43Z",
     "stars": 23,
     "default_branch": "main",
-    "package": null,
-    "description_checked": null,
+    "package": "AMRgen",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "0.1.0.9000",
+    "license": "GPL-3 | file LICENSE"
   },
   {
     "id": "github:ARPAH-PROSPR-TA2a/omics_data_processing_qc",
@@ -85,10 +87,12 @@
     "updated": "2026-12-17T20:45:27Z",
     "stars": 3,
     "default_branch": "main",
-    "package": null,
-    "description_checked": null,
+    "package": "cascade",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "0.0.0.9003 person(\"Adriano\", \"Rutz\", , \"adafede@gmail.com\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0003-0443-9902\"))",
+    "license": "AGPL (>= 3)"
   },
   {
     "id": "github:Adafede/sapid",
@@ -215,10 +219,12 @@
     "updated": "2026-12-17T16:25:33Z",
     "stars": 15,
     "default_branch": "main",
-    "package": null,
-    "description_checked": null,
+    "package": "FLASHMM",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "2.0.0 person(\"Changjiang\", \"Xu\", email = \"changjiang.xu@utoronto.ca\", role = c(\"aut\", \"cre\")), person(\"Delaram\", \"Pouyabahar\", email = \"d.pouyabahar@mail.utoronto.ca\", role = \"ctb\"), person(\"Veronique\", \"Voisin\", email = \"veronique.voisin@gmail.com\", role = \"ctb\"), person(\"Gary\", \"Bader\", email = \"gary.bader@utoronto.ca\", role = \"ctb\"))",
+    "license": "MIT + file LICENSE"
   },
   {
     "id": "github:BerendVeldthuis/J2P4casusTranscriptomics",
@@ -413,9 +419,7 @@
     "package": "microeco",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "2.5.1 person(\"Felipe\", \"R. P. Mansoldo\", role = \"ctb\", email = \"mansoldo@micro.ufrj.br\"), person(\"Minjie\", \"Yao\", role = \"ctb\", email = \"yaomj@fafu.edu.cn\"), person(\"Xiangzhen\", \"Li\", role = \"ctb\", email = \"lixz@fafu.edu.cn\") )",
-    "license": "GPL-3"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:Choroning/25Fall_Convergence-Informatics",
@@ -451,10 +455,12 @@
     "updated": "2026-12-17T15:33:03Z",
     "stars": 13,
     "default_branch": "devel",
-    "package": null,
-    "description_checked": null,
+    "package": "drugfindR",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "1.0.0 person(given = c(\"Ali\", \"Sajid\"), family = \"Imami\", role = c(\"aut\", \"cre\"), email = \"Ali.Sajid.Imami@gmail.com\", comment = c(ORCID = \"0000-0003-3684-3539\")), person(given = c(\"Smita\"), family = \"Sahay\", role = c(\"aut\"), email = \"Smita.Sahay@rockets.utoledo.edu\", comment = c(ORCID = \"0009-0003-4377-8963\")), person(given = c(\"Justin\", \"Fortune\"), family = \"Creeden\", role = c(\"aut\"), email = \"Justin.Creeden@rockets.utoledo.edu\", comment = c(ORCID = \"0000-0003-3123-8401\")), person(given = c(\"Robert\", \"Erne\"), family = \"McCullumsmith\", role = c(\"ctb\", \"fnd\"), email = \"Robert.McCullumsmith@utoledo.edu\", comment = c(ORCID = \"0000-0001-6921-7150\")) )",
+    "license": "GPL-3 + file LICENSE"
   },
   {
     "id": "github:Contrerasjpg/mini-shotgun-mouse-fiber",
@@ -594,10 +600,12 @@
     "updated": "2026-12-15T22:03:06Z",
     "stars": 10,
     "default_branch": "main",
-    "package": null,
-    "description_checked": null,
+    "package": "SpaceMarkers",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "2.3.4 person(given = \"Atul\", family = \"Deshpande\", email = \"adeshpande@jhu.edu\", role = c(\"aut\", \"cre\"), comment = c(ORCID=\"0000-0001-5144-6924\")), person(given = \"Orian\", family = \"Stapleton\", email = \"ostaple1@jh.edu\", role = \"aut\"), person(given = \"Ludmila\", family = \"Danilova\", email = \"ldanilo1@jhmi.edu\", role = \"ctb\"), person(given = \"Dmitrijs\", family = \"Lvovs\", email = \"dlvovs1@jh.edu\", role = \"ctb\", comment = c(ORCID = \"0009-0003-2152-6853\")) )",
+    "license": "MIT + file LICENSE"
   },
   {
     "id": "github:DrJz1314/glioma-ferroptosis-prognosis",
@@ -762,6 +770,19 @@
     "url": "https://github.com/Finnish-Society-for-Bioinformatics/website",
     "updated": "2026-12-18T13:53:41Z",
     "stars": 2,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-18"
+  },
+  {
+    "id": "github:FrancescoFavagrossa/ERBB2-amplified-breast-cancer-RNAseq",
+    "kind": "github",
+    "title": "FrancescoFavagrossa/ERBB2-amplified-breast-cancer-RNAseq",
+    "url": "https://github.com/FrancescoFavagrossa/ERBB2-amplified-breast-cancer-RNAseq",
+    "updated": "2026-12-18T14:24:48Z",
+    "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
@@ -1091,9 +1112,7 @@
     "package": "spatialLIBD",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "1.27.5",
-    "license": "Artistic-2.0"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:LieberInstitute/visiumStitched",
@@ -1103,10 +1122,12 @@
     "updated": "2026-12-15T19:21:02Z",
     "stars": 4,
     "default_branch": "devel",
-    "package": null,
-    "description_checked": null,
+    "package": "visiumStitched",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "1.7.3",
+    "license": "Artistic-2.0"
   },
   {
     "id": "github:Lingyun-Luo/nos3-hfpef-c5ar1-transcriptomics",
@@ -1272,10 +1293,12 @@
     "updated": "2026-12-16T13:12:20Z",
     "stars": 9,
     "default_branch": "develop",
-    "package": null,
-    "description_checked": null,
+    "package": "MotrpacBicQC",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "2.1.0",
+    "license": "MIT + file LICENSE"
   },
   {
     "id": "github:MojtabaRanjbari/drg-proteomics",
@@ -1428,10 +1451,12 @@
     "updated": "2026-12-18T11:29:07Z",
     "stars": 15,
     "default_branch": "main",
-    "package": null,
-    "description_checked": null,
+    "package": "SignalingProfiler",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "0.99.1 person(given = \"Veronica\", family = \"Venafra\", email = \"veronica.venafra@uniroma1.it\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0003-3830-618X\")), person(given = \"Francesca\", family = \"Sacco\", email = \"francesca.sacco@uniroma2.it\", role = c(\"aut\"), comment = c(ORCID = \"0000-0001-5586-9529\")), person(given = \"Livia\", family = \"Perfetto\", email = \"livia.perfetto@uniroma1.it\", role = c(\"aut\"), comment = c(ORCID = \"0000-0003-4392-8725\")))",
+    "license": "GPL-3"
   },
   {
     "id": "github:SamSaSaM/breast-cancer-spatial-transcriptomics-R",
@@ -1470,9 +1495,7 @@
     "package": "sigminer",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "2.4.1 person(\"Shixiang\", \"Wang\", , \"w_shixiang@163.com\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0001-9855-7357\")), person(\"Ziyu\", \"Tao\", , \"taozy@shanghaitech.edu.cn\", role = \"aut\", comment = c(ORCID = \"0000-0003-3272-1227\")), person(\"Huimin\", \"Li\", , \"lihm@shanghaitech.edu.cn\", role = \"aut\", comment = c(ORCID = \"0000-0003-1683-9057\")), person(\"Tao\", \"Wu\", , \"wutao2@shanghaitech.edu.cn\", role = \"aut\", comment = c(ORCID = \"0000-0002-8999-9628\")), person(\"Xue-Song\", \"Liu\", role = c(\"aut\", \"ctb\"), comment = c(ORCID = \"0000-0002-7736-0077\")), person(\"Anand\", \"Mayakonda\", role = \"ctb\") )",
-    "license": "MIT + file LICENSE"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:StaceyKeenan/Dysferlinopathy-Serum-Biomarker",
@@ -1641,9 +1664,7 @@
     "package": "clusterProfiler",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "4.23.1.003 person(given = \"Guangchuang\", family = \"Yu\",        email = \"guangchuangyu@gmail.com\",   role  = c(\"aut\", \"cre\", \"cph\"), comment = c(ORCID = \"0000-0002-6485-8781\")), person(given = \"Li-Gen\",      family = \"Wang\",      email = \"reeganwang020@gmail.com\",   role  = \"ctb\"), person(given = \"Giovanni\",    family = \"Dall'Olio\", email = \"giovanni.dallolio@upf.edu\", role = \"ctb\"), person(given = \"Qianwen\",     family = \"Wang\",      email = \"treywea@gmail.com\",         role = \"ctb\"), person(given = \"Wanqian\",     family = \"Wei\",       email = \"altair_wei@outlook.com\",    role = \"ctb\"), person(given = \"Chun-Hui\",    family = \"Gao\",       email = \"gaospecial@gmail.com\",      role = \"ctb\", comment = c(ORCID = \"0000-0002-1445-7939\")) )",
-    "license": "Artistic-2.0"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:YuLab-SMU/ggsc",
@@ -1656,9 +1677,7 @@
     "package": "ggsc",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "1.13.0 person(\"Guangchuang\", \"Yu\", email = \"guangchuangyu@gmail.com\", role = c(\"aut\", \"cre\", \"cph\"), comment = c(ORCID = \"0000-0002-6485-8781\") ), person(\"Shuangbin\", \"Xu\", email = \"xshuangbin@163.com\", role = \"aut\", comment = c(ORCID=\"0000-0003-3513-5362\") ), person(\"Noriaki\", \"Sato\", email = \"nori@hgc.jp\", role = \"ctb\") )",
-    "license": "Artistic-2.0"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:YuLab-SMU/sclet",
@@ -1668,10 +1687,12 @@
     "updated": "2026-12-16T11:53:59Z",
     "stars": 25,
     "default_branch": "devel",
-    "package": null,
-    "description_checked": null,
+    "package": "sclet",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "1.3.0 person(given = \"Guangchuang\", family = \"Yu\", email = \"guangchuangyu@gmail.com\", role  = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0002-6485-8781\")), person(given = \"Kaijia\", family = \"Huang\", email = \"2947569391@qq.com\", role  = \"ctb\"), person(given = \"Nan\", family = \"He\", email = \"hinna@i.smu.edu.cn\", role  = \"ctb\"), person(given = \"Ming\", family = \"Li\", email = \"limiang929@gmail.com\", role = \"ctb\"), person(given = \"Junrui\", family = \"Li\", email = \"1523467190@qq.com\", role = \"ctb\") )",
+    "license": "Artistic-2.0"
   },
   {
     "id": "github:Zhanzhang-2020/Pediatric-Sarcoma",
@@ -1996,9 +2017,7 @@
     "package": "dada2",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "1.43.1",
-    "license": "LGPL-2"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:benson960922fan-ai/IF-cortex-multiomics",
@@ -2037,9 +2056,20 @@
     "package": "omicsplayground",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "{VERSION}",
-    "license": "Dual Commercial and Non-Commercial"
+    "last_seen": "2026-12-18"
+  },
+  {
+    "id": "github:bioc/tidySingleCellExperiment",
+    "kind": "github",
+    "title": "bioc/tidySingleCellExperiment",
+    "url": "https://github.com/bioc/tidySingleCellExperiment",
+    "updated": "2026-12-18T13:29:11Z",
+    "stars": 0,
+    "default_branch": "devel",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:biogoship/Prochlorococcus-Nutrient-Trait-Analysis",
@@ -2104,9 +2134,7 @@
     "package": "infercnv",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "1.23.0",
-    "license": "BSD_3_clause + file LICENSE"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:califano-lab/PISCES",
@@ -2119,9 +2147,7 @@
     "package": "PISCES",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "1.0.1 person(\"Luka\", \"Jovanovic\", , \"lj2642@columbia.edu\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0009-0000-1692-1523\"))",
-    "license": "MIT + file LICENSE"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:cantinilab/HuMMuS",
@@ -2134,9 +2160,7 @@
     "package": "HuMMuS",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "0.0.2 family = \"Trimbour\", email = \"remi.trimbour@pasteur.fr\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0001-8770-8412\"))",
-    "license": "AGPL (>= 3)"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:carolinapalaciosm/LLC1-passage-dependent-transcriptomics",
@@ -2172,10 +2196,12 @@
     "updated": "2026-12-17T14:55:38Z",
     "stars": 13,
     "default_branch": "master",
-    "package": null,
-    "description_checked": null,
+    "package": "PAMES",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "4.1.1 email=\"dario.romagnoli@unifi.it\"), person(\"Matteo\", \"Benelli\", role=\"aut\"), person(\"Francesca\", \"Demichelis\", role=\"aut\"))",
+    "license": "GPL (>= 3)"
   },
   {
     "id": "github:cherrypi984/dr-circadian-rhythm-analysis",
@@ -2367,10 +2393,12 @@
     "updated": "2026-12-17T08:10:05Z",
     "stars": 6,
     "default_branch": "main",
-    "package": null,
-    "description_checked": null,
+    "package": "GateLabR",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "1.6.11 person(\"David\", \"Priest\", email = \"david.priest898@gmail.com\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0003-0095-6718\"))",
+    "license": "MIT + file LICENSE"
   },
   {
     "id": "github:depaulats/Genomica",
@@ -2422,9 +2450,7 @@
     "package": "SpatialEcoTyper",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "1.0.6 person(\"Wubing\", \"Zhang\",  , \"wzhang39@stanford.edu\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0003-2233-299X\")) )",
-    "license": "STANFORD NON-COMMERCIAL SOFTWARE LICENSE AGREEMENT"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:drieslab/spatialDWLS",
@@ -2463,9 +2489,7 @@
     "package": "myTAI",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "2.3.8",
-    "license": "GPL-2"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:drostlab/orthologr",
@@ -2478,9 +2502,7 @@
     "package": "orthologr",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "0.4.4",
-    "license": "GPL-2"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:ecanteri/Burials",
@@ -2568,6 +2590,19 @@
     "updated": "2026-12-11T20:00:36Z",
     "stars": 0,
     "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-18"
+  },
+  {
+    "id": "github:emosca-cnr/margheRita",
+    "kind": "github",
+    "title": "emosca-cnr/margheRita",
+    "url": "https://github.com/emosca-cnr/margheRita",
+    "updated": "2026-12-18T14:29:42Z",
+    "stars": 1,
+    "default_branch": "master",
     "package": null,
     "description_checked": null,
     "status": "review_required",
@@ -2698,10 +2733,12 @@
     "updated": "2026-12-12T06:13:42Z",
     "stars": 8,
     "default_branch": "main",
-    "package": null,
-    "description_checked": null,
+    "package": "glycoverse",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "0.3.5.9000 person(\"Bin\", \"Fu\", , \"23110220018@m.fudan.edu.cn\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0001-8567-2997\"))",
+    "license": "MIT + file LICENSE"
   },
   {
     "id": "github:glycoverse/glydet",
@@ -2821,6 +2858,19 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:hadexversum/HRaDeX",
+    "kind": "github",
+    "title": "hadexversum/HRaDeX",
+    "url": "https://github.com/hadexversum/HRaDeX",
+    "updated": "2026-12-18T13:37:03Z",
+    "stars": 2,
+    "default_branch": "master",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-18"
+  },
+  {
     "id": "github:hanbalahmad/scRNAseq-GSE138852",
     "kind": "github",
     "title": "hanbalahmad/scRNAseq-GSE138852",
@@ -2922,9 +2972,7 @@
     "package": "Tweedieverse",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "0.99.3",
-    "license": "MIT + file LICENSE"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:hocininesrine08-max/ScleroProt-bioinformatics-proteomic-analysis-M2intership",
@@ -3012,10 +3060,12 @@
     "updated": "2026-12-18T08:32:04Z",
     "stars": 13,
     "default_branch": "devel",
-    "package": null,
-    "description_checked": null,
+    "package": "MetFamily",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "0.99.16",
+    "license": "GPL (>= 2)"
   },
   {
     "id": "github:irenegravili-rgb/bdnf_ko_drerio",
@@ -3035,7 +3085,7 @@
     "kind": "github",
     "title": "irenemei/NMA_analysis",
     "url": "https://github.com/irenemei/NMA_analysis",
-    "updated": "2026-12-17T10:59:22Z",
+    "updated": "2026-12-18T14:25:10Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
@@ -3054,9 +3104,7 @@
     "package": "Gviz",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "1.59.0 person(\"Steffen\", \"Durinck\", role=\"aut\"), person(\"Robert\", \"Ivanek\", role=c(\"aut\", \"cre\"), email=\"robert.ivanek@unibas.ch\", comment=c(ORCID=\"0000-0002-8403-056X\")), person(\"Arne\", \"Mueller\", role=\"aut\"), person(\"Steve\", \"Lianoglou\", role=\"aut\"), person(\"Ge\", \"Tan\", role=\"aut\"), person(\"Lance\", \"Parsons\", role=\"aut\"), person(\"Shraddha\", \"Pai\", role=\"aut\"), person(\"Thomas\", \"McCarthy\", role=\"ctb\"), person(\"Felix\", \"Ernst\", role=\"ctb\"), person(\"Mike\", \"Smith\", role=\"ctb\"))",
-    "license": "Artistic-2.0"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:jaenice94/meta_metabolomics_PRS",
@@ -3131,10 +3179,12 @@
     "updated": "2026-12-17T16:26:47Z",
     "stars": 6,
     "default_branch": "devel",
-    "package": null,
-    "description_checked": null,
+    "package": "scRNAseqApp",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "1.15.7 c(person(given = \"Jianhong\", family = \"Ou\", role = c(\"aut\", \"cre\"), email = \"jou@morgridge.org\", comment=c(ORCID=\"0000-0002-8652-2488\")), person(given='Kenneth', family='Poss', email='kposs@morgridge.org', role=c('fnd')))",
+    "license": "GPL-3"
   },
   {
     "id": "github:jinalshah05/SpaGMD",
@@ -3316,9 +3366,7 @@
     "package": "OmicSelector",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "2.6.12",
-    "license": "MIT + file LICENSE"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:leogg738/lpe18-1-endometrioma-omics",
@@ -3357,9 +3405,7 @@
     "package": "MSnbase",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "2.41.2",
-    "license": "Artistic-2.0"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:lgatto/pRoloc",
@@ -3369,10 +3415,12 @@
     "updated": "2026-12-11T18:51:45Z",
     "stars": 18,
     "default_branch": "devel",
-    "package": null,
-    "description_checked": null,
+    "package": "pRoloc",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "1.55.0 email = \"laurent.gatto@uclouvain.be\", role = \"aut\"), person(given = \"Lisa\", family =\"Breckels\", email = \"lms79@cam.ac.uk\", role = c(\"aut\", \"cre\")), person(given = \"Thomas\", family =\"Burger\", email = \"Thomas.BURGER@cea.fr\", role = \"ctb\"), person(given = \"Samuel\", family =\"Wieczorek\", email = \"samuel.wieczorek@cea.fr\", role = \"ctb\"), person(given = \"Charlotte\", family =\"Hutchings\", email = \"ch941@cam.ac.uk\", role = \"ctb\"), person(given = \"Oliver\", family =\"Crook\", email = \"oliver.crook@stats.ox.ac.uk\", role = \"aut\"))",
+    "license": "GPL-2"
   },
   {
     "id": "github:linzh513/AH_atlas",
@@ -3450,9 +3498,7 @@
     "package": "ggvolc",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "0.4.0 email = \"theodosiou@evolbio.mpg.de\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0001-6418-4652\"))",
-    "license": "MIT + file LICENSE"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:luhann/codasim",
@@ -3582,9 +3628,7 @@
     "package": "scop",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "0.9.2",
-    "license": "GPL (>= 3)"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:microbiome/multiomics-lesson",
@@ -3714,9 +3758,7 @@
     "package": "locuszoomr",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "1.4.0 c(person(given = \"Myles\",family = \"Lewis\", role = c(\"aut\", \"cre\"), email = \"myles.lewis@qmul.ac.uk\", comment = c(ORCID = \"0000-0001-9365-5345\")), person(given = \"Tom\",family = \"Willis\", role = c(\"ctb\")) )",
-    "license": "GPL (>= 3)"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:naiem-99/V.cholerae-Transcriptomics",
@@ -3742,9 +3784,7 @@
     "package": "canvasXpress",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "1.76.0",
-    "license": "GPL-3"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:nfdi4health/dsBiomarker",
@@ -3874,9 +3914,7 @@
     "package": "spacedeconv",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "1.0.0",
-    "license": "GPL-3 + file LICENSE"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:overfitandchilll/parkinsons-voice-classification",
@@ -4016,10 +4054,12 @@
     "updated": "2026-12-16T16:49:41Z",
     "stars": 18,
     "default_branch": "master",
-    "package": null,
-    "description_checked": null,
+    "package": "proteoQ",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "2.1.4 person(given = \"Qiang\", family = \"Zhang\", role = c(\"aut\", \"cre\"), email = \"qzhang503@gmail.com\", comment = c(ORCID = \"0000-0001-7046-4378\"))",
+    "license": "MIT + file LICENSE"
   },
   {
     "id": "github:raymondotoo/Cloud-Based-NGS-Pipeline-Development",
@@ -4045,9 +4085,7 @@
     "package": "GSVA",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "3.1.11",
-    "license": "Artistic-2.0"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:redlat2git/plasma-proteomics-pipeline",
@@ -4083,10 +4121,12 @@
     "updated": "2026-12-11T15:07:24Z",
     "stars": 5,
     "default_branch": "main",
-    "package": null,
-    "description_checked": null,
+    "package": "MsExperiment",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "1.17.2",
+    "license": "Artistic-2.0"
   },
   {
     "id": "github:rformassspectrometry/MsStash",
@@ -4109,10 +4149,12 @@
     "updated": "2026-12-15T19:13:13Z",
     "stars": 22,
     "default_branch": "main",
-    "package": null,
-    "description_checked": null,
+    "package": "RforMassSpectrometry",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "0.2.5",
+    "license": "Artistic-2.0"
   },
   {
     "id": "github:rformassspectrometry/RmzTabM",
@@ -4135,10 +4177,12 @@
     "updated": "2026-12-16T01:34:53Z",
     "stars": 9,
     "default_branch": "master",
-    "package": null,
-    "description_checked": null,
+    "package": "DuffyTools",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "1.9.3",
+    "license": "GPL (>= 2)"
   },
   {
     "id": "github:robievasquez/probiotics_HA114",
@@ -4369,10 +4413,12 @@
     "updated": "2026-12-18T13:49:05Z",
     "stars": 8,
     "default_branch": "main",
-    "package": null,
-    "description_checked": null,
+    "package": "holoReg",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "2.0.6 person(given = \"Yabing\", family = \"Song\", role = c(\"aut\", \"cre\"), email = \"songyb0519@gmail.com\")",
+    "license": "GPL (>= 3)"
   },
   {
     "id": "github:shuragc/MDS-Sweet-CrossOrgan-MultiOmics",
@@ -4502,9 +4548,7 @@
     "package": "hdWGCNA",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "0.4.13 person(\"Sam\", \"Morabito\", , \"smorabit@uci.edu\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0002-7768-4856\")), person(\"Zechuan\", \"Shi\", , \"zechuas@uci.edu\", role = c(\"ctb\"), comment = c(ORCID = \"0000-0002-2844-5816\")), person(\"Swarup Lab\", role = \"fnd\") )",
-    "license": "GNU GPLv3"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:sofiaengl/Applied-Bioinformatics",
@@ -4530,9 +4574,7 @@
     "package": "tidygate",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "1.0.20 c(person(given = \"Stefano\", family = \"Mangiola\", role = \"aut\", email = \"mangiolastefano@gmail.com\"), person(given = \"Wajid\", family = \"Jawaid\", role = \"ctb\"), person(given = \"William\", family = \"Hutchison\", role = c(\"cre\", \"aut\"), email = \"hutchison.w@wehi.edu.au\", comment = c(ORCID = \"0009-0001-6242-4269\")) )",
-    "license": "GPL-3"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:stemangiola/tidyseurat",
@@ -4545,9 +4587,7 @@
     "package": "tidyseurat",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "0.8.11 role = c(\"aut\", \"cre\")), person(\"Maria\", \"Doyle\", email = \"Maria.Doyle@petermac.org\", role = c(\"ctb\")) )",
-    "license": "GPL-3"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:stephanieyiallourou/sleep_biomarkers",
@@ -4674,10 +4714,12 @@
     "updated": "2026-12-18T08:37:52Z",
     "stars": 17,
     "default_branch": "main",
-    "package": null,
-    "description_checked": null,
+    "package": "tima",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "2.13.0.9000 person( given = \"Adriano\", family = \"Rutz\", email = \"adafede@gmail.com\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0003-0443-9902\") ), person( given = \"Pierre-Marie\", family = \"Allard\", email = \"pierre-marie.allard@unifr.ch\", role = \"ctb\", comment = c(ORCID = \"0000-0003-3389-2191\") ) )",
+    "license": "AGPL (>= 3)"
   },
   {
     "id": "github:teamhuang/phh-gwas-transcriptomics",
@@ -4762,7 +4804,7 @@
     "kind": "github",
     "title": "tidyomics/tidySingleCellExperiment",
     "url": "https://github.com/tidyomics/tidySingleCellExperiment",
-    "updated": "2026-12-18T07:13:21Z",
+    "updated": "2026-12-18T14:22:35Z",
     "stars": 37,
     "default_branch": "master",
     "package": "tidySingleCellExperiment",
@@ -4783,9 +4825,7 @@
     "package": "tidySummarizedExperiment",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "1.25.1 role = c(\"aut\", \"cre\")) )",
-    "license": "GPL-3"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:tidyomics/tidybulk",
@@ -4798,9 +4838,7 @@
     "package": "tidybulk",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "2.5.1 role = c(\"aut\", \"cre\")), person(\"Maria\", \"Doyle\", email = \"Maria.Doyle@petermac.org\", role = c(\"ctb\")) )",
-    "license": "GPL-3"
+    "last_seen": "2026-12-18"
   },
   {
     "id": "github:timghaly/Soybean_drought_microbiome",
@@ -5070,10 +5108,12 @@
     "updated": "2026-12-15T15:00:36Z",
     "stars": 6,
     "default_branch": "main",
-    "package": null,
-    "description_checked": null,
+    "package": "OmicsAnalystR",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "1.0.0 person(given = \"Guangyan\", family = \"Zhou\", role = c(\"aut\", \"cre\"), email = \"guangyan.zhou@mail.mcgill.ca\" ) )",
+    "license": "MIT + file LICENSE"
   },
   {
     "id": "github:xia-lab/OmicsNetR",
@@ -5083,10 +5123,12 @@
     "updated": "2026-12-14T21:21:29Z",
     "stars": 21,
     "default_branch": "main",
-    "package": null,
-    "description_checked": null,
+    "package": "OmicsNetR",
+    "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-18",
+    "package_version": "1.0.0 person(given = \"Guangyan\", family = \"Zhou\", role = c(\"aut\", \"cre\"), email = \"guangyan.zhou@mail.mcgill.ca\" ) )",
+    "license": "MIT + file LICENSE"
   },
   {
     "id": "github:xianyuyinghua/bioscR",
