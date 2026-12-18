@@ -8,6 +8,7 @@ Omics Package Radar locates R installations, builds isolated R package libraries
 - R runtime inventory: executable path, version, R_HOME, platform, system and user library paths; explicit runtime selection.
 - R runtime release check against official CRAN. Explicit OS-package-manager installation/upgrade, where supported.
 - 534 manually screened seed candidates across 17 domains, a dynamically expanded research catalog spanning complete Bioconductor indexes and 22 relevant CRAN Task Views, and a separate comprehensive official CRAN/Bioconductor registry, including proteomics and Olink, transcriptomics, metabolomics, spatial and single-cell, genomics, multi-omics, biostatistics and machine learning.
+- Global or project-isolated installation, category filtering, preview mode and skill-only installation.
 - Profiles: minimal `starter`, `core`, category-based, and `all` (curated candidates and official CRAN Omics Task View).
 - CRAN/Bioconductor-compatible installation, per-generation package-version manifest and namespace health check, guarded promotion, rollback and R-minor-version migration.
 - Weekly updates of **the research catalog, full official registry and already-installed packages**, plus R release checks and GitHub/Europe PMC surveillance.
@@ -35,16 +36,35 @@ You need Python 3.9+, network access to package repositories, and a supported R/
 4. The installer locates R. If R is missing and a supported package manager is detected, it asks before installing system-level R. Otherwise it points you to [official CRAN downloads](https://cran.r-project.org/). Windows setup can prompt to install Python using winget if needed.
 5. The installer copies a local runner into `~/.omics-package-radar/runtime`, registers a skill under `~/.agents/skills/omics-package-radar` (and detects Claude Code's directory if present), refreshes the official directory, builds the starter R package library and enables the weekly job. It reports **ready only after the final checks succeed**.
 
-For a specific profile, non-default scheduler, custom state or another agent:
+### Installation scope and category filtering
+
+Run from the downloaded repository. The Python commands work on Windows, macOS and Linux (use `py -3` or `python3` if needed). The shell and Windows launchers also pass these options through.
+
+| Install mode | Command | Result |
+|---|---|---|
+| Global (default) | `python scripts/bootstrap.py --global` | User-level skill, managed library, and weekly maintenance |
+| Project-local | `python scripts/bootstrap.py --project "/path/to/project"` | Project-local skill, runtime, catalog, and R library |
+| Selected categories | `python scripts/bootstrap.py --categories single-cell,variant-calling` | Install only selected category seeds and their required dependencies |
+| Project + category | `python scripts/bootstrap.py --project "/path/to/project" --categories proteomics` | Independent project proteomics environment |
+| Skill only | `python scripts/bootstrap.py --project "/path/to/project" --skill-only` | Copy the skill and local CLI, without R setup, catalog requests, installation or new scheduler |
+| Preview | `python scripts/bootstrap.py --project "/path/to/project" --categories single-cell --dry-run` | Print planned scope, packages and paths; no writes |
+| List categories | `python scripts/bootstrap.py --list-categories` | Show available category IDs and seed counts, without R |
+
+A project directory must already exist. Scoped state lives in `PROJECT/.omics-package-radar/`; agent instructions go into `PROJECT/.agents/skills/omics-package-radar/` (Codex) or `PROJECT/.claude/skills/omics-package-radar/` (Claude Code, use `--agent both` for both). No modification is made to your global R library, project `.Rprofile`, existing `renv` environment or root `.gitignore`. A project-state-local ignore file excludes generated libraries from Git. The project user's R interpreter may be shared; only package libraries and management state are isolated.
+
+After project installation, commands run from the project directory automatically select its managed state. Use `--project PATH`, `--global` or `--state PATH` before CLI subcommands for explicit scope. Project skill instructions also bind to the local state when invoked from outside that project. If you move a project, rerun setup to repair absolute runner/library paths and reschedule maintenance.
+
+Global installation enables weekly package updates by default. **Project installs default to weekly catalog discovery only**, preserving research reproducibility; pass `--auto-update` explicitly to allow weekly package changes in that project. `--no-schedule` prevents new registration (remove an existing job separately with `unschedule`). Each state has a distinct task ID. Category installs may need shared R dependencies and do not remove previously installed packages.
 
 ```bash
-python scripts/bootstrap.py --profile proteomics --agent both --day Monday --hour 8
+python scripts/bootstrap.py --global --categories proteomics --agent both --day Monday --hour 8
+python scripts/bootstrap.py --project "/path/to/project" --categories single-cell,variant-calling --auto-update
+python scripts/bootstrap.py --project "/path/to/project" --profile none --package OlinkAnalyze
 python scripts/bootstrap.py --profile all
 python scripts/bootstrap.py --rscript "/absolute/path/to/Rscript" --agent none
-python scripts/bootstrap.py --no-schedule
 ```
 
-The `all` profile can take many hours and substantial disk space. A failed stage leaves the previous library intact; unresolved or unavailable packages are listed. Start with `starter`, then install relevant domain profiles. `--no-packages` and `--no-schedule` intentionally disable those steps; they do not prove those capabilities are ready.
+The `all` profile can take many hours and substantial disk space. A failed stage leaves the previous library intact; unresolved or unavailable packages are listed. Start with `starter`, then install relevant domain profiles. `--no-packages` and `--no-schedule` intentionally disable setup steps; they do not prove those capabilities are ready.
 
 ### Activate R packages in RStudio
 
@@ -53,7 +73,7 @@ source("~/.omics-package-radar/activate.R")
 .libPaths()
 ```
 
-On Windows, R’s home directory can differ from Python’s user home. Use the exact absolute activation path printed by the installer if this example does not resolve. Check the RStudio interpreter using `R.home()`, `R.version.string` and `.libPaths()`. This adds the tested library ahead of existing libraries without changing your project. To lock a manuscript analysis, create a project-local `renv` environment and record a lockfile; do not rely on an automatically updated library for reproducibility.
+For a project install, open RStudio in the project directory and run `source(".omics-package-radar/activate.R")` instead. On Windows, R’s home directory can differ from Python’s user home. Use the exact absolute activation path printed by the installer if this example does not resolve. Check the RStudio interpreter using `R.home()`, `R.version.string` and `.libPaths()`. Global activation adds the tested library ahead of existing libraries. Project activation uses only the managed project library and R's base/recommended library for that session; it does not change installed files elsewhere and refuses to replace an active renv environment. To lock a manuscript analysis, create a project-local `renv` environment and record a lockfile; do not rely on an automatically updated library for reproducibility.
 
 ## CLI reference
 
@@ -83,6 +103,8 @@ python scripts/manage.py unschedule
 Use a global option before the command to choose a different state or Rscript:
 
 ```bash
+python scripts/manage.py --project "/path/to/project" doctor
+python scripts/manage.py --global doctor
 python scripts/manage.py --rscript "/path/to/Rscript" r-select
 python scripts/manage.py --state "/path/to/my-state" doctor
 ```

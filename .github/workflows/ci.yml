@@ -31,6 +31,14 @@ jobs:
         run: python scripts/manage.py --state test-state check
       - name: Verify doctor and active managed library
         run: python scripts/manage.py --state test-state doctor --require-library
+      - name: Project-local installation and isolated R library
+        run: |
+          python -c "from pathlib import Path; Path('project-test').mkdir(exist_ok=True)"
+          python scripts/bootstrap.py --project project-test --profile none --package jsonlite --agent both --skip-catalog --no-schedule
+          python scripts/manage.py --project project-test check --package jsonlite
+          python scripts/manage.py --project project-test doctor --require-library
+      - name: Assert project isolation and scope resolution
+        run: python -c "import sys; from pathlib import Path; sys.path.insert(0,'scripts'); import install_scope; p=Path('project-test').resolve(); s=p/'.omics-package-radar'; assert (p/'.agents/skills/omics-package-radar/SKILL.md').is_file(); assert install_scope.resolve_state(source=Path.cwd(),cwd=p)==s; assert Path((s/'current-library.txt').read_text().strip()).is_relative_to(s); assert Path(Path('test-state/current-library.txt').read_text().strip()).is_relative_to(Path('test-state').resolve())"
       - name: Ensure Linux native scheduler is running
         if: runner.os == 'Linux'
         run: |
@@ -46,7 +54,10 @@ jobs:
         if: always()
         with:
           name: reports-${{ matrix.os }}
+          include-hidden-files: true
           path: |
+            project-test/.omics-package-radar/reports/
+            project-test/.omics-package-radar/doctor.json
             test-state/reports/
             test-state/doctor.json
             test-state/scheduler-test.json

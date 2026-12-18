@@ -1,24 +1,30 @@
 #!/usr/bin/env python3
-"""Install Omics Package Radar's skill, local runner, starter library, and recurring maintenance."""
+"""Install Omics Package Radar globally or inside an individual research project."""
 import argparse,json,os,platform,shutil,subprocess,sys
 from pathlib import Path
-import manage,runtime,scheduler
+import manage,runtime,scheduler,install_scope,discover
 ROOT=Path(__file__).resolve().parent.parent
-def register_skill(source,agent):
+def skill_paths(agent,project=None):
+ base=install_scope.project_root(project) if project is not None else Path.home()
  paths=[]
- if agent in {"auto","codex","both"}:paths.append(Path.home()/".agents/skills/omics-package-radar")
- if agent in {"claude","both"} or (agent=="auto" and (Path.home()/".claude").exists()):paths.append(Path.home()/".claude/skills/omics-package-radar")
- results=[]
+ if agent in {"auto","codex","both"}:paths.append(base/".agents/skills/omics-package-radar")
+ if agent in {"claude","both"} or (agent=="auto" and ((base/".claude").exists() or (project is not None and (Path.home()/".claude").exists()))):
+  paths.append(base/".claude/skills/omics-package-radar")
+ return [install_scope.contained(p,base) if project is not None else p for p in paths]
+def register_skill(source,agent,project=None,state=None):
+ paths=skill_paths(agent,project);results=[]
  for dest in paths:
-  if dest.exists() and not (dest/".omics-package-radar-installed").exists() and dest.resolve()!=source.resolve():
+  if dest.exists() and not (dest/install_scope.INSTALL_MARKER).exists() and dest.resolve()!=source.resolve():
    raise RuntimeError("An existing unmanaged skill has the same path; move or review it first: "+str(dest))
+ for dest in paths:
   dest.mkdir(parents=True,exist_ok=True)
   if source.resolve()!=dest.resolve():
-   for name in ("SKILL.md","README.md","LICENSE"):
-    shutil.copy2(source/name,dest/name)
+   for name in ("SKILL.md","README.md","LICENSE","VERSION"):
+    if (source/name).is_file():shutil.copy2(source/name,dest/name)
    for name in ("scripts","references","agents"):
     shutil.copytree(source/name,dest/name,dirs_exist_ok=True,ignore=shutil.ignore_patterns("__pycache__","*.pyc"))
-  (dest/".omics-package-radar-installed").write_text("Omics Package Radar 1.0\n",encoding="utf-8")
+  metadata={"scope":"project" if project is not None else "global","state":"../../../.omics-package-radar" if project is not None else str(state or manage.DEFAULT)}
+  discover.atomic_text(dest/install_scope.INSTALL_MARKER,json.dumps(metadata,indent=2))
   results.append(str(dest))
  return results
 def choose_manager():
@@ -32,18 +38,43 @@ def invoke(installed,state,rscript,*args):
  cmd=[sys.executable,str(installed/"scripts/manage.py"),"--state",str(state)]
  if rscript:cmd+=["--rscript",rscript]
  return subprocess.run(cmd+list(args)).returncode
-def main():
+def main(argv=None):
  p=argparse.ArgumentParser(description=__doc__)
- p.add_argument("--state",type=Path,default=manage.DEFAULT);p.add_argument("--rscript");p.add_argument("--profile",default="starter")
+ scope=p.add_mutually_exclusive_group();scope.add_argument("--global",dest="force_global",action="store_true",help="Install to the user's global Radar state (default)");scope.add_argument("--project",type=Path,help="Install to an existing project directory");scope.add_argument("--state",type=Path,help="Custom global state directory")
+ p.add_argument("--rscript");profiles=p.add_mutually_exclusive_group();profiles.add_argument("--profile",default="starter");profiles.add_argument("--categories",dest="profile",help="Comma-separated scientific categories, e.g. single-cell,variant-calling");p.add_argument("--package",action="append",default=[])
  p.add_argument("--agent",choices=["auto","codex","claude","both","none"],default="auto")
+ p.add_argument("--list-categories",action="store_true");p.add_argument("--dry-run",action="store_true")
+ p.add_argument("--skill-only",action="store_true",help="Install skill instructions and local CLI only, without R or network setup")
  p.add_argument("--no-schedule",action="store_true");p.add_argument("--no-packages",action="store_true");p.add_argument("--skip-catalog",action="store_true")
- p.add_argument("--discover-only",action="store_true");p.add_argument("--install-r",choices=["winget","brew","apt","dnf"])
+ sched=p.add_mutually_exclusive_group();sched.add_argument("--discover-only",action="store_true");sched.add_argument("--auto-update",action="store_true",help="Enable automatic package updates (opt-in for projects)")
+ p.add_argument("--install-r",choices=["winget","brew","apt","dnf"])
  p.add_argument("--day",choices=scheduler.DAYS,default="Monday");p.add_argument("--hour",type=int,choices=range(24),default=8)
- a=p.parse_args()
+ a=p.parse_args(argv)
  if sys.version_info<(3,9):raise RuntimeError("Python 3.9+ required")
- state=a.state.expanduser().resolve();state.mkdir(parents=True,exist_ok=True)
+ if a.list_categories:print(json.dumps(manage.category_counts(),indent=2));return 0
+ project=install_scope.project_root(a.project) if a.project is not None else None
+ state=install_scope.project_state(project) if project is not None else Path(a.state or manage.DEFAULT).expanduser().resolve()
+ profile=manage.normalize_profile(a.profile)
+ names=manage.select(state,profile,a.package)
+ if a.skill_only:
+  if a.install_r or a.auto_update:raise RuntimeError("--skill-only cannot install R or enable package updates.")
+  a.no_packages=a.skip_catalog=a.no_schedule=True
+ discover_only=a.discover_only or (project is not None and not a.auto_update)
+ spec={"scope":"project" if project is not None else "global","state":str(state),"profile":profile,
+       "selected_seed_packages":len(names),"requested_packages":names,
+       "skill_paths":[str(x) for x in skill_paths(a.agent,project)],
+       "skill_only":a.skill_only,"install_packages":not a.no_packages,
+       "scheduler":"disabled" if a.no_schedule else "weekly-discovery" if discover_only else "weekly-update"}
+ if a.dry_run:print(json.dumps(spec,indent=2));return 0
+ state.mkdir(parents=True,exist_ok=True)
+ # Never edit the project's .Rprofile, renv file, or root .gitignore.
+ if project is not None and not (state/".gitignore").exists():discover.atomic_text(state/".gitignore","*\n")
+ meta={k:v for k,v in spec.items() if k not in {"requested_packages","skill_paths","state"}}
+ discover.atomic_text(state/"installation.json",json.dumps(meta,indent=2))
  runner=scheduler.copy_runtime(ROOT,state)
- if a.agent!="none":print("Agent skill path(s):",register_skill(ROOT,a.agent))
+ if a.agent!="none":print("Agent skill path(s):",register_skill(ROOT,a.agent,project,state))
+ if a.skill_only:
+  print("Skill and local CLI installed (R, packages and scheduling were not checked):",state);return 0
  info=None
  try:info=runtime.choose(state,a.rscript)
  except RuntimeError as err:
@@ -63,11 +94,14 @@ def main():
   status=invoke(runner,state,info["rscript"],"catalog","--skip-leads")
   if status:print("Initial catalog refresh partial; cached seed retained. Weekly discovery can retry.")
  if not a.no_packages:
-  rc=invoke(runner,state,info["rscript"],"install","--profile",a.profile)
+  args=["install","--profile",profile]
+  for pkg in a.package:args+=["--package",pkg]
+  rc=invoke(runner,state,info["rscript"],*args)
   if rc:raise RuntimeError("Package setup did not complete successfully. Read the report and rerun after resolving dependency/network errors. Weekly updates not yet enabled.")
  if not a.no_schedule:
   cmd=["schedule","--day",a.day,"--hour",str(a.hour)]
-  if a.discover_only:cmd.append("--discover-only")
+  if discover_only:cmd.append("--discover-only")
+  elif a.auto_update:cmd.append("--auto-update")
   if invoke(runner,state,info["rscript"],*cmd):raise RuntimeError("Scheduler registration could not be verified. The runner/skill are installed; manually repair or enable scheduler.")
  doctor=["doctor"]
  if not a.no_packages:doctor.append("--require-library")

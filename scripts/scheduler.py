@@ -10,7 +10,7 @@ def copy_runtime(source,state):
  if source!=target.resolve():
   for folder in ("scripts","references","agents"):
    if (source/folder).is_dir():shutil.copytree(source/folder,target/folder,dirs_exist_ok=True,ignore=shutil.ignore_patterns("__pycache__","*.pyc"))
-  for name in ("SKILL.md","README.md","LICENSE"):
+  for name in ("SKILL.md","README.md","LICENSE","VERSION"):
    if (source/name).is_file():shutil.copy2(source/name,target/name)
  return target
 def command(source,state,apply):

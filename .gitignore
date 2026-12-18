@@ -6,3 +6,5 @@ test-state/
 .RData
 .Rproj.user/
 *.log
+
+project-test/

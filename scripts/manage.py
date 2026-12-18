@@ -2,7 +2,7 @@
 """Omics Package Radar: cross-platform R runtime and isolated package environment management."""
 import argparse,csv,datetime as dt,json,os,shutil,subprocess,sys
 from pathlib import Path
-import discover,runtime,scheduler,scheduler_test
+import discover,runtime,scheduler,scheduler_test,install_scope
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parent
 DEFAULT=Path.home()/".omics-package-radar"
@@ -17,7 +17,20 @@ def active(state):
   if v.is_dir() and state.resolve() in v.parents:return v
  return None
 def seed_rows():return discover.csv_read(ROOT/"references/catalog-seed.csv")
+CATEGORY_ALIASES={"single-cell":"single_cell","singlecell":"single_cell","variant":"genomics_variants","variants":"genomics_variants","variant-calling":"genomics_variants","genomics":"genomics_variants","spatial":"spatial_omics","spatial-transcriptomics":"spatial_omics","transcriptomics":"bulk_transcriptomics","metabolomics":"metabolomics_lipidomics","biomarker":"biomarker_ml","statistics":"clinical_statistics"}
+def category_counts():
+ rows=seed_rows()
+ cats=sorted({c for r in rows for c in r["categories"].split(";")})
+ return {c:sum(c in r["categories"].split(";") for r in rows) for c in cats}
+def normalize_profile(profile):
+ key=profile.strip().lower()
+ if key in {"starter","core","all","none"}:return key
+ cats=[CATEGORY_ALIASES.get(c.strip(),c.strip().replace("-","_")) for c in key.split(",")]
+ known=category_counts()
+ if set(cats)-set(known):raise RuntimeError("Unknown category/profile: "+", ".join(sorted(set(cats)-set(known)))+". Use list --categories or bootstrap --list-categories.")
+ return ",".join(dict.fromkeys(cats))
 def select(state,profile,packages=()):
+ profile=normalize_profile(profile)
  rows=seed_rows()
  if profile=="starter":names=set(STARTER)
  elif profile=="core":names={r["package"] for r in rows if r["tier"]=="core"}
@@ -36,12 +49,16 @@ def save_selected(state,info):
 def activate_file(state):
  # Use an absolute state path safely encoded as an R string literal.
  state_literal=json.dumps(str(state.resolve()).replace("\\","/"),ensure_ascii=False)
+ meta=state/"installation.json"
+ local=meta.is_file() and json.loads(meta.read_text(encoding="utf-8")).get("scope")=="project"
+ library_line='''if (nzchar(Sys.getenv("RENV_PROJECT"))) stop("renv is active; use that locked environment or restart before explicitly activating Radar.")
+.libPaths(c(current, .Library), include.site=FALSE)''' if local else ".libPaths(c(current,.libPaths()))"
  src=f'''state <- {state_literal}
 current <- readLines(file.path(state,"current-library.txt"),warn=FALSE)[1]
 stopifnot(dir.exists(current))
 rv <- paste(R.version$major,strsplit(R.version$minor,".",fixed=TRUE)[[1]][1],sep=".")
 if (basename(dirname(current))!=paste0("R-",rv)) stop("R minor version differs; run Omics Package Radar migrate.")
-.libPaths(c(current,.libPaths()))
+{library_line}
 message("Omics Package Radar library: ",current)
 '''
  discover.atomic_text(state/"activate.R",src)
@@ -153,19 +170,21 @@ def weekly(state,explicit=None,apply=False,fixture=None):
   result["finished"]=stamp();discover.atomic_text(state/"weekly-last-run.json",json.dumps(result,indent=2))
 def main():
  if sys.version_info<(3,9):raise RuntimeError("Omics Package Radar requires Python 3.9 or later")
- p=argparse.ArgumentParser(description=__doc__);p.add_argument("--state",type=Path,default=DEFAULT);p.add_argument("--rscript");sp=p.add_subparsers(dest="command",required=True)
+ p=argparse.ArgumentParser(description=__doc__);scope=p.add_mutually_exclusive_group();scope.add_argument("--state",type=Path);scope.add_argument("--project",type=Path);scope.add_argument("--global",dest="force_global",action="store_true");p.add_argument("--rscript");sp=p.add_subparsers(dest="command",required=True)
  for c in ("plan","install","update","check","migrate"):
-  s=sp.add_parser(c);s.add_argument("--profile",default="starter" if c in ("plan","install") else "none");s.add_argument("--package",action="append",default=[]);s.add_argument("--allow-partial",action="store_true")
+  s=sp.add_parser(c);choice=s.add_mutually_exclusive_group();choice.add_argument("--profile",default="starter" if c in ("plan","install") else "none");choice.add_argument("--categories",dest="profile");s.add_argument("--package",action="append",default=[]);s.add_argument("--allow-partial",action="store_true")
  s=sp.add_parser("catalog");s.add_argument("--fixture-dir",type=Path);s.add_argument("--skip-leads",action="store_true");s.add_argument("--days",type=int,default=7)
  s=sp.add_parser("weekly");s.add_argument("--apply-updates",action="store_true");s.add_argument("--fixture-dir",type=Path)
- s=sp.add_parser("schedule");s.add_argument("--day",choices=scheduler.DAYS,default="Monday");s.add_argument("--hour",type=int,choices=range(24),default=8);s.add_argument("--discover-only",action="store_true")
+ s=sp.add_parser("schedule");s.add_argument("--day",choices=scheduler.DAYS,default="Monday");s.add_argument("--hour",type=int,choices=range(24),default=8);opts=s.add_mutually_exclusive_group();opts.add_argument("--discover-only",action="store_true");opts.add_argument("--auto-update",action="store_true")
  s=sp.add_parser("schedule-test");s.add_argument("--timeout",type=int,default=150)
  s=sp.add_parser("doctor");s.add_argument("--require-library",action="store_true");s.add_argument("--require-schedule",action="store_true")
  for c in ("r-install","r-update"):
   s=sp.add_parser(c);s.add_argument("--manager",choices=["winget","brew","apt","dnf"]);s.add_argument("--apply",action="store_true")
  for c in ("r-info","r-select","schedule-status","unschedule","rollback"):sp.add_parser(c)
- s=sp.add_parser("list");s.add_argument("--query");s.add_argument("--registry",action="store_true")
- a=p.parse_args();state=a.state.expanduser().resolve();state.mkdir(parents=True,exist_ok=True)
+ s=sp.add_parser("list");s.add_argument("--query");s.add_argument("--registry",action="store_true");s.add_argument("--categories",action="store_true")
+ a=p.parse_args()
+ if a.command=="list" and a.categories:print(json.dumps(category_counts(),indent=2));return 0
+ state=install_scope.resolve_state(a.state,a.project,a.force_global,source=ROOT,default=DEFAULT);state.mkdir(parents=True,exist_ok=True)
  if a.command=="catalog":return discover.refresh(state,a.fixture_dir,a.days,a.skip_leads)
  if a.command=="list":
   rows=discover.csv_read(state/"catalog.csv") or seed_rows()
@@ -194,14 +213,17 @@ def main():
  if a.command=="weekly":return weekly(state,a.rscript,a.apply_updates,a.fixture_dir)
  if a.command=="schedule":
   if a.rscript:save_selected(state,runtime.choose(state,a.rscript))
-  print(json.dumps(scheduler.schedule(ROOT,state,a.day,a.hour,not a.discover_only),indent=2))
+  meta=state/"installation.json"
+  project_state=a.project is not None or (meta.is_file() and json.loads(meta.read_text(encoding="utf-8")).get("scope")=="project")
+  apply=not a.discover_only and (not project_state or a.auto_update)
+  print(json.dumps(scheduler.schedule(ROOT,state,a.day,a.hour,apply),indent=2))
   s=scheduler.status(state);print(json.dumps(s,indent=2));return 0 if s.get("registered") and s.get("runner_available",True) else 1
  if a.command=="schedule-test":return scheduler_test.test(state,a.timeout)
  if a.command=="schedule-status":print(json.dumps(scheduler.status(state),indent=2));return 0
  if a.command=="unschedule":print("Removed:",scheduler.unschedule(state));return 0
  info=runtime.choose(state,a.rscript)
  if a.command=="rollback":return rollback(state,info)
- return action(state,a.command,info,a.profile,a.package,a.allow_partial)
+ return action(state,a.command,info,normalize_profile(a.profile),a.package,a.allow_partial)
 if __name__=="__main__":
  try:sys.exit(main())
  except (RuntimeError,OSError) as e:

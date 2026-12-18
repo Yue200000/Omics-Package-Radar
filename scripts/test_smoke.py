@@ -2,7 +2,7 @@
 """Offline tests of metadata discovery, runtime detection, promotion, migration and rollback."""
 import csv,json,os,sys,tempfile,unittest
 from pathlib import Path
-import discover,manage,runtime,scheduler
+import discover,manage,runtime,scheduler,bootstrap,install_scope
 from unittest.mock import patch
 from subprocess import CompletedProcess
 class Smoke(unittest.TestCase):
@@ -52,6 +52,53 @@ class Smoke(unittest.TestCase):
   for pkg in ("OlinkAnalyze","DEqMS","MSstats"):self.assertIn(pkg,selected)
   self.assertIn("renv",manage.select(Path("/nonexistent"),"starter"))
   self.assertRaises(RuntimeError,manage.select,Path("/nonexistent"),"wrong")
+ def test_category_aliases_and_union(self):
+  state=Path("/nonexistent")
+  a=set(manage.select(state,"single-cell"));b=set(manage.select(state,"variant-calling"))
+  self.assertIn("Seurat",a)
+  self.assertEqual(a|b,set(manage.select(state,"single-cell,variant-calling")))
+  self.assertNotIn("OlinkAnalyze",a)
+  self.assertIn("single_cell",manage.category_counts())
+  with self.assertRaises(RuntimeError):manage.normalize_profile("fake-category")
+ def test_project_skill_only_and_state_isolation(self):
+  with tempfile.TemporaryDirectory() as t:
+   root=Path(t);home=root/"home";home.mkdir();a=root/"project A";a.mkdir();b=root/"project B";b.mkdir()
+   (a/".Rprofile").write_text("# existing project config\n")
+   with patch.object(Path,"home",return_value=home),patch.object(manage,"DEFAULT",home/install_scope.STATE_NAME),patch.object(runtime,"choose",side_effect=AssertionError("skill-only/dry-run must not invoke R")):
+    with patch("builtins.print"):
+     self.assertEqual(bootstrap.main(["--project",str(a),"--categories","single-cell","--dry-run"]),0)
+     self.assertFalse((a/install_scope.STATE_NAME).exists())
+     self.assertEqual(bootstrap.main(["--project",str(a),"--agent","both","--skill-only"]),0)
+     self.assertEqual(bootstrap.main(["--project",str(b),"--agent","codex","--skill-only"]),0)
+    self.assertFalse((home/install_scope.STATE_NAME).exists())
+    self.assertFalse((home/".agents").exists())
+    ast=a/install_scope.STATE_NAME;bst=b/install_scope.STATE_NAME
+    a_skill=a/".agents/skills/omics-package-radar"
+    self.assertTrue((a/".claude/skills/omics-package-radar/SKILL.md").is_file())
+    self.assertTrue((a_skill/"SKILL.md").is_file())
+    self.assertTrue((ast/".gitignore").is_file())
+    self.assertFalse((ast/"current-library.txt").exists())
+    manage.activate_file(ast);self.assertIn("include.site=FALSE",(ast/"activate.R").read_text())
+    self.assertFalse((ast/"scheduler.json").exists())
+    self.assertEqual(install_scope.resolve_state(source=a_skill,cwd=b),ast)
+    self.assertEqual(install_scope.resolve_state(source=ast/"runtime",cwd=b),ast)
+    self.assertEqual(install_scope.resolve_state(source=manage.ROOT,cwd=b),bst)
+    self.assertEqual(install_scope.resolve_state(project=b,source=a_skill,cwd=a),bst)
+    self.assertEqual(install_scope.resolve_state(force_global=True,source=a_skill,cwd=a),home/install_scope.STATE_NAME)
+    self.assertEqual((a/".Rprofile").read_text(),"# existing project config\n")
+    with patch("builtins.print"):
+     self.assertEqual(bootstrap.main(["--global","--agent","codex","--skill-only"]),0)
+    self.assertTrue((home/".agents/skills/omics-package-radar/SKILL.md").is_file())
+    self.assertTrue((home/install_scope.STATE_NAME/"runtime/scripts/manage.py").is_file())
+ def test_project_weekly_default_policy(self):
+  with tempfile.TemporaryDirectory() as t:
+   root=Path(t);state=root/install_scope.STATE_NAME
+   state.mkdir();(state/"installation.json").write_text('{"scope":"project"}')
+   with patch.object(scheduler,"schedule",return_value={"backend":"mock"}) as call,patch.object(scheduler,"status",return_value={"registered":True}),patch("builtins.print"):
+    with patch.object(sys,"argv",["manage.py","--project",str(root),"schedule"]):self.assertEqual(manage.main(),0)
+    self.assertIs(call.call_args.args[-1],False)
+    with patch.object(sys,"argv",["manage.py","--project",str(root),"schedule","--auto-update"]):self.assertEqual(manage.main(),0)
+    self.assertIs(call.call_args.args[-1],True)
  def test_release(self):
   self.assertEqual(runtime.latest_release('<a href="R-4.9.9.tar.gz">old</a> <a href="R-4.10.0.tar.gz">latest</a>'),"4.10.0")
   self.assertEqual(runtime.minor("4.10.1"),"4.10")
