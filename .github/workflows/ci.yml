@@ -1,0 +1,53 @@
+name: Omics Package Radar cross-platform verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: release
+      - name: Offline logic tests
+        run: python scripts/test_smoke.py
+      - name: Identify actual R runtime
+        run: python scripts/manage.py --state test-state r-info
+      - name: Install representative CRAN and Bioconductor packages
+        run: python scripts/manage.py --state test-state install --profile starter --package limma
+      - name: Verify installed namespace health
+        run: python scripts/manage.py --state test-state check
+      - name: Verify doctor and active managed library
+        run: python scripts/manage.py --state test-state doctor --require-library
+      - name: Ensure Linux native scheduler is running
+        if: runner.os == 'Linux'
+        run: |
+          if ! command -v crontab >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y cron
+          fi
+          sudo service cron start
+      - name: Test real native scheduled trigger
+        if: always()
+        run: python scripts/manage.py --state test-state schedule-test --timeout 150
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reports-${{ matrix.os }}
+          path: |
+            test-state/reports/
+            test-state/doctor.json
+            test-state/scheduler-test.json
+            test-state/scheduler-selftest/

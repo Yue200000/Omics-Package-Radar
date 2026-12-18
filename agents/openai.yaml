@@ -1,0 +1,4 @@
+interface:
+  display_name: "Omics Package Radar"
+  short_description: "Manage R runtimes and omics packages"
+  default_prompt: "Use $omics-package-radar to locate R, configure my omics software environment and enable weekly updates."

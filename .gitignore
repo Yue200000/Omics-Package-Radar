@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.omics-package-radar/
+test-state/
+.Rhistory
+.RData
+.Rproj.user/
+*.log
