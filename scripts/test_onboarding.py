@@ -1,5 +1,5 @@
 """Fresh hosted-user installation from a source ZIP. Never run on an established user profile."""
-import argparse, csv, json, os, platform, shutil, subprocess, sys, tempfile, zipfile
+import argparse, csv, hashlib, json, os, platform, shutil, subprocess, sys, tempfile, urllib.request, zipfile
 from pathlib import Path
 import manage, runtime, scheduler
 
@@ -27,9 +27,25 @@ def main():
     try:
         with tempfile.TemporaryDirectory(prefix="radar new user ") as temp:
             root=Path(temp);archive=root/"download.zip";src=root/"Omics Package Radar"
-            subprocess.run(["git","archive","--format=zip","-o",str(archive),"HEAD"],cwd=manage.ROOT,check=True)
-            with zipfile.ZipFile(archive) as z:z.extractall(src)
-            result["steps"].append({"name":"Extract clean source ZIP into path with spaces","exit":0})
+            # Exercise the actual anonymous public GitHub download, pinned to this exact commit.
+            sha=subprocess.check_output(["git","rev-parse","HEAD"],cwd=manage.ROOT,text=True).strip()
+            repo=os.environ["GITHUB_REPOSITORY"]
+            if sha!=os.environ["GITHUB_SHA"]:
+                raise RuntimeError("Checkout does not match the workflow commit")
+            url=f"https://github.com/{repo}/archive/{sha}.zip"
+            with urllib.request.urlopen(url,timeout=180) as response, archive.open("wb") as target:
+                shutil.copyfileobj(response,target)
+            result["archive"]={"commit":sha,"url":url,"sha256":hashlib.sha256(archive.read_bytes()).hexdigest(),"size":archive.stat().st_size}
+            unpacked=root/"unpacked"
+            with zipfile.ZipFile(archive) as z:
+                z.extractall(unpacked)
+            entries=list(unpacked.iterdir())
+            if len(entries)!=1 or not entries[0].is_dir():
+                raise RuntimeError("Unexpected GitHub archive layout")
+            entries[0].rename(src)
+            if not (src/"SKILL.md").is_file() or (src/"VERSION").read_bytes()!=(manage.ROOT/"VERSION").read_bytes():
+                raise RuntimeError("Downloaded archive does not match expected project version")
+            result["steps"].append({"name":"Download public commit ZIP and extract into path with spaces","exit":0})
             selected=["--profile","starter","--package","limma"] if a.selection=="starter" else ["--categories",PROFILE]
             launcher=["cmd.exe","/d","/c","install.cmd"] if os.name=="nt" else ["sh","install.sh"]
             base=[sys.executable,str(src/"scripts/manage.py"),"--global"]

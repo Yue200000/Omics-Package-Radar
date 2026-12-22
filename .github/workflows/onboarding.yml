@@ -25,13 +25,13 @@ jobs:
             weekly: --weekly
           - os: macos-latest
             selection: starter
-            weekly: ""
+            weekly: --weekly
           - os: ubuntu-latest
             selection: starter
-            weekly: ""
+            weekly: --weekly
           - os: windows-latest
             selection: four-domains
-            weekly: ""
+            weekly: --weekly
     runs-on: ${{ matrix.os }}
     timeout-minutes: 150
     env:

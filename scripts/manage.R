@@ -49,7 +49,9 @@ if (mode %in% c("plan","install","update")) {
   },logical(1))]
   if (mode != "plan" && length(to_install)) {
     # Use one compatible Bioconductor/CRAN resolver. No GitHub/archived package auto-execution.
-    tryCatch(BiocManager::install(to_install, lib=lib, ask=FALSE, update=FALSE,
+    # to_install is already restricted to missing or newer packages in the managed library.
+    # A same-version recommended package in .Library (e.g. MASS) must not be skipped.
+    tryCatch(BiocManager::install(to_install, lib=lib, ask=FALSE, update=FALSE, force=TRUE,
       dependencies=c("Depends","Imports","LinkingTo"), Ncpus=ncpu), error=function(e) message("Installation error: ",conditionMessage(e)))
   }
 } else { avail <- setNames(character(),character()); req <- union(req,names(before)); to_install <- character() }

@@ -38,7 +38,7 @@ jobs:
       - name: Identify actual R runtime
         run: python scripts/manage.py --state test-state r-info
       - name: Install representative CRAN and Bioconductor packages
-        run: python scripts/manage.py --state test-state install --profile starter --package limma
+        run: python scripts/manage.py --state test-state install --profile starter --package limma --package MASS
       - name: Verify installed namespace health
         run: python scripts/manage.py --state test-state check
       - name: Verify shared R startup with an isolated user profile

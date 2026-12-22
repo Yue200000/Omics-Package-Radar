@@ -22,6 +22,9 @@ jobs:
     env:
       MAKEFLAGS: -j1
       RADAR_R_INSTALL_CPUS: 1
+      # rgl upstream supports the null device for headless runners; still load every namespace.
+      # This is not a desktop OpenGL rendering test.
+      RGL_USE_NULL: "TRUE"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

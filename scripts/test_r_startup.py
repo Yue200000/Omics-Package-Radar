@@ -13,7 +13,7 @@ with TemporaryDirectory() as t:
     env=dict(os.environ);env.update(R_PROFILE_USER=str(profile),RENV_PROJECT="")
     expected=manage.active(state)
     subprocess.run([info["rscript"],"--no-site-file","--no-restore","-e",
-        'stopifnot(isTRUE(getOption("radar_test"))); stopifnot(requireNamespace("limma",quietly=TRUE)); cat(normalizePath(.libPaths()[1],winslash="/"))'],
+        'stopifnot(isTRUE(getOption("radar_test"))); stopifnot(requireNamespace("limma",quietly=TRUE)); stopifnot(requireNamespace("MASS",quietly=TRUE)); stopifnot(normalizePath(dirname(getNamespaceInfo(asNamespace("MASS"),"path")),winslash="/")==normalizePath(.libPaths()[1],winslash="/")); cat(normalizePath(.libPaths()[1],winslash="/"))'],
         env=env,cwd=home,check=True)
     # Verify from a clean process that the global managed library really precedes other R libraries.
     out=subprocess.check_output([info["rscript"],"--no-site-file","--no-restore","-e",
