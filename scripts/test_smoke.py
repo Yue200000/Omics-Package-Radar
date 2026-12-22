@@ -2,7 +2,7 @@
 """Offline tests of metadata discovery, runtime detection, promotion, migration and rollback."""
 import csv,json,os,sys,tempfile,unittest
 from pathlib import Path
-import discover,manage,runtime,scheduler,bootstrap,install_scope
+import discover,manage,runtime,scheduler,bootstrap,install_scope,install_gui,install_menu,export_categories
 from unittest.mock import patch
 from subprocess import CompletedProcess
 class Smoke(unittest.TestCase):
@@ -62,7 +62,7 @@ class Smoke(unittest.TestCase):
   with self.assertRaises(RuntimeError):manage.normalize_profile("fake-category")
  def test_project_skill_only_and_state_isolation(self):
   with tempfile.TemporaryDirectory() as t:
-   root=Path(t);home=root/"home";home.mkdir();a=root/"project A";a.mkdir();b=root/"project B";b.mkdir()
+   root=Path(t).resolve();home=root/"home";home.mkdir();a=root/"project A";a.mkdir();b=root/"project B";b.mkdir()
    (a/".Rprofile").write_text("# existing project config\n")
    with patch.object(Path,"home",return_value=home),patch.object(manage,"DEFAULT",home/install_scope.STATE_NAME),patch.object(runtime,"choose",side_effect=AssertionError("skill-only/dry-run must not invoke R")):
     with patch("builtins.print"):
@@ -99,6 +99,25 @@ class Smoke(unittest.TestCase):
     self.assertIs(call.call_args.args[-1],False)
     with patch.object(sys,"argv",["manage.py","--project",str(root),"schedule","--auto-update"]):self.assertEqual(manage.main(),0)
     self.assertIs(call.call_args.args[-1],True)
+ def test_gui_plan_and_category_manifests(self):
+  with tempfile.TemporaryDirectory() as t:
+   root=Path(t).resolve();state=root/install_scope.STATE_NAME
+   p=install_gui.make_plan("project",str(root),"categories",["single_cell","proteomics"],"both","--discover-only")
+   self.assertEqual(p["names"],manage.select(state,"single_cell,proteomics"))
+   self.assertIn("--project",p["args"]);self.assertIn("--discover-only",p["args"])
+   self.assertFalse(state.exists())
+   self.assertEqual(install_gui.make_plan("project",str(root),"skill-only",[],"auto","--auto-update")["names"],[])
+   with self.assertRaises(RuntimeError):install_gui.make_plan("project",str(root),"categories",[],"auto","--discover-only")
+  for name,content in export_categories.manifests().items():
+   self.assertEqual((manage.ROOT/"references/categories"/name).read_text(encoding="utf-8"),content)
+ def test_console_picker_preview_and_cancel(self):
+  with tempfile.TemporaryDirectory() as t:
+   root=Path(t).resolve()
+   with patch("builtins.input",side_effect=["2",str(root),"3","12,15","4","1","2"]),patch("builtins.print"):
+    self.assertEqual(bootstrap.main(["--interactive"]),0)
+   self.assertFalse((root/install_scope.STATE_NAME).exists())
+   with patch("builtins.input",side_effect=["0"]),patch("builtins.print"):
+    self.assertEqual(bootstrap.main(["--interactive"]),0)
  def test_release(self):
   self.assertEqual(runtime.latest_release('<a href="R-4.9.9.tar.gz">old</a> <a href="R-4.10.0.tar.gz">latest</a>'),"4.10.0")
   self.assertEqual(runtime.minor("4.10.1"),"4.10")

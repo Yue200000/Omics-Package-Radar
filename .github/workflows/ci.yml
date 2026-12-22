@@ -21,8 +21,20 @@ jobs:
       - uses: r-lib/actions/setup-r@v2
         with:
           r-version: release
+          use-public-rspm: true
       - name: Offline logic tests
         run: python scripts/test_smoke.py
+      - name: Verify category exports
+        run: python scripts/export_categories.py --check
+      - name: Real Linux graphical installer test
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y xvfb xauth
+          xvfb-run -a python scripts/test_install_gui.py
+      - name: Real Windows graphical installer test
+        if: runner.os == 'Windows'
+        run: python scripts/test_install_gui.py
       - name: Identify actual R runtime
         run: python scripts/manage.py --state test-state r-info
       - name: Install representative CRAN and Bioconductor packages

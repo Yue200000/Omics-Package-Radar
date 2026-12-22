@@ -8,7 +8,7 @@ Omics Package Radar locates R installations, builds isolated R package libraries
 - R runtime inventory: executable path, version, R_HOME, platform, system and user library paths; explicit runtime selection.
 - R runtime release check against official CRAN. Explicit OS-package-manager installation/upgrade, where supported.
 - 534 manually screened seed candidates across 17 domains, a dynamically expanded research catalog spanning complete Bioconductor indexes and 22 relevant CRAN Task Views, and a separate comprehensive official CRAN/Bioconductor registry, including proteomics and Olink, transcriptomics, metabolomics, spatial and single-cell, genomics, multi-omics, biostatistics and machine learning.
-- Global or project-isolated installation, category filtering, preview mode and skill-only installation.
+- Bilingual graphical category selection, global or project-isolated installation, preview mode and skill-only installation; terminal fallback.
 - Profiles: minimal `starter`, `core`, category-based, and `all` (curated candidates and official CRAN Omics Task View).
 - CRAN/Bioconductor-compatible installation, per-generation package-version manifest and namespace health check, guarded promotion, rollback and R-minor-version migration.
 - Weekly updates of **the research catalog, full official registry and already-installed packages**, plus R release checks and GitHub/Europe PMC surveillance.
@@ -33,10 +33,12 @@ You need Python 3.9+, network access to package repositories, and a supported R/
    ```
 2. **Windows:** double-click `install.cmd`, or run `powershell -NoProfile -File .\install.ps1`.
 3. **macOS/Linux:** open a terminal in the extracted folder and run `sh install.sh`.
-4. The installer locates R. If R is missing and a supported package manager is detected, it asks before installing system-level R. Otherwise it points you to [official CRAN downloads](https://cran.r-project.org/). Windows setup can prompt to install Python using winget if needed.
-5. The installer copies a local runner into `~/.omics-package-radar/runtime`, registers a skill under `~/.agents/skills/omics-package-radar` (and detects Claude Code's directory if present), refreshes the official directory, builds the starter R package library and enables the weekly job. It reports **ready only after the final checks succeed**.
+4. The installer opens an interactive graphical selection screen on a desktop (terminal menu if Tk is unavailable). Choose one or more of the 17 categories, global or project-local scope, installation mode and weekly update policy, then preview and confirm. Category CSV files are in [references/categories](references/categories/). The installer locates R. If R is missing and a supported package manager is detected, it asks before installing system-level R. Otherwise it points you to [official CRAN downloads](https://cran.r-project.org/). Windows setup can prompt to install Python using winget if needed.
+5. The installer copies a local runner into `~/.omics-package-radar/runtime`, registers a skill under `~/.agents/skills/omics-package-radar` (and detects Claude Code's directory if present), refreshes the official directory, builds the selected R package library or the starter profile and enables the weekly job. It reports **ready only after the final checks succeed**.
 
 ### Installation scope and category filtering
+
+Use `python scripts/bootstrap.py --gui` to open the graphical menu explicitly, or `python scripts/bootstrap.py --interactive` for the text menu. No installation starts until confirmation. For noninteractive scripting, provide explicit flags.
 
 Run from the downloaded repository. The Python commands work on Windows, macOS and Linux (use `py -3` or `python3` if needed). The shell and Windows launchers also pass these options through.
 

@@ -40,7 +40,7 @@ set "STATUS=%ERRORLEVEL%"
 if not "%STATUS%"=="0" (
   echo Omics Package Radar setup did not complete. Review the error above.
 ) else (
-  echo Omics Package Radar setup completed.
+  echo Omics Package Radar finished. Review the installation status above.
 )
 pause
 exit /b %STATUS%

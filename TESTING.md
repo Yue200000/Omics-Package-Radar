@@ -3,7 +3,7 @@
 ## Completed locally (2026-12-18)
 - Python source compilation and shell syntax check.
 - Agent Skill metadata validation.
-- Eleven offline smoke tests (updated seed and benchmark; project isolation, categories, and scheduler policy):
+- Thirteen offline smoke tests (updated seed and benchmark; project isolation, categories, and scheduler policy):
   - official registry parsing, task-view discovery, GitHub DESCRIPTION candidate, literature lead deduplication and unavailable-source handling;
   - curated seed uniqueness and profile resolution including OlinkAnalyze;
   - stable R version parsing and numerical comparison;
@@ -19,3 +19,11 @@ The build environment does not contain R, and it is not the end user's computer.
 This is a release candidate, not independently certified universal installation software.
 
 Project mode: native CLI smoke tests verify project/global registration, skill-only mode without R, no writes in dry-run, selected categories, scope resolution and default discovery-only scheduling. The CI matrix includes an actual project-local jsonlite install and validates its isolation from the existing managed R library. These new platform-specific tests remain pending until the corresponding CI run finishes.
+
+## RC6 validation additions
+- Actual graphical Tk widget test on Linux (virtual display) and Windows, with selection and confirmation checks; macOS GUI remains to be verified on a desktop.
+- The priority workflow tests OlinkAnalyze, limma/DESeq2/edgeR and Seurat/SingleCellExperiment/scater/scran, with installation logs as artifacts.
+- Eight independent Linux audit shards attempt every curated seed candidate using a real R library and namespace loading; each emits CSV and JSON records. Missing, unavailable, failed and untested candidates remain explicit failures of full-seed validation. The audit is distinct from the full discovery registry.
+- Release status must be determined from the matching GitHub Actions run, not the presence of a workflow.
+
+The release workflow publishes a prerelease only after cross-platform and priority workflows pass on the same commit. Stable releases additionally require successful full-seed audits. It never replaces an existing release.

@@ -39,7 +39,24 @@ def invoke(installed,state,rscript,*args):
  if rscript:cmd+=["--rscript",rscript]
  return subprocess.run(cmd+list(args)).returncode
 def main(argv=None):
+ argv=list(sys.argv[1:] if argv is None else argv)
+ if argv in (["--gui"],["--interactive"]) or (not argv and sys.stdin.isatty()):
+  if argv!=["--interactive"]:
+   import install_gui
+   try:argv=install_gui.collect()
+   except install_gui.GUIUnavailable as exc:
+    print("Graphical installer unavailable; opening text menu / 图形界面不可用，使用文字菜单:",exc)
+    import install_menu
+    argv=install_menu.collect()
+  else:
+   import install_menu
+   argv=install_menu.collect()
+  if argv is None:return 0
+ elif "--interactive" in argv or "--gui" in argv:
+  raise RuntimeError("Run --gui or --interactive alone, or use explicit command-line options.")
  p=argparse.ArgumentParser(description=__doc__)
+ p.add_argument("--interactive",action="store_true",help="Open the text-menu installer (use by itself)")
+ p.add_argument("--gui",action="store_true",help="Open the graphical category picker (use by itself)")
  scope=p.add_mutually_exclusive_group();scope.add_argument("--global",dest="force_global",action="store_true",help="Install to the user's global Radar state (default)");scope.add_argument("--project",type=Path,help="Install to an existing project directory");scope.add_argument("--state",type=Path,help="Custom global state directory")
  p.add_argument("--rscript");profiles=p.add_mutually_exclusive_group();profiles.add_argument("--profile",default="starter");profiles.add_argument("--categories",dest="profile",help="Comma-separated scientific categories, e.g. single-cell,variant-calling");p.add_argument("--package",action="append",default=[])
  p.add_argument("--agent",choices=["auto","codex","claude","both","none"],default="auto")
@@ -57,6 +74,7 @@ def main(argv=None):
  profile=manage.normalize_profile(a.profile)
  names=manage.select(state,profile,a.package)
  if a.skill_only:
+  names=[]
   if a.install_r or a.auto_update:raise RuntimeError("--skill-only cannot install R or enable package updates.")
   a.no_packages=a.skip_catalog=a.no_schedule=True
  discover_only=a.discover_only or (project is not None and not a.auto_update)

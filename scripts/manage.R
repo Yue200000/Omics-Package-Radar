@@ -5,7 +5,14 @@ mode <- args[[1]]; lib <- normalizePath(args[[2]], winslash = "/", mustWork = FA
 if (!mode %in% c("plan","install","update","check")) stop("Invalid mode")
 dir.create(lib, recursive = TRUE, showWarnings = FALSE)
 .libPaths(c(lib, .Library), include.site = FALSE)
-options(repos = c(CRAN = "https://cloud.r-project.org"), timeout = 1200)
+mirror <- Sys.getenv("RADAR_CRAN_MIRROR", unset=Sys.getenv("RSPM", unset="https://cloud.r-project.org"))
+if (!nzchar(mirror)) mirror <- "https://cloud.r-project.org"
+options(repos = c(CRAN = mirror), timeout = 1200)
+message("CRAN mirror: ", mirror)
+# Honor explicit low-memory compilation settings and never exceed a user-configured job count.
+ncpu <- suppressWarnings(as.integer(Sys.getenv("RADAR_R_INSTALL_CPUS", unset="1")))
+if (is.na(ncpu) || ncpu < 1L) ncpu <- 1L
+options(Ncpus=ncpu)
 req <- readLines(args[[3]], warn = FALSE)
 req <- unique(trimws(req[nzchar(trimws(req))]))
 if (any(!grepl("^[A-Za-z][A-Za-z0-9.]*$", req))) stop("Invalid package name")
@@ -36,7 +43,7 @@ if (mode %in% c("plan","install","update")) {
   if (mode != "plan" && length(to_install)) {
     # Use one compatible Bioconductor/CRAN resolver. No GitHub/archived package auto-execution.
     tryCatch(BiocManager::install(to_install, lib=lib, ask=FALSE, update=FALSE,
-      dependencies=c("Depends","Imports","LinkingTo")), error=function(e) message("Installation error: ",conditionMessage(e)))
+      dependencies=c("Depends","Imports","LinkingTo"), Ncpus=ncpu), error=function(e) message("Installation error: ",conditionMessage(e)))
   }
 } else { avail <- setNames(character(),character()); req <- union(req,names(before)); to_install <- character() }
 after <- get_installed()

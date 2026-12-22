@@ -1,0 +1,6 @@
+package,categories,tier,origin,evidence
+BiocManager,environment,core,unresolved,curated_seed
+ctv,environment,core,unresolved,curated_seed
+pak,environment,core,unresolved,curated_seed
+remotes,environment,core,unresolved,curated_seed
+renv,environment,core,unresolved,curated_seed

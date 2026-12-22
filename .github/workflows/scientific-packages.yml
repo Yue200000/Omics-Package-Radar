@@ -24,7 +24,10 @@ jobs:
             group: single-cell
             args: --package Seurat --package SingleCellExperiment --package scater --package scran
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 60
+    timeout-minutes: 90
+    env:
+      MAKEFLAGS: -j1
+      RADAR_R_INSTALL_CPUS: 1
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,12 +36,24 @@ jobs:
       - uses: r-lib/actions/setup-r@v2
         with:
           r-version: release
+          use-public-rspm: true
+      - name: Linux system prerequisites and memory-conscious compilation
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libglpk-dev libgsl-dev libcurl4-openssl-dev libssl-dev libxml2-dev libfontconfig1-dev libharfbuzz-dev libfribidi-dev libfreetype6-dev libpng-dev libtiff-dev libjpeg-dev libfftw3-dev libhdf5-dev
+          mkdir -p ~/.R
+          printf '%s\n' 'CXXFLAGS=-O1 -g0' 'CXX11FLAGS=-O1 -g0' 'CXX14FLAGS=-O1 -g0' 'CXX17FLAGS=-O1 -g0' 'CXX20FLAGS=-O1 -g0' > ~/.R/Makevars
       - name: Install priority package set
-        run: python scripts/manage.py --state test-priority install --profile none ${{ matrix.args }}
+        shell: bash
+        run: python scripts/manage.py --state test-priority install --profile none ${{ matrix.args }} 2>&1 | tee priority-install.log
       - name: Verify every requested package and its installed dependencies
         run: python scripts/manage.py --state test-priority check ${{ matrix.args }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: priority-${{ matrix.group }}-${{ matrix.os }}
-          path: test-priority/reports/
+          path: |
+            test-priority/reports/
+            priority-install.log
