@@ -4,6 +4,15 @@ from pathlib import Path
 import manage, runtime, scheduler
 
 PROFILE = "proteomics,single_cell,spatial_omics,bulk_transcriptomics"
+
+def verify_archive_identity(src, checkout, sha):
+    # Compare committed blob bytes, not a checkout that Git may convert to CRLF.
+    for name in ("VERSION", "SKILL.md"):
+        expected=subprocess.check_output(["git","cat-file","blob",f"{sha}:{name}"],cwd=checkout)
+        actual=src/name
+        if not actual.is_file() or actual.read_bytes()!=expected:
+            raise RuntimeError(f"Downloaded archive does not match commit {sha}: {name}")
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--selection",choices=["starter","four-domains"],required=True)
@@ -43,8 +52,7 @@ def main():
             if len(entries)!=1 or not entries[0].is_dir():
                 raise RuntimeError("Unexpected GitHub archive layout")
             entries[0].rename(src)
-            if not (src/"SKILL.md").is_file() or (src/"VERSION").read_bytes()!=(manage.ROOT/"VERSION").read_bytes():
-                raise RuntimeError("Downloaded archive does not match expected project version")
+            verify_archive_identity(src,manage.ROOT,sha)
             result["steps"].append({"name":"Download public commit ZIP and extract into path with spaces","exit":0})
             selected=["--profile","starter","--package","limma"] if a.selection=="starter" else ["--categories",PROFILE]
             launcher=["cmd.exe","/d","/c","install.cmd"] if os.name=="nt" else ["sh","install.sh"]

@@ -1,11 +1,27 @@
 #!/usr/bin/env python3
 """Offline tests of metadata discovery, runtime detection, promotion, migration and rollback."""
-import csv,json,os,sys,tempfile,unittest
+import csv,json,os,sys,tempfile,unittest,subprocess
 from pathlib import Path
-import discover,manage,runtime,scheduler,bootstrap,install_scope,install_gui,install_menu,export_categories,startup
+import discover,manage,runtime,scheduler,bootstrap,install_scope,install_gui,install_menu,export_categories,startup,test_onboarding
 from unittest.mock import patch
 from subprocess import CompletedProcess
 class Smoke(unittest.TestCase):
+ def test_archive_identity_with_crlf_checkout(self):
+  with tempfile.TemporaryDirectory() as t:
+   root=Path(t); checkout=root/"checkout"; checkout.mkdir(); archive=root/"archive"; archive.mkdir()
+   def git(*args):
+    return subprocess.check_output(["git",*args],cwd=checkout,stderr=subprocess.STDOUT)
+   git("init","-q"); git("config","core.autocrlf","false")
+   for name,data in {"VERSION":b"1.0.0-rc13\n","SKILL.md":b"---\nname: test\n---\n"}.items():
+    (checkout/name).write_bytes(data); (archive/name).write_bytes(data)
+   git("add","VERSION","SKILL.md")
+   git("-c","user.name=Radar Test","-c","user.email=radar@example.invalid","-c","commit.gpgsign=false","commit","-qm","fixture")
+   sha=git("rev-parse","HEAD").decode().strip()
+   # Simulate Git's Windows checkout newline conversion.
+   (checkout/"VERSION").write_bytes(b"1.0.0-rc13\r\n")
+   test_onboarding.verify_archive_identity(archive,checkout,sha)
+   (archive/"VERSION").write_bytes(b"1.0.0-rc14\n")
+   with self.assertRaises(RuntimeError):test_onboarding.verify_archive_identity(archive,checkout,sha)
  def test_catalog(self):
   with tempfile.TemporaryDirectory() as t:
    root=Path(t);f=root/"fixture";f.mkdir();state=root/"state"
