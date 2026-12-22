@@ -1,0 +1,65 @@
+name: Fresh-user end-to-end installation
+on:
+  push:
+    paths:
+      - '.github/workflows/onboarding.yml'
+      - 'scripts/test_onboarding.py'
+      - 'scripts/bootstrap.py'
+      - 'scripts/manage.py'
+      - 'scripts/manage.R'
+      - 'scripts/startup.py'
+      - 'install.cmd'
+      - 'install.sh'
+      - VERSION
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fresh-install:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            selection: starter
+            weekly: --weekly
+          - os: macos-latest
+            selection: starter
+            weekly: ""
+          - os: ubuntu-latest
+            selection: starter
+            weekly: ""
+          - os: windows-latest
+            selection: four-domains
+            weekly: ""
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 150
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      RADAR_R_INSTALL_CPUS: 1
+      MAKEFLAGS: -j1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: release
+          use-public-rspm: true
+      - name: Enable native Linux scheduler
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y cron
+          sudo service cron start
+      - name: Real fresh-user installation and verification
+        shell: bash
+        run: python scripts/test_onboarding.py --selection "${{ matrix.selection }}" ${{ matrix.weekly }} --output onboarding-results 2>&1 | tee onboarding.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: onboarding-${{ matrix.os }}-${{ matrix.selection }}
+          path: |
+            onboarding-results/
+            onboarding.log

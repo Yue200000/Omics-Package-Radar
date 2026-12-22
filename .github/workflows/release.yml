@@ -5,6 +5,7 @@ on:
       - Omics Package Radar cross-platform verification
       - Priority scientific package installation and load
       - Curated seed actual package audit
+      - Fresh-user end-to-end installation
     types: [completed]
     branches: [main]
   workflow_dispatch:
@@ -33,15 +34,15 @@ jobs:
           success() {
             jq -e --arg n "$1" '[.workflow_runs[] | select(.name==$n)] | sort_by(.run_number,.run_attempt) | last | .conclusion=="success"' <<< "$runs" >/dev/null
           }
-          if ! success 'Omics Package Radar cross-platform verification' || ! success 'Priority scientific package installation and load'; then
-            echo 'Representative cross-platform and priority package tests are not both successful; release withheld.'
+          if ! success 'Omics Package Radar cross-platform verification' || ! success 'Priority scientific package installation and load' || ! success 'Fresh-user end-to-end installation'; then
+            echo 'Cross-platform, priority package or fresh-user end-to-end tests are not successful; release withheld.'
             exit 0
           fi
           tag="v$version"
           args=()
           if [[ "$version" == *-rc* ]]; then
             args+=(--prerelease)
-            notes='Representative cross-platform and priority scientific package installation and scheduler tests passed. Full seed audit status is independent; see Actions reports. Actual user devices must be tested separately.'
+            notes='Representative cross-platform, priority scientific package, end-to-end fresh-user and scheduler tests passed. Full seed audit status is independent; see Actions reports. Actual user devices must be tested separately.'
           else
             if ! success 'Curated seed actual package audit'; then
               echo 'Full seed audit not successful; stable release withheld.'

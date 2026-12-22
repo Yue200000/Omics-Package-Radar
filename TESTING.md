@@ -29,3 +29,5 @@ Project mode: native CLI smoke tests verify project/global registration, skill-o
 The release workflow publishes a prerelease only after cross-platform and priority workflows pass on the same commit. Stable releases additionally require successful full-seed audits. It never replaces an existing release.
 
 RC7: hidden project controls in default local-R mode, read-only runtime detection, non-destructive shared startup registration, profile preservation and idempotence; actual R startup test on all three platforms.
+
+RC10 adds a disposable fresh-user end-to-end workflow: ZIP extraction into a path containing spaces, public launcher, existing R detection, real catalog, package installation and namespace loading, ordinary R startup, native scheduler registration and trigger, actual weekly maintenance on Windows, and final doctor. It runs the starter environment on Windows/macOS/Linux plus the exact 166-package four-domain selection on Windows. The source includes the test; results require completed Actions artifacts.
