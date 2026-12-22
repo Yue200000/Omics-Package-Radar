@@ -27,3 +27,5 @@ Project mode: native CLI smoke tests verify project/global registration, skill-o
 - Release status must be determined from the matching GitHub Actions run, not the presence of a workflow.
 
 The release workflow publishes a prerelease only after cross-platform and priority workflows pass on the same commit. Stable releases additionally require successful full-seed audits. It never replaces an existing release.
+
+RC7: hidden project controls in default local-R mode, read-only runtime detection, non-destructive shared startup registration, profile preservation and idempotence; actual R startup test on all three platforms.

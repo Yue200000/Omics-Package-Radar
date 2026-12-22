@@ -12,9 +12,15 @@ def main():
   ui=install_gui.create_window(root,tk,ttk,filedialog,messagebox)
   root.update_idletasks();root.update()
   assert len(ui["categories"])==len(manage.category_counts())
+  assert ui["scope"].get()=="global"
+  assert not ui["project_entry"].winfo_ismapped()
+  assert not ui["browse_button"].winfo_ismapped()
+  assert "--global" in ui["plan"]()["args"]
   ui["scope"].set("project");ui["project"].set(str(p));ui["mode"].set("categories")
   ui["categories"]["single_cell"].set(True);ui["categories"]["proteomics"].set(True)
   ui["policy"].set(list(install_gui.POLICIES)[1]);ui["refresh"]();root.update_idletasks()
+  assert ui["project_entry"].winfo_ismapped()
+  assert ui["browse_button"].winfo_ismapped()
   plan=ui["plan"]()
   assert plan["names"]==manage.select(p/".omics-package-radar","single_cell,proteomics")
   assert len(plan["names"])==103

@@ -2,7 +2,7 @@
 """Offline tests of metadata discovery, runtime detection, promotion, migration and rollback."""
 import csv,json,os,sys,tempfile,unittest
 from pathlib import Path
-import discover,manage,runtime,scheduler,bootstrap,install_scope,install_gui,install_menu,export_categories
+import discover,manage,runtime,scheduler,bootstrap,install_scope,install_gui,install_menu,export_categories,startup
 from unittest.mock import patch
 from subprocess import CompletedProcess
 class Smoke(unittest.TestCase):
@@ -118,6 +118,21 @@ class Smoke(unittest.TestCase):
    self.assertFalse((root/install_scope.STATE_NAME).exists())
    with patch("builtins.input",side_effect=["0"]),patch("builtins.print"):
     self.assertEqual(bootstrap.main(["--interactive"]),0)
+ def test_shared_r_startup_registration(self):
+  with tempfile.TemporaryDirectory() as t:
+   root=Path(t);home=root/"home";home.mkdir();state=root/"state";state.mkdir()
+   profile=home/".Rprofile";original=b"# existing R settings\noptions(width=90)\n";profile.write_bytes(original)
+   info={"user_home":str(home),"user_profile":""}
+   self.assertTrue(startup.register(state,info)["registered"])
+   first=profile.read_bytes();self.assertTrue(first.startswith(original));self.assertIn(startup.START,first);self.assertIn(b"renv.lock",first)
+   self.assertEqual((state/"r-profile-before-radar.backup").read_bytes(),original)
+   self.assertTrue(startup.register(state,info)["registered"])
+   self.assertEqual(profile.read_bytes(),first)
+   self.assertFalse(startup.register(state,{**info,"user_profile":"custom"})["registered"])
+   self.assertEqual(profile.read_bytes(),first)
+   profile.write_bytes(original+startup.START)
+   self.assertFalse(startup.register(state,info)["registered"])
+   self.assertEqual(profile.read_bytes(),original+startup.START)
  def test_release(self):
   self.assertEqual(runtime.latest_release('<a href="R-4.9.9.tar.gz">old</a> <a href="R-4.10.0.tar.gz">latest</a>'),"4.10.0")
   self.assertEqual(runtime.minor("4.10.1"),"4.10")

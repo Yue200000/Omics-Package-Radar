@@ -43,6 +43,8 @@ def _candidate_paths():
 PROBE='''emit <- function(k,x) cat(k,"\\t",paste(x,collapse="|"),"\\n",sep="")
 emit("version",as.character(getRversion()))
 emit("r_home",R.home())
+emit("user_home",path.expand("~"))
+emit("user_profile",Sys.getenv("R_PROFILE_USER"))
 emit("platform",R.version$platform)
 emit("system_library",.Library)
 emit("site_libraries",.Library.site)

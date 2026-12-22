@@ -2,7 +2,7 @@
 """Install Omics Package Radar globally or inside an individual research project."""
 import argparse,json,os,platform,shutil,subprocess,sys
 from pathlib import Path
-import manage,runtime,scheduler,install_scope,discover
+import manage,runtime,scheduler,install_scope,discover,startup
 ROOT=Path(__file__).resolve().parent.parent
 def skill_paths(agent,project=None):
  base=install_scope.project_root(project) if project is not None else Path.home()
@@ -60,6 +60,7 @@ def main(argv=None):
  scope=p.add_mutually_exclusive_group();scope.add_argument("--global",dest="force_global",action="store_true",help="Install to the user's global Radar state (default)");scope.add_argument("--project",type=Path,help="Install to an existing project directory");scope.add_argument("--state",type=Path,help="Custom global state directory")
  p.add_argument("--rscript");profiles=p.add_mutually_exclusive_group();profiles.add_argument("--profile",default="starter");profiles.add_argument("--categories",dest="profile",help="Comma-separated scientific categories, e.g. single-cell,variant-calling");p.add_argument("--package",action="append",default=[])
  p.add_argument("--agent",choices=["auto","codex","claude","both","none"],default="auto")
+ p.add_argument("--no-r-startup",action="store_true",help="Do not register the shared Radar library in the R user startup profile")
  p.add_argument("--list-categories",action="store_true");p.add_argument("--dry-run",action="store_true")
  p.add_argument("--skill-only",action="store_true",help="Install skill instructions and local CLI only, without R or network setup")
  p.add_argument("--no-schedule",action="store_true");p.add_argument("--no-packages",action="store_true");p.add_argument("--skip-catalog",action="store_true")
@@ -116,6 +117,14 @@ def main(argv=None):
   for pkg in a.package:args+=["--package",pkg]
   rc=invoke(runner,state,info["rscript"],*args)
   if rc:raise RuntimeError("Package setup did not complete successfully. Read the report and rerun after resolving dependency/network errors. Weekly updates not yet enabled.")
+ if not a.no_packages and project is None and a.state is None and not a.no_r_startup:
+  try:
+   registration=startup.register(state,info)
+  except (OSError,ValueError) as err:
+   registration={"registered":False,"reason":str(err)}
+  discover.atomic_text(state/"r-startup.json",json.dumps(registration,indent=2))
+  print("R startup registration:",json.dumps(registration,ensure_ascii=False))
+  if not registration["registered"]:print("Use the printed activate.R path explicitly; no existing R profile was replaced.")
  if not a.no_schedule:
   cmd=["schedule","--day",a.day,"--hour",str(a.hour)]
   if discover_only:cmd.append("--discover-only")

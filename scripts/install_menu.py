@@ -1,6 +1,6 @@
 """Portable, opt-in text-menu installer. No writes or network until confirmation."""
 from pathlib import Path
-import manage,install_scope
+import manage,install_scope,runtime
 LABELS={
  "biomarker_ml":"Biomarkers & machine learning / 生物标志物与机器学习",
  "bulk_transcriptomics":"Bulk transcriptomics / 转录组",
@@ -55,7 +55,12 @@ def collect():
  try:
   print("\n=== Omics Package Radar | Installation Wizard / 安装向导 ===")
   print("Nothing is installed until you confirm / 确认之前不会安装或修改文件。")
-  scope=choose("1. Installation scope / 安装范围",["Global - shared per user / 全局","Project - isolated per project / 按项目隔离"],1)
+  try:
+   detected=runtime.choose(manage.DEFAULT)
+   print(f"Detected local R / 已检测本地 R: {detected['version']} | {detected['rscript']}")
+  except RuntimeError:
+   print("R not detected / 未检测到 R，安装时会提示配置。")
+  scope=choose("1. Installation scope / 安装范围",["Local R - shared (default) / 本机 R（默认）","Project - isolated per project / 按项目隔离"],1)
   project=ask_project() if scope==2 else None
   state=install_scope.project_state(project) if project is not None else manage.DEFAULT
   args=["--project",str(project)] if project is not None else ["--global"]
@@ -89,6 +94,7 @@ def collect():
   print("Location / 安装位置:",state)
   print("Package selection / 软件包选择:", "skill only / 仅 Skill" if mode==5 else profile)
   print("Selected candidates / 当前候选包数:",count)
+  if mode!=5 and project is None:print("Register validated shared library in R user startup; keep existing profile and backup. / 自动注册共享包库，保留原配置及备份。")
   if mode!=5:print("Dependencies and refreshed catalog can change the final count. / 依赖及实时目录可能改变最终数量。")
   if mode==4:print("The all profile may take many hours and substantial disk space. / 完整安装可能耗时数小时且占用大量空间。")
   print("Weekly maintenance / 定时维护:",schedule)

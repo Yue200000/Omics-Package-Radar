@@ -33,7 +33,7 @@ You need Python 3.9+, network access to package repositories, and a supported R/
    ```
 2. **Windows:** double-click `install.cmd`, or run `powershell -NoProfile -File .\install.ps1`.
 3. **macOS/Linux:** open a terminal in the extracted folder and run `sh install.sh`.
-4. The installer opens an interactive graphical selection screen on a desktop (terminal menu if Tk is unavailable). Choose one or more of the 17 categories, global or project-local scope, installation mode and weekly update policy, then preview and confirm. Category CSV files are in [references/categories](references/categories/). The installer locates R. If R is missing and a supported package manager is detected, it asks before installing system-level R. Otherwise it points you to [official CRAN downloads](https://cran.r-project.org/). Windows setup can prompt to install Python using winget if needed.
+4. The installer opens an interactive graphical selection screen on a desktop (terminal menu if Tk is unavailable). Local R is detected automatically. The default is shared local R; no folder is requested. Only explicitly selecting project isolation shows the project folder controls. Choose optional categories, installation mode and weekly update policy, then preview and confirm. Category CSV files are in [references/categories](references/categories/). The installer locates R. If R is missing and a supported package manager is detected, it asks before installing system-level R. Otherwise it points you to [official CRAN downloads](https://cran.r-project.org/). Windows setup can prompt to install Python using winget if needed.
 5. The installer copies a local runner into `~/.omics-package-radar/runtime`, registers a skill under `~/.agents/skills/omics-package-radar` (and detects Claude Code's directory if present), refreshes the official directory, builds the selected R package library or the starter profile and enables the weekly job. It reports **ready only after the final checks succeed**.
 
 ### Installation scope and category filtering
@@ -76,6 +76,8 @@ source("~/.omics-package-radar/activate.R")
 ```
 
 For a project install, open RStudio in the project directory and run `source(".omics-package-radar/activate.R")` instead. On Windows, R’s home directory can differ from Python’s user home. Use the exact absolute activation path printed by the installer if this example does not resolve. Check the RStudio interpreter using `R.home()`, `R.version.string` and `.libPaths()`. Global activation adds the tested library ahead of existing libraries. Project activation uses only the managed project library and R's base/recommended library for that session; it does not change installed files elsewhere and refuses to replace an active renv environment. To lock a manuscript analysis, create a project-local `renv` environment and record a lockfile; do not rely on an automatically updated library for reproducibility.
+
+For a normal shared installation, Radar registers its validated version-specific library in the detected R user startup profile, preserving existing contents and a backup. Restart R/RStudio to use it automatically. Radar does not overwrite system R packages or existing user packages. Project startup files, frozen renv projects and custom `R_PROFILE_USER` settings are not modified; if automatic registration is unavailable use the printed `activate.R` path. Use `--no-r-startup` to opt out.
 
 ## CLI reference
 

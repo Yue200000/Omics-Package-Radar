@@ -1,6 +1,6 @@
 """Desktop category picker; tkinter is optional and the console menu is the fallback."""
 from pathlib import Path
-import manage, install_scope
+import manage, install_scope, runtime
 from install_menu import LABELS
 class GUIUnavailable(RuntimeError):pass
 AGENTS={"Auto / 自动":"auto","Codex":"codex","Claude Code":"claude","Both / 两者":"both","CLI only / 仅命令行":"none"}
@@ -54,10 +54,17 @@ def create_window(root,tk,ttk,filedialog,messagebox):
  root.bind_all("<MouseWheel>",wheel);root.bind_all("<Button-4>",wheel);root.bind_all("<Button-5>",wheel)
  ttk.Label(body,text="Omics Package Radar",font=("TkDefaultFont",17,"bold")).pack(anchor="w")
  ttk.Label(body,text="Select the environment and research categories to install / 选择安装范围与科研分类").pack(anchor="w",pady=(2,10))
+ r_box=ttk.LabelFrame(body,text="Detected local R / 自动检测本地 R",padding=8);r_box.pack(fill="x",pady=(0,8))
+ try:
+  detected=runtime.choose(manage.DEFAULT)
+  r_description=f"R {detected['version']}  |  {detected['rscript']}\nR home: {detected.get('r_home','')}"
+ except RuntimeError:
+  detected=None;r_description="R not detected / 未检测到 R。安装时会提示配置，不会未经确认安装系统软件。"
+ ttk.Label(r_box,text=r_description,wraplength=max(400,width-85)).pack(anchor="w")
  scope_box=ttk.LabelFrame(body,text="Installation scope / 安装范围",padding=8);scope_box.pack(fill="x",pady=(0,8))
  def change_scope():
   policy.set(list(POLICIES)[1 if scope.get()=="project" else 0]);refresh()
- ttk.Radiobutton(scope_box,text="Global / 全局",value="global",variable=scope,command=change_scope).grid(row=0,column=0,sticky="w")
+ ttk.Radiobutton(scope_box,text="Local R — shared (default) / 本机 R（默认）",value="global",variable=scope,command=change_scope).grid(row=0,column=0,sticky="w")
  ttk.Radiobutton(scope_box,text="Project / 项目隔离",value="project",variable=scope,command=change_scope).grid(row=0,column=1,sticky="w")
  entry=ttk.Entry(scope_box,textvariable=project);entry.grid(row=1,column=0,columnspan=2,sticky="ew",pady=(5,0))
  def browse():
@@ -93,12 +100,15 @@ def create_window(root,tk,ttk,filedialog,messagebox):
   text+="Scope / 范围: "+p["scope"]+"\n"
   text+="Mode / 模式: "+p["mode"]+"\n"
   text+="Maintenance / 定时维护: "+("No schedule / 不创建定时任务" if p["mode"]=="skill-only" else policy.get())
+  if p["mode"]!="skill-only" and p["scope"]=="global":text+="\nR startup / R 启动配置：Register validated shared library in user R profile; keep existing settings and backup. / 自动注册共享包库，保留原配置及备份。"
   if p["mode"]!="skill-only":text+="\nDependencies and refreshed indexes may change the final installation count / 实际安装数量含依赖并取决于最新目录。"
   if p["mode"]=="all":text+="\nFull installation may take many hours and substantial disk space / 完整安装可能耗时数小时并占用大量空间。"
   return text
  def refresh(*_):
-  entry.configure(state="normal" if scope.get()=="project" else "disabled")
-  browse_button.configure(state="normal" if scope.get()=="project" else "disabled")
+  if scope.get()=="project":
+   entry.grid();browse_button.grid()
+  else:
+   entry.grid_remove();browse_button.grid_remove()
   schedule_box.configure(state="disabled" if mode.get()=="skill-only" else "readonly")
   try:
    p=plan();summary.set(f"{len(p['names'])} candidates / 候选包   |   {p['scope']}   |   {p['state']}")
@@ -121,7 +131,7 @@ def create_window(root,tk,ttk,filedialog,messagebox):
  install_button=ttk.Button(buttons,text="Install / 开始安装",command=install);install_button.pack(side="right")
  project.trace_add("write",refresh);agent.trace_add("write",refresh);policy.trace_add("write",refresh)
  refresh()
- return {"chosen":chosen,"plan":plan,"scope":scope,"project":project,"mode":mode,"categories":categories,"agent":agent,"policy":policy,"refresh":refresh,"install":install,"summary":summary}
+ return {"chosen":chosen,"plan":plan,"scope":scope,"project":project,"mode":mode,"categories":categories,"agent":agent,"policy":policy,"refresh":refresh,"install":install,"summary":summary,"project_entry":entry,"browse_button":browse_button,"detected_r":detected}
 
 def collect():
  try:

@@ -2,6 +2,7 @@ name: Curated seed actual package audit
 on:
   push:
     paths:
+      - VERSION
       - '.github/workflows/seed-audit.yml'
       - 'scripts/audit_packages.py'
       - 'scripts/manage.R'

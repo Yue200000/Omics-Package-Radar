@@ -2,6 +2,7 @@ name: Priority scientific package installation and load
 on:
   push:
     paths:
+      - VERSION
       - '.github/workflows/scientific-packages.yml'
       - 'scripts/manage.R'
       - 'scripts/manage.py'
