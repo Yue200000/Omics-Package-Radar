@@ -1,6 +1,6 @@
 """Desktop category picker; tkinter is optional and the console menu is the fallback."""
 from pathlib import Path
-import manage, install_scope, runtime
+import manage, install_scope
 from install_menu import LABELS
 class GUIUnavailable(RuntimeError):pass
 AGENTS={"Auto / 自动":"auto","Codex":"codex","Claude Code":"claude","Both / 两者":"both","CLI only / 仅命令行":"none"}
@@ -54,13 +54,6 @@ def create_window(root,tk,ttk,filedialog,messagebox):
  root.bind_all("<MouseWheel>",wheel);root.bind_all("<Button-4>",wheel);root.bind_all("<Button-5>",wheel)
  ttk.Label(body,text="Omics Package Radar",font=("TkDefaultFont",17,"bold")).pack(anchor="w")
  ttk.Label(body,text="Select the environment and research categories to install / 选择安装范围与科研分类").pack(anchor="w",pady=(2,10))
- r_box=ttk.LabelFrame(body,text="Detected local R / 自动检测本地 R",padding=8);r_box.pack(fill="x",pady=(0,8))
- try:
-  detected=runtime.choose(manage.DEFAULT)
-  r_description=f"R {detected['version']}  |  {detected['rscript']}\nR home: {detected.get('r_home','')}"
- except RuntimeError:
-  detected=None;r_description="R not detected / 未检测到 R。安装时会提示配置，不会未经确认安装系统软件。"
- ttk.Label(r_box,text=r_description,wraplength=max(400,width-85)).pack(anchor="w")
  scope_box=ttk.LabelFrame(body,text="Installation scope / 安装范围",padding=8);scope_box.pack(fill="x",pady=(0,8))
  def change_scope():
   policy.set(list(POLICIES)[1 if scope.get()=="project" else 0]);refresh()
@@ -98,6 +91,7 @@ def create_window(root,tk,ttk,filedialog,messagebox):
  def plan_text(p):
   text=f"Location / 安装位置: {p['state']}\nSelected candidates / 候选包: {len(p['names'])}\n"
   text+="Scope / 范围: "+p["scope"]+"\n"
+  if p["mode"]!="skill-only":text+="R: Auto-detect when installation starts / 开始安装后自动检测 R。\n"
   text+="Mode / 模式: "+p["mode"]+"\n"
   text+="Maintenance / 定时维护: "+("No schedule / 不创建定时任务" if p["mode"]=="skill-only" else policy.get())
   if p["mode"]!="skill-only" and p["scope"]=="global":text+="\nR startup / R 启动配置：Register validated shared library in user R profile; keep existing settings and backup. / 自动注册共享包库，保留原配置及备份。"
@@ -131,7 +125,7 @@ def create_window(root,tk,ttk,filedialog,messagebox):
  install_button=ttk.Button(buttons,text="Install / 开始安装",command=install);install_button.pack(side="right")
  project.trace_add("write",refresh);agent.trace_add("write",refresh);policy.trace_add("write",refresh)
  refresh()
- return {"chosen":chosen,"plan":plan,"scope":scope,"project":project,"mode":mode,"categories":categories,"agent":agent,"policy":policy,"refresh":refresh,"install":install,"summary":summary,"project_entry":entry,"browse_button":browse_button,"detected_r":detected}
+ return {"chosen":chosen,"plan":plan,"scope":scope,"project":project,"mode":mode,"categories":categories,"agent":agent,"policy":policy,"refresh":refresh,"install":install,"summary":summary,"project_entry":entry,"browse_button":browse_button}
 
 def collect():
  try:

@@ -25,7 +25,7 @@ You need Python 3.9+, network access to package repositories, and a supported R/
 
 ## Install
 
-**Already have R?** Radar automatically finds it on the computer running the installer. To check beforehand without installing anything, double-click `detect-r.cmd` (Windows) or run `sh detect-r.sh` (macOS/Linux). A remote ChatGPT or CI environment cannot inspect your local computer's R unless connected to that device. Use the local launcher, not cloud R detection, for local installation.
+**Already have R?** Radar automatically finds it on the computer running the installer. For optional troubleshooting without installing anything, double-click `detect-r.cmd` (Windows) or run `sh detect-r.sh` (macOS/Linux). A remote ChatGPT or CI environment cannot inspect your local computer's R unless connected to that device. Use the local launcher, not cloud R detection, for local installation.
 
 
 1. Clone the [public repository](https://github.com/Yue200000/Omics-Package-Radar) or download its source archive, extract it, and keep the extracted files together.
@@ -36,7 +36,7 @@ You need Python 3.9+, network access to package repositories, and a supported R/
    ```
 2. **Windows:** double-click `install.cmd`, or run `powershell -NoProfile -File .\install.ps1`.
 3. **macOS/Linux:** open a terminal in the extracted folder and run `sh install.sh`.
-4. The installer opens an interactive graphical selection screen on a desktop (terminal menu if Tk is unavailable). Local R is detected automatically. The default is shared local R; no folder is requested. Only explicitly selecting project isolation shows the project folder controls. Choose optional categories, installation mode and weekly update policy, then preview and confirm. Category CSV files are in [references/categories](references/categories/). The installer locates R. If R is missing and a supported package manager is detected, it asks before installing system-level R. Otherwise it points you to [official CRAN downloads](https://cran.r-project.org/). Windows setup can prompt to install Python using winget if needed.
+4. The installer opens an interactive graphical selection screen on a desktop (terminal menu if Tk is unavailable). R is detected automatically after confirmation, not as a separate step. The default is shared local R; no folder is requested. Only explicitly selecting project isolation shows the project folder controls. Choose optional categories, installation mode and weekly update policy, then preview and confirm. Category CSV files are in [references/categories](references/categories/). The installer locates R. If R is missing and a supported package manager is detected, it asks before installing system-level R. Otherwise it points you to [official CRAN downloads](https://cran.r-project.org/). Windows setup can prompt to install Python using winget if needed.
 5. The installer copies a local runner into `~/.omics-package-radar/runtime`, registers a skill under `~/.agents/skills/omics-package-radar` (and detects Claude Code's directory if present), refreshes the official directory, builds the selected R package library or the starter profile and enables the weekly job. It reports **ready only after the final checks succeed**.
 
 ### Installation scope and category filtering

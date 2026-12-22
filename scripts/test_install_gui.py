@@ -4,12 +4,13 @@ from tkinter import ttk,filedialog,messagebox
 from pathlib import Path
 from unittest.mock import patch
 from tempfile import TemporaryDirectory
-import install_gui,manage
+import install_gui,manage,runtime
 def main():
  with TemporaryDirectory() as t:
   p=Path(t).resolve()
   root=tk.Tk()
-  ui=install_gui.create_window(root,tk,ttk,filedialog,messagebox)
+  with patch.object(runtime,"choose",side_effect=AssertionError("Opening installer must not detect R")):
+   ui=install_gui.create_window(root,tk,ttk,filedialog,messagebox)
   root.update_idletasks();root.update()
   assert len(ui["categories"])==len(manage.category_counts())
   assert ui["scope"].get()=="global"

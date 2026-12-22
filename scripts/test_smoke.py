@@ -113,7 +113,7 @@ class Smoke(unittest.TestCase):
  def test_console_picker_preview_and_cancel(self):
   with tempfile.TemporaryDirectory() as t:
    root=Path(t).resolve()
-   with patch("builtins.input",side_effect=["2",str(root),"3","12,15","4","1","2"]),patch("builtins.print"):
+   with patch("builtins.input",side_effect=["2",str(root),"3","12,15","4","1","2"]),patch("builtins.print"),patch.object(runtime,"choose",side_effect=AssertionError("Selection and preview must not detect R")):
     self.assertEqual(bootstrap.main(["--interactive"]),0)
    self.assertFalse((root/install_scope.STATE_NAME).exists())
    with patch("builtins.input",side_effect=["0"]),patch("builtins.print"):
