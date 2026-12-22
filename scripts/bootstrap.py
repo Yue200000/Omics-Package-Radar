@@ -106,7 +106,7 @@ def main(argv=None):
   if manager:
    runtime.apply_runtime_change(manager,"install",True);info=runtime.choose(state,a.rscript)
   else:
-   raise RuntimeError(str(err)+"\nInstall from https://cran.r-project.org/ then rerun the installer.")
+   raise RuntimeError(str(err)+"\nDetection applies only to this execution host. If this is cloud/CI, no conclusion about the user computer is possible. Run the installer on the target computer. If R is actually missing there, install from https://cran.r-project.org/ and retry.")
  print("Detected R:",json.dumps(info,indent=2))
  manage.save_selected(state,info)
  if not a.skip_catalog:

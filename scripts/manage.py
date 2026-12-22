@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Omics Package Radar: cross-platform R runtime and isolated package environment management."""
-import argparse,csv,datetime as dt,json,os,shutil,subprocess,sys
+import argparse,csv,datetime as dt,json,os,platform,shutil,subprocess,sys
 from pathlib import Path
 import discover,runtime,scheduler,scheduler_test,install_scope
 HERE=Path(__file__).resolve().parent
@@ -184,7 +184,8 @@ def main():
  s=sp.add_parser("list");s.add_argument("--query");s.add_argument("--registry",action="store_true");s.add_argument("--categories",action="store_true")
  a=p.parse_args()
  if a.command=="list" and a.categories:print(json.dumps(category_counts(),indent=2));return 0
- state=install_scope.resolve_state(a.state,a.project,a.force_global,source=ROOT,default=DEFAULT);state.mkdir(parents=True,exist_ok=True)
+ state=install_scope.resolve_state(a.state,a.project,a.force_global,source=ROOT,default=DEFAULT)
+ if a.command!="r-info":state.mkdir(parents=True,exist_ok=True)
  if a.command=="catalog":return discover.refresh(state,a.fixture_dir,a.days,a.skip_leads)
  if a.command=="list":
   rows=discover.csv_read(state/"catalog.csv") or seed_rows()
@@ -197,9 +198,9 @@ def main():
   else:print("Profiles: starter, core, all, none, "+", ".join(sorted({c for r in seed_rows() for c in r["categories"].split(";")})))
   return 0
  if a.command=="r-info":
-  data={"installed":runtime.inventory(a.rscript)}
+  data={"detection_scope":"current_execution_host_only","execution_os":platform.system(),"architecture":platform.machine(),"installed":runtime.inventory(a.rscript)}
   try:data["selected"]=runtime.choose(state,a.rscript)
-  except RuntimeError as e:data["selected_error"]=str(e)
+  except RuntimeError as e:data["selected_error"]=str(e)+" Detection applies only to the computer executing this command, not a remote user device."
   print(json.dumps(data,indent=2));return 0 if data["installed"] else 1
  if a.command=="r-select":
   if not a.rscript:raise RuntimeError("Supply --rscript PATH before r-select")

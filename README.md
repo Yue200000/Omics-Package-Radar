@@ -25,6 +25,9 @@ You need Python 3.9+, network access to package repositories, and a supported R/
 
 ## Install
 
+**Already have R?** Radar automatically finds it on the computer running the installer. To check beforehand without installing anything, double-click `detect-r.cmd` (Windows) or run `sh detect-r.sh` (macOS/Linux). A remote ChatGPT or CI environment cannot inspect your local computer's R unless connected to that device. Use the local launcher, not cloud R detection, for local installation.
+
+
 1. Clone the [public repository](https://github.com/Yue200000/Omics-Package-Radar) or download its source archive, extract it, and keep the extracted files together.
 
    ```bash

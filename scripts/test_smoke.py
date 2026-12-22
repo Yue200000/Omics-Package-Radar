@@ -133,6 +133,15 @@ class Smoke(unittest.TestCase):
    profile.write_bytes(original+startup.START)
    self.assertFalse(startup.register(state,info)["registered"])
    self.assertEqual(profile.read_bytes(),original+startup.START)
+ def test_r_info_is_read_only_and_host_scoped(self):
+  with tempfile.TemporaryDirectory() as t:
+   state=Path(t)/"not-created"
+   with patch.object(sys,"argv",["manage.py","--state",str(state),"r-info"]),patch.object(runtime,"inventory",return_value=[]),patch.object(runtime,"choose",side_effect=RuntimeError("Rscript not found")),patch("builtins.print") as printer:
+    self.assertEqual(manage.main(),1)
+    result=json.loads(printer.call_args.args[0])
+    self.assertEqual(result["detection_scope"],"current_execution_host_only")
+    self.assertIn("not a remote user device",result["selected_error"])
+    self.assertFalse(state.exists())
  def test_release(self):
   self.assertEqual(runtime.latest_release('<a href="R-4.9.9.tar.gz">old</a> <a href="R-4.10.0.tar.gz">latest</a>'),"4.10.0")
   self.assertEqual(runtime.minor("4.10.1"),"4.10")

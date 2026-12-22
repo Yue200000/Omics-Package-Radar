@@ -7,6 +7,13 @@ description: Discover, install, locate, validate, update, and maintain R runtime
 
 Use the bundled standalone CLI. The skill is agent-neutral; it never installs software merely by loading this document. Setup on the user's actual computer is required.
 
+## Target computer first — required
+
+- The target is the user's computer where R/RStudio runs, not the cloud assistant, CI runner, disposable container, or other host. Determine whether your execution tools are connected to that target. Unless that connection is verified, do not claim to have detected the user's R or installed anything on their computer.
+- On a connected local computer, automatically run the read-only `python scripts/manage.py r-info` before proposing R installation; report its detected Rscript path and version. If no R is found, allow an explicit Rscript path or investigate the existing installation before proposing a new installation.
+- In a cloud-only chat, give the user the local launcher: download/extract this repository, then run `detect-r.cmd` on Windows or `sh detect-r.sh` on macOS/Linux. The command checks only that computer and writes no project files. Use the resulting diagnostic output if the user shares it. Do not interpret a cloud detection failure as absence of R on the user's computer or offer to install R in the cloud as a substitute.
+- Install packages and register weekly maintenance on the same verified target computer only, after confirmation. A hosted CI pass verifies software behavior, not the user's device.
+
 ## Locate runtime and inspect configuration
 
 - Run `python scripts/manage.py r-info` to enumerate Rscript paths, R versions, R_HOME, R library paths and selected R runtime. If the device has multiple R installs, ask which to use or prefer the saved selection.
