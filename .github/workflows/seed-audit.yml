@@ -35,6 +35,13 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y libglpk-dev libgsl-dev libcurl4-openssl-dev libssl-dev libxml2-dev libfontconfig1-dev libharfbuzz-dev libfribidi-dev libfreetype6-dev libpng-dev libtiff-dev libjpeg-dev libfftw3-dev libhdf5-dev libudunits2-dev libgdal-dev libgit2-dev libzstd-dev liblzma-dev
+          # RSPM's magick binary requires the distro's ImageMagick C++ runtime.
+          # 26.04 uses ImageMagick 7 Q16; earlier supported Ubuntu releases use the generic dev package.
+          if apt-cache show libmagick++-7.q16-dev >/dev/null 2>&1; then
+            sudo apt-get install -y libmagick++-7.q16-dev
+          else
+            sudo apt-get install -y libmagick++-dev
+          fi
           mkdir -p ~/.R
           printf '%s\n' 'CXXFLAGS=-O1 -g0' 'CXX11FLAGS=-O1 -g0' 'CXX14FLAGS=-O1 -g0' 'CXX17FLAGS=-O1 -g0' 'CXX20FLAGS=-O1 -g0' > ~/.R/Makevars
       - name: Install and load each requested seed and dependency
