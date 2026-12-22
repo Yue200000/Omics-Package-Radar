@@ -161,6 +161,26 @@ class Smoke(unittest.TestCase):
     self.assertIn("Register-ScheduledTask",run.call_args_list[0].args[0][-1])
     self.assertIn("--apply-updates",d["command"])
     self.assertTrue(scheduler.status(state)["registered"])
+ def test_linux_failed_systemd_falls_back_to_cron(self):
+  with tempfile.TemporaryDirectory() as t:
+   root=Path(t);state=root/"state";home=root/"home";home.mkdir()
+   commands=[];cron=[]
+   def fake(cmd,**kwargs):
+    commands.append(cmd)
+    if cmd==["crontab","-l"]:return CompletedProcess(cmd,0,"5 6 * * * echo unrelated\n"+"".join(cron),"")
+    if cmd==["crontab","-"]:cron.append(kwargs["input"]);return CompletedProcess(cmd,0,"","")
+    if "enable" in cmd:return CompletedProcess(cmd,1,"","failed to start")
+    if "is-active" in cmd:return CompletedProcess(cmd,3,"","")
+    return CompletedProcess(cmd,0,"","")
+   with patch.object(Path,"home",return_value=home),patch.object(scheduler.platform,"system",return_value="Linux"),patch.object(scheduler.shutil,"which",return_value="/mock/command"),patch.object(scheduler,"run",side_effect=fake):
+    info=scheduler.schedule(manage.ROOT,state,"Monday",8,True)
+    self.assertEqual(info["backend"],"cron")
+    self.assertTrue(scheduler.status(state)["registered"])
+    self.assertTrue(any("disable" in c and "--now" in c for c in commands))
+    self.assertFalse((home/".config/systemd/user"/(info["name"]+".timer")).exists())
+    self.assertIn("echo unrelated",cron[-1])
+    self.assertEqual(cron[-1].count("# "+info["name"]),1)
+    self.assertTrue(any("0 8 * * 1 " in line and "--apply-updates" in line for line in cron[-1].splitlines()))
  def test_linux_cron_preserves_existing_entries(self):
   with tempfile.TemporaryDirectory() as t:
    state=Path(t)/"state"

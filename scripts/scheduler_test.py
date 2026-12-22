@@ -2,6 +2,7 @@
 import datetime as dt,json,os,platform,plistlib,shlex,shutil,subprocess,sys,time,uuid
 from pathlib import Path
 from discover import atomic_text
+import scheduler
 
 def run(cmd,**kwargs):return subprocess.run([str(x) for x in cmd],check=False,**kwargs)
 def unitarg(s):return '"'+str(s).replace("\\","\\\\").replace('"','\\"').replace("%","%%")+'"'
@@ -39,7 +40,9 @@ def test(state,timeout=150):
    if r.returncode:raise RuntimeError("LaunchAgent requires logged-in GUI domain: "+r.stderr.strip())
    registered=True
   else:
-   can_systemd=bool(shutil.which("systemctl")) and run(["systemctl","--user","show-environment"],capture_output=True).returncode==0
+   persistent=scheduler.status(state)
+   # When a weekly job exists, exercise the same backend rather than a different scheduler.
+   can_systemd=persistent.get("backend")!="cron" and bool(shutil.which("systemctl")) and run(["systemctl","--user","show-environment"],capture_output=True).returncode==0
    if can_systemd:
     backend="systemd-user";dir=Path.home()/".config/systemd/user";dir.mkdir(parents=True,exist_ok=True)
     service=dir/(name+".service");timer=dir/(name+".timer")

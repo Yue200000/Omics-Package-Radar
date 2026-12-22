@@ -37,6 +37,12 @@ def main():
             rc=run("Run downloaded installer with real R, catalog and weekly scheduling",launcher+["--global",*selected,"--agent","codex","--auto-update"],src,check=False)
             result["requested"]=len(manage.select(state,"starter" if a.selection=="starter" else PROFILE,["limma"] if a.selection=="starter" else []))
             result["skill_installed"]=(Path.home()/".agents/skills/omics-package-radar/SKILL.md").is_file()
+            # Capture failed/unavailable candidates even when the installer correctly refuses promotion.
+            install_reports=sorted((state/"reports").glob("*-install.csv"))
+            if install_reports:
+                with install_reports[-1].open(encoding="utf-8-sig",newline="") as f: rows=list(csv.DictReader(f))
+                result["requested_statuses"]={r["package"]:r["status"] for r in rows}
+                result["requested_details"]={r["package"]:r.get("detail","") for r in rows if r.get("detail")}
             if rc:raise RuntimeError(f"Installer exited {rc}; inspect console and package reports")
             assert result["skill_installed"],"Agent skill missing"
             assert (state/"catalog-refresh.json").is_file(),"Catalog refresh report missing"

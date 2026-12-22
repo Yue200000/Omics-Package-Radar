@@ -21,8 +21,15 @@ get_installed <- function() {
   if (nrow(x)) setNames(x[, "Version"], x[, "Package"]) else setNames(character(), character())
 }
 ver <- function(x, k) if (k %in% names(x)) unname(x[[k]]) else NA_character_
-loadable <- function(pkg) {
-  tryCatch(suppressPackageStartupMessages(requireNamespace(pkg, quietly=TRUE, lib.loc=lib)), error=function(e) FALSE)
+load_problem <- function(pkg) {
+  tryCatch({
+    suppressPackageStartupMessages(loadNamespace(pkg, lib.loc=lib))
+    ""
+  }, error=function(e) {
+    detail <- conditionMessage(e)
+    message("Namespace load failed: ",pkg,": ",detail)
+    detail
+  })
 }
 before <- get_installed()
 if (mode %in% c("plan","install","update")) {
@@ -49,17 +56,18 @@ if (mode %in% c("plan","install","update")) {
 after <- get_installed()
 records <- lapply(req, function(p) {
   b <- ver(before,p); a <- ver(avail,p); n <- ver(after,p)
+  detail <- if (mode!="plan" && !is.na(n)) load_problem(p) else ""
   status <- if (mode=="plan") {
     if(is.na(a)) "unavailable" else if(is.na(b)) "installable" else if(utils::compareVersion(a,b)>0) "update_available" else "installed"
   } else if (is.na(n)) {
     if (mode != "check" && is.na(a)) "unavailable" else "failed"
-  } else if (!loadable(p)) "load_failed"
+  } else if (nzchar(detail)) "load_failed"
     else if (mode=="update" && !is.na(a) && utils::compareVersion(a,n)>0) "update_failed"
     else if (p %in% to_install && !is.na(a) && utils::compareVersion(a,n)>0) "install_failed"
     else if (is.na(b)) "installed" else if (!identical(b,n)) "updated" else "healthy"
-  data.frame(package=p,previous_version=b,available_version=a,installed_version=n,status=status,stringsAsFactors=FALSE)
+  data.frame(package=p,previous_version=b,available_version=a,installed_version=n,status=status,detail=detail,stringsAsFactors=FALSE)
 })
-out <- if(length(records)) do.call(rbind,records) else data.frame(package=character(),previous_version=character(),available_version=character(),installed_version=character(),status=character())
+out <- if(length(records)) do.call(rbind,records) else data.frame(package=character(),previous_version=character(),available_version=character(),installed_version=character(),status=character(),detail=character())
 write.csv(out,args[[4]],row.names=FALSE,na="")
 write.csv(data.frame(package=names(after),version=unname(after)),paste0(args[[4]],".snapshot.csv"),row.names=FALSE)
 cat("R version:", R.version.string, "\n")

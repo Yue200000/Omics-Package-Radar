@@ -40,15 +40,31 @@ def schedule(source,state,day="Monday",hour=8,apply=True):
   backend="launchd"
  else:
   # User systemd timer on supported Linux systems, otherwise cron.
-  systemd=shutil.which("systemctl") and run(["systemctl","--user","show-environment"],capture_output=True).returncode==0
+  # A reachable user bus does not guarantee a working timer (e.g. restricted/headless sessions).
+  # Keep a previously registered cron backend instead of creating a second native job.
+  existing=status(state)
+  systemd=existing.get("backend")!="cron" and shutil.which("systemctl") and run(["systemctl","--user","show-environment"],capture_output=True).returncode==0
+  backend=None
   if systemd:
    folder=Path.home()/".config/systemd/user";folder.mkdir(parents=True,exist_ok=True)
    def unitarg(s):return '"'+str(s).replace("\\","\\\\").replace('"','\\"').replace("%","%%")+'"'
    (folder/(name+".service")).write_text("[Unit]\nDescription=Omics Package Radar weekly maintenance\n[Service]\nType=oneshot\nExecStart="+" ".join(unitarg(x) for x in cmd)+"\nWorkingDirectory="+unitarg(state)+"\n",encoding="utf-8")
    (folder/(name+".timer")).write_text(f"[Unit]\nDescription=Omics Package Radar weekly maintenance\n[Timer]\nOnCalendar={day[:3]} *-*-* {hour:02d}:00:00\nPersistent=true\n[Install]\nWantedBy=timers.target\n",encoding="utf-8")
-   if run(["systemctl","--user","daemon-reload"]).returncode or run(["systemctl","--user","enable","--now",name+".timer"]).returncode:raise RuntimeError("User systemd timer could not be enabled.")
-   backend="systemd-user"
-  else:
+   reloaded=run(["systemctl","--user","daemon-reload"]).returncode==0
+   enabled=reloaded and run(["systemctl","--user","enable","--now",name+".timer"]).returncode==0
+   active=enabled and run(["systemctl","--user","is-active","--quiet",name+".timer"]).returncode==0
+   if active:
+    backend="systemd-user"
+   else:
+    # Disable the attempted owned timer before falling back; never leave duplicate weekly jobs.
+    print("User systemd timer could not start; attempting verified cron fallback.",file=sys.stderr)
+    stopped=run(["systemctl","--user","disable","--now",name+".timer"],capture_output=True)
+    still_active=run(["systemctl","--user","is-active","--quiet",name+".timer"]).returncode==0
+    if stopped.returncode or still_active:
+     raise RuntimeError("User systemd timer could not be safely disabled; repair it before registering cron.")
+    for suffix in (".service",".timer"):(folder/(name+suffix)).unlink(missing_ok=True)
+    if run(["systemctl","--user","daemon-reload"]).returncode:raise RuntimeError("Could not reload user systemd after cleanup; no cron job registered.")
+  if backend is None:
    if not shutil.which("crontab"):raise RuntimeError("Neither user systemd nor cron available. Schedule weekly manually; do not claim auto-update active.")
    mark="# "+name;prior=run(["crontab","-l"],capture_output=True,text=True)
    if prior.returncode and "no crontab" not in prior.stderr.lower():raise RuntimeError("Cannot safely read existing crontab.")
@@ -75,7 +91,7 @@ def status(state):
   elif backend=="launchd":
    q=run(["launchctl","print",f"gui/{os.getuid()}/{name}"],capture_output=True,text=True);d["registered"]=q.returncode==0
   elif backend=="systemd-user":
-   q=run(["systemctl","--user","is-enabled",name+".timer"],capture_output=True,text=True);d["registered"]=q.returncode==0
+   q=run(["systemctl","--user","is-enabled",name+".timer"],capture_output=True,text=True);a=run(["systemctl","--user","is-active","--quiet",name+".timer"],capture_output=True);d["registered"]=q.returncode==0 and a.returncode==0
   elif backend=="cron":
    q=run(["crontab","-l"],capture_output=True,text=True);d["registered"]=q.returncode==0 and "# "+name in q.stdout
   else:d["registered"]=False
