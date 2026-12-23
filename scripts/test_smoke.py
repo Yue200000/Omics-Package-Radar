@@ -2,10 +2,27 @@
 """Offline tests of metadata discovery, runtime detection, promotion, migration and rollback."""
 import csv,json,os,sys,tempfile,unittest,subprocess
 from pathlib import Path
-import discover,manage,runtime,scheduler,bootstrap,install_scope,install_gui,install_menu,export_categories,startup,test_onboarding
+import discover,manage,runtime,scheduler,bootstrap,install_scope,install_gui,install_menu,export_categories,startup,test_onboarding,audit_packages
 from unittest.mock import patch
 from subprocess import CompletedProcess
 class Smoke(unittest.TestCase):
+ def test_seed_sharding_exact_case_sensitive_union(self):
+  names=audit_packages.seed_names()
+  self.assertIn("lipidR",names); self.assertIn("lipidr",names)
+  self.assertEqual(len(names),534)
+  self.assertEqual(len([p for i in range(8) for p in audit_packages.shard_names(i,8)]),534)
+  self.assertEqual(set(p for i in range(8) for p in audit_packages.shard_names(i,8)),set(names))
+ def test_seed_aggregate_rejects_duplicate_and_missing(self):
+  with tempfile.TemporaryDirectory() as t, patch.object(audit_packages,"seed_names",return_value=["lipidR","lipidr"]):
+   root=Path(t)
+   for i,name in enumerate(["lipidR","lipidr"]):
+    folder=root/f"seed-audit-{i}"/"seed-audit"; folder.mkdir(parents=True)
+    (folder/"audit.csv").write_text(f"package,install,health,status\n{name},installed,healthy,passed\n",encoding="utf-8")
+    (folder/"audit.json").write_text(json.dumps({"requested":[name],"shard":i,"shards":2,"counts":{"passed":1},"all_passed":True,"dependency_failures":{},"error":None}),encoding="utf-8")
+   self.assertTrue(audit_packages.verify_all(root,2)["all_passed"])
+   (root/"seed-audit-1"/"seed-audit"/"audit.csv").write_text("package,install,health,status\nlipidR,installed,healthy,passed\n",encoding="utf-8")
+   result=audit_packages.verify_all(root,2)
+   self.assertFalse(result["all_passed"]); self.assertEqual(result["duplicate"],["lipidR"]); self.assertEqual(result["missing"],["lipidr"])
  def test_archive_identity_with_crlf_checkout(self):
   with tempfile.TemporaryDirectory() as t:
    root=Path(t); checkout=root/"checkout"; checkout.mkdir(); archive=root/"archive"; archive.mkdir()
