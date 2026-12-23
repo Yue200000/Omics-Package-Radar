@@ -36,7 +36,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:1223722113/muscle-blood-brain-axis",
+    "kind": "github",
+    "title": "1223722113/muscle-blood-brain-axis",
+    "url": "https://github.com/1223722113/muscle-blood-brain-axis",
+    "updated": "2026-12-22T11:22:09Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:123qwewjh/scRNAseq-system-immunology-demo-2026103247",
@@ -50,6 +63,19 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-21"
+  },
+  {
+    "id": "github:1413-dev/LUAD-Baciptosis-MultiOmics",
+    "kind": "github",
+    "title": "1413-dev/LUAD-Baciptosis-MultiOmics",
+    "url": "https://github.com/1413-dev/LUAD-Baciptosis-MultiOmics",
+    "updated": "2026-12-23T05:47:50Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:1573182/scRNAseq-system-immunology-demo-2026101414",
@@ -78,30 +104,43 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:2372code/scRNAseq-system-immunology-demo-2026100041",
+    "kind": "github",
+    "title": "2372code/scRNAseq-system-immunology-demo-2026100041",
+    "url": "https://github.com/2372code/scRNAseq-system-immunology-demo-2026100041",
+    "updated": "2026-12-22T11:22:04Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:41ison/proteOmni",
     "kind": "github",
     "title": "41ison/proteOmni",
     "url": "https://github.com/41ison/proteOmni",
-    "updated": "2026-12-19T00:20:18Z",
+    "updated": "2026-12-22T20:48:27Z",
     "stars": 1,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:4401emm/scRNAseq-system-immunology-demo-2026101536",
     "kind": "github",
     "title": "4401emm/scRNAseq-system-immunology-demo-2026101536",
     "url": "https://github.com/4401emm/scRNAseq-system-immunology-demo-2026101536",
-    "updated": "2026-12-21T13:26:38Z",
+    "updated": "2026-12-22T04:42:47Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:60912/scRNAseq-system-immunology-demo-2026100037",
@@ -117,6 +156,32 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:AFSC-Genetics/Salmon_Run_Timing",
+    "kind": "github",
+    "title": "AFSC-Genetics/Salmon_Run_Timing",
+    "url": "https://github.com/AFSC-Genetics/Salmon_Run_Timing",
+    "updated": "2026-12-21T20:25:22Z",
+    "stars": 1,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:AI4Path-Lab/Prognostic-Biomarker-Factory",
+    "kind": "github",
+    "title": "AI4Path-Lab/Prognostic-Biomarker-Factory",
+    "url": "https://github.com/AI4Path-Lab/Prognostic-Biomarker-Factory",
+    "updated": "2026-12-22T00:07:40Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:AJResearchGroup/Ouyang_2027_BMI_omics",
     "kind": "github",
     "title": "AJResearchGroup/Ouyang_2027_BMI_omics",
@@ -127,20 +192,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:AMRverse/AMRgen",
     "kind": "github",
     "title": "AMRverse/AMRgen",
     "url": "https://github.com/AMRverse/AMRgen",
-    "updated": "2026-12-21T13:42:10Z",
-    "stars": 23,
+    "updated": "2026-12-22T14:28:41Z",
+    "stars": 22,
     "default_branch": "main",
     "package": "AMRgen",
-    "description_checked": "2026-12-21",
+    "description_checked": "2026-12-23",
     "status": "review_required",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "package_version": "0.1.0.9000",
     "license": "GPL-3 | file LICENSE"
   },
@@ -171,43 +236,69 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:Abdelmoumene-Chetibi/OrthoScoreTraj",
+    "kind": "github",
+    "title": "Abdelmoumene-Chetibi/OrthoScoreTraj",
+    "url": "https://github.com/Abdelmoumene-Chetibi/OrthoScoreTraj",
+    "updated": "2026-12-22T19:36:40Z",
+    "stars": 1,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:Adafede/CentroidR",
     "kind": "github",
     "title": "Adafede/CentroidR",
     "url": "https://github.com/Adafede/CentroidR",
-    "updated": "2026-12-20T12:36:48Z",
+    "updated": "2026-12-23T10:27:12Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:Adafede/SpectRalLibRaRies",
+    "kind": "github",
+    "title": "Adafede/SpectRalLibRaRies",
+    "url": "https://github.com/Adafede/SpectRalLibRaRies",
+    "updated": "2026-12-23T05:00:26Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Adafede/cascade",
     "kind": "github",
     "title": "Adafede/cascade",
     "url": "https://github.com/Adafede/cascade",
-    "updated": "2026-12-20T12:40:44Z",
+    "updated": "2026-12-23T10:19:16Z",
     "stars": 3,
     "default_branch": "main",
     "package": "cascade",
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Adafede/sapid",
     "kind": "github",
     "title": "Adafede/sapid",
     "url": "https://github.com/Adafede/sapid",
-    "updated": "2026-12-21T06:08:22Z",
+    "updated": "2026-12-23T10:25:25Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:AffinityProteomics-KTH/immuno-assay-finder",
@@ -220,20 +311,33 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:Aki5591/scRNAseq-system-immunology-demo-2026101412",
+    "kind": "github",
+    "title": "Aki5591/scRNAseq-system-immunology-demo-2026101412",
+    "url": "https://github.com/Aki5591/scRNAseq-system-immunology-demo-2026101412",
+    "updated": "2026-12-22T06:25:25Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Alexy25505/scRNAseq-system-immunology-demo-2026101555",
     "kind": "github",
     "title": "Alexy25505/scRNAseq-system-immunology-demo-2026101555",
     "url": "https://github.com/Alexy25505/scRNAseq-system-immunology-demo-2026101555",
-    "updated": "2026-12-21T15:36:19Z",
+    "updated": "2026-12-22T08:08:33Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Alfonso-0607/scRNAseq-system-immunology-demo-2026101513",
@@ -279,13 +383,13 @@
     "kind": "github",
     "title": "AminMosallanejad339/R_Bioinformatics_GeneExpression",
     "url": "https://github.com/AminMosallanejad339/R_Bioinformatics_GeneExpression",
-    "updated": "2026-12-21T10:24:49Z",
+    "updated": "2026-12-21T17:26:05Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:AndrewChen116/TopoGeneProfiler",
@@ -324,7 +428,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:AnkitMukherji/Isoform-level-analysis-of-Friedreich-Ataxia",
@@ -337,33 +441,59 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:Arch1baldL/Tnc-cKO-P0-cortex-scRNAseq",
+    "kind": "github",
+    "title": "Arch1baldL/Tnc-cKO-P0-cortex-scRNAseq",
+    "url": "https://github.com/Arch1baldL/Tnc-cKO-P0-cortex-scRNAseq",
+    "updated": "2026-12-22T09:56:25Z",
+    "stars": 1,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:ArjunCodess/HYDRA-ccRCC",
     "kind": "github",
     "title": "ArjunCodess/HYDRA-ccRCC",
     "url": "https://github.com/ArjunCodess/HYDRA-ccRCC",
-    "updated": "2026-12-21T14:58:03Z",
+    "updated": "2026-12-22T19:35:54Z",
     "stars": 1,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Arthfael/proteoCraft",
     "kind": "github",
     "title": "Arthfael/proteoCraft",
     "url": "https://github.com/Arthfael/proteoCraft",
-    "updated": "2026-12-21T16:02:54Z",
+    "updated": "2026-12-22T14:59:38Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:ArtifactDB/alabaster.ranges",
+    "kind": "github",
+    "title": "ArtifactDB/alabaster.ranges",
+    "url": "https://github.com/ArtifactDB/alabaster.ranges",
+    "updated": "2026-12-23T07:46:31Z",
+    "stars": 0,
+    "default_branch": "master",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Artmx01/Multiomics-AD",
@@ -389,7 +519,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:AshleyPy/trace-omics",
@@ -422,13 +552,13 @@
     "kind": "github",
     "title": "Asif-Jahan-BioChem/drosophila-cocaine-scrnaseq-reproduction",
     "url": "https://github.com/Asif-Jahan-BioChem/drosophila-cocaine-scrnaseq-reproduction",
-    "updated": "2026-12-21T15:04:46Z",
+    "updated": "2026-12-22T05:04:07Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Auwel1/RNA-seq-Differential-Expression-Analysis",
@@ -463,13 +593,13 @@
     "kind": "github",
     "title": "BenBruyneel/massSpectrometryR",
     "url": "https://github.com/BenBruyneel/massSpectrometryR",
-    "updated": "2026-12-19T19:24:46Z",
+    "updated": "2026-12-23T10:33:01Z",
     "stars": 0,
     "default_branch": "master",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:BerendVeldthuis/J2P4casusTranscriptomics",
@@ -483,6 +613,19 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-18"
+  },
+  {
+    "id": "github:BingJie-H/scRNAseq-system-immunology-demo-2026105053",
+    "kind": "github",
+    "title": "BingJie-H/scRNAseq-system-immunology-demo-2026105053",
+    "url": "https://github.com/BingJie-H/scRNAseq-system-immunology-demo-2026105053",
+    "updated": "2026-12-23T03:28:37Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Bio-MG/Biomentat",
@@ -539,17 +682,30 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:Bioconductor/txdbmaker",
+    "kind": "github",
+    "title": "Bioconductor/txdbmaker",
+    "url": "https://github.com/Bioconductor/txdbmaker",
+    "updated": "2026-12-23T02:42:00Z",
+    "stars": 5,
+    "default_branch": "devel",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:BioinfoIPBLN/reanalyzerGSE",
     "kind": "github",
     "title": "BioinfoIPBLN/reanalyzerGSE",
     "url": "https://github.com/BioinfoIPBLN/reanalyzerGSE",
-    "updated": "2026-12-21T11:32:12Z",
+    "updated": "2026-12-21T18:30:53Z",
     "stars": 1,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:BobDylanSamsung/pancreatic-cancer-survival",
@@ -575,7 +731,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:BuketOkyay/dna-sequence-visualization-r",
@@ -591,17 +747,43 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:Bwhaak/CHAIN_mortality_manuscript",
+    "kind": "github",
+    "title": "Bwhaak/CHAIN_mortality_manuscript",
+    "url": "https://github.com/Bwhaak/CHAIN_mortality_manuscript",
+    "updated": "2026-12-21T21:47:40Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:CCBR/MOSuite",
     "kind": "github",
     "title": "CCBR/MOSuite",
     "url": "https://github.com/CCBR/MOSuite",
-    "updated": "2026-12-17T15:37:55Z",
+    "updated": "2026-12-23T03:11:57Z",
     "stars": 3,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:CCBR/SINCLAIR",
+    "kind": "github",
+    "title": "CCBR/SINCLAIR",
+    "url": "https://github.com/CCBR/SINCLAIR",
+    "updated": "2026-12-21T20:43:25Z",
+    "stars": 3,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:CISLD/MISC-bulk-cytokines-exome",
@@ -634,52 +816,52 @@
     "kind": "github",
     "title": "CTTIR/bambamR",
     "url": "https://github.com/CTTIR/bambamR",
-    "updated": "2026-12-21T08:46:05Z",
+    "updated": "2026-12-22T10:36:31Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:CTTIR/molpathR",
     "kind": "github",
     "title": "CTTIR/molpathR",
     "url": "https://github.com/CTTIR/molpathR",
-    "updated": "2026-12-21T08:46:10Z",
+    "updated": "2026-12-22T10:34:37Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:CTTIR/phenoscapR",
     "kind": "github",
     "title": "CTTIR/phenoscapR",
     "url": "https://github.com/CTTIR/phenoscapR",
-    "updated": "2026-12-21T16:15:24Z",
+    "updated": "2026-12-22T10:53:09Z",
     "stars": 1,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:CTTIR/songR",
     "kind": "github",
     "title": "CTTIR/songR",
     "url": "https://github.com/CTTIR/songR",
-    "updated": "2026-12-21T15:07:46Z",
+    "updated": "2026-12-22T11:49:29Z",
     "stars": 1,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Cajun-data/RTLS-and-TMT32-scProteomics-of-PBMCs",
@@ -692,7 +874,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:Caleb744/pig_gfp",
+    "kind": "github",
+    "title": "Caleb744/pig_gfp",
+    "url": "https://github.com/Caleb744/pig_gfp",
+    "updated": "2026-12-21T20:01:31Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:CambridgeCentreForProteomics/course_expression_proteomics",
@@ -718,7 +913,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:CarlotaMG/corkwing_wrasse",
@@ -757,7 +952,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:ClarkLaboratory/GenomeProtSC",
@@ -783,7 +978,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:CogDisResLab/drugfindR",
@@ -824,20 +1019,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:CoulombeLab/OSMSS",
     "kind": "github",
     "title": "CoulombeLab/OSMSS",
     "url": "https://github.com/CoulombeLab/OSMSS",
-    "updated": "2026-12-20T03:45:30Z",
+    "updated": "2026-12-23T05:13:20Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:CuiweiG/WithinHostExperiment",
@@ -870,13 +1065,13 @@
     "kind": "github",
     "title": "CuiweiG/lineagefreq",
     "url": "https://github.com/CuiweiG/lineagefreq",
-    "updated": "2026-12-19T05:50:27Z",
+    "updated": "2026-12-22T07:23:25Z",
     "stars": 1,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:DBM-OlmedaLab/lisaR",
@@ -890,6 +1085,32 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-21"
+  },
+  {
+    "id": "github:DILiS-lab/SingleSampleDrDimont",
+    "kind": "github",
+    "title": "DILiS-lab/SingleSampleDrDimont",
+    "url": "https://github.com/DILiS-lab/SingleSampleDrDimont",
+    "updated": "2026-12-22T05:39:39Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:DaJunLiu-lab/M_C_B",
+    "kind": "github",
+    "title": "DaJunLiu-lab/M_C_B",
+    "url": "https://github.com/DaJunLiu-lab/M_C_B",
+    "updated": "2026-12-23T08:06:58Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Daniel-1232/NicheDiv",
@@ -928,7 +1149,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:DavidGZ1/HowMaHiCo",
@@ -959,6 +1180,19 @@
     "license": "MIT + file LICENSE"
   },
   {
+    "id": "github:DrCTD/TempoGap",
+    "kind": "github",
+    "title": "DrCTD/TempoGap",
+    "url": "https://github.com/DrCTD/TempoGap",
+    "updated": "2026-12-21T21:58:26Z",
+    "stars": 3,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:DrJz1314/glioma-ferroptosis-prognosis",
     "kind": "github",
     "title": "DrJz1314/glioma-ferroptosis-prognosis",
@@ -982,7 +1216,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:DrZoggg/CircScore",
@@ -1034,7 +1268,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:EMEKATE00/MetaOmixTools",
@@ -1119,13 +1353,26 @@
     "kind": "github",
     "title": "EuracBiomedicalResearch/genomic_viewer",
     "url": "https://github.com/EuracBiomedicalResearch/genomic_viewer",
-    "updated": "2026-12-21T14:38:32Z",
+    "updated": "2026-12-22T16:35:16Z",
     "stars": 1,
     "default_branch": "revision_two",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:EveliaCoss/GeneExprLupusMx",
+    "kind": "github",
+    "title": "EveliaCoss/GeneExprLupusMx",
+    "url": "https://github.com/EveliaCoss/GeneExprLupusMx",
+    "updated": "2026-12-21T18:11:44Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Ewan-J-W/scRNAseq-system-immunology-demo-2026101422",
@@ -1154,6 +1401,19 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:FZJ20081212/scRNAseq-system-immunology-demo-2026104574",
+    "kind": "github",
+    "title": "FZJ20081212/scRNAseq-system-immunology-demo-2026104574",
+    "url": "https://github.com/FZJ20081212/scRNAseq-system-immunology-demo-2026104574",
+    "updated": "2026-12-22T13:23:10Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:Farha-Tarique/AI_and_Biotech_Project",
     "kind": "github",
     "title": "Farha-Tarique/AI_and_Biotech_Project",
@@ -1164,7 +1424,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Farha-Tarique/Minor_project-Seurat_scRNA_seq",
@@ -1180,6 +1440,19 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:Fenil2504/ACTN4-Breast-Cancer-Analysis",
+    "kind": "github",
+    "title": "Fenil2504/ACTN4-Breast-Cancer-Analysis",
+    "url": "https://github.com/Fenil2504/ACTN4-Breast-Cancer-Analysis",
+    "updated": "2026-12-21T19:50:29Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:Fenil2504/pEMT_Glycosylation_Breast_Cancer",
     "kind": "github",
     "title": "Fenil2504/pEMT_Glycosylation_Breast_Cancer",
@@ -1190,20 +1463,33 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Finnish-Society-for-Bioinformatics/website",
     "kind": "github",
     "title": "Finnish-Society-for-Bioinformatics/website",
     "url": "https://github.com/Finnish-Society-for-Bioinformatics/website",
-    "updated": "2026-12-18T13:53:41Z",
+    "updated": "2026-12-22T14:38:00Z",
     "stars": 2,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:Florinew1/ERIE_scripts",
+    "kind": "github",
+    "title": "Florinew1/ERIE_scripts",
+    "url": "https://github.com/Florinew1/ERIE_scripts",
+    "updated": "2026-12-22T13:56:18Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:FrancescoFavagrossa/ERBB2-amplified-breast-cancer-RNAseq",
@@ -1217,6 +1503,19 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-21"
+  },
+  {
+    "id": "github:FrigerioGianfranco/GetCoolProteopipe",
+    "kind": "github",
+    "title": "FrigerioGianfranco/GetCoolProteopipe",
+    "url": "https://github.com/FrigerioGianfranco/GetCoolProteopipe",
+    "updated": "2026-12-22T15:04:38Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:GABallena/one-arm-reproducibility",
@@ -1258,17 +1557,30 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:GJAGUOJUNAN/Single-cell-analysis-reveals-a-macrophage-monocyte-lineage-remodeling-gradient-in-ulcerative-colitis",
+    "kind": "github",
+    "title": "GJAGUOJUNAN/Single-cell-analysis-reveals-a-macrophage-monocyte-lineage-remodeling-gradient-in-ulcerative-colitis",
+    "url": "https://github.com/GJAGUOJUNAN/Single-cell-analysis-reveals-a-macrophage-monocyte-lineage-remodeling-gradient-in-ulcerative-colitis",
+    "updated": "2026-12-23T10:24:50Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:GMOD/JBrowseR",
     "kind": "github",
     "title": "GMOD/JBrowseR",
     "url": "https://github.com/GMOD/JBrowseR",
-    "updated": "2026-12-21T02:53:02Z",
+    "updated": "2026-12-22T14:11:50Z",
     "stars": 40,
     "default_branch": "main",
     "package": "JBrowseR",
-    "description_checked": "2026-12-21",
+    "description_checked": "2026-12-23",
     "status": "review_required",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "package_version": "0.14.0 c(person(given = \"Elliot\", family = \"Hershberg\", role = c(\"aut\"), email = \"eahershberg@gmail.com\", comment = c(ORCID = \"0000-0003-2068-3366\")), person(given = \"Colin\", family = \"Diesh\", role = c(\"aut\", \"cre\"), email = \"colin.diesh@gmail.com\", comment = c(ORCID = \"0000-0003-2629-7570\")), person(given = \"the JBrowse 2 Team\", role = c(\"aut\")))",
     "license": "Apache License (>= 2)"
   },
@@ -1296,7 +1608,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:GabrielHoffman/lucida_analysis",
+    "kind": "github",
+    "title": "GabrielHoffman/lucida_analysis",
+    "url": "https://github.com/GabrielHoffman/lucida_analysis",
+    "updated": "2026-12-22T20:56:38Z",
+    "stars": 1,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Genomics-Consulting/Ntn1_SyS",
@@ -1322,7 +1647,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Gideon3399/breast-cancer-scrnaseq-seurat",
@@ -1348,7 +1673,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:GonzalezLab/TEamo",
@@ -1387,7 +1712,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:HanLabCollaboration/MultiSPICE",
@@ -1426,20 +1751,33 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:Hfy1998/DKD-lactylation-signature",
+    "kind": "github",
+    "title": "Hfy1998/DKD-lactylation-signature",
+    "url": "https://github.com/Hfy1998/DKD-lactylation-signature",
+    "updated": "2026-12-22T03:21:21Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Hinna0818/Bioinfo-SMU",
     "kind": "github",
     "title": "Hinna0818/Bioinfo-SMU",
     "url": "https://github.com/Hinna0818/Bioinfo-SMU",
-    "updated": "2026-12-21T14:10:54Z",
+    "updated": "2026-12-22T03:05:47Z",
     "stars": 26,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:IARCBiostat/OmicsProcessing",
@@ -1459,26 +1797,26 @@
     "kind": "github",
     "title": "J2007-ai/scRNAseq-system-immunology-demo-2026103700",
     "url": "https://github.com/J2007-ai/scRNAseq-system-immunology-demo-2026103700",
-    "updated": "2026-12-21T13:02:06Z",
+    "updated": "2026-12-22T07:50:26Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:JH-42/PathwaySpectra",
     "kind": "github",
     "title": "JH-42/PathwaySpectra",
     "url": "https://github.com/JH-42/PathwaySpectra",
-    "updated": "2026-12-20T18:50:08Z",
-    "stars": 3,
+    "updated": "2026-12-21T22:10:44Z",
+    "stars": 4,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:JIN007007/scRNAseq-system-immunology-demo-2026101520",
@@ -1504,20 +1842,33 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:JayShinLab/scCLINIC",
+    "kind": "github",
+    "title": "JayShinLab/scCLINIC",
+    "url": "https://github.com/JayShinLab/scCLINIC",
+    "updated": "2026-12-23T02:44:01Z",
+    "stars": 1,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Jcbnunez/ky_swd",
     "kind": "github",
     "title": "Jcbnunez/ky_swd",
     "url": "https://github.com/Jcbnunez/ky_swd",
-    "updated": "2026-12-21T14:58:32Z",
+    "updated": "2026-12-22T17:39:12Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:JiaGSLab/MIBC-ADC-ICI-atlas",
@@ -1530,7 +1881,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:JianYang-Lab/MeDuSA",
@@ -1559,6 +1910,19 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-21"
+  },
+  {
+    "id": "github:JordiVivo/bHLH_project",
+    "kind": "github",
+    "title": "JordiVivo/bHLH_project",
+    "url": "https://github.com/JordiVivo/bHLH_project",
+    "updated": "2026-12-22T18:19:00Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Josh-8532/scRNAseq-system-immunology-demo-2026101551",
@@ -1649,7 +2013,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:KB-Gowda/BSF_Quantitative_Genomics",
@@ -1662,7 +2026,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Kaiyu-W/DNBr",
@@ -1675,22 +2039,20 @@
     "package": "DNBr",
     "description_checked": "2026-12-21",
     "status": "review_required",
-    "last_seen": "2026-12-21",
-    "package_version": "0.2.2",
-    "license": "GPL (>= 3) | file LICENSE"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:KatyW15/HNSCC_multiomics_pipeline",
     "kind": "github",
     "title": "KatyW15/HNSCC_multiomics_pipeline",
     "url": "https://github.com/KatyW15/HNSCC_multiomics_pipeline",
-    "updated": "2026-12-21T16:11:31Z",
+    "updated": "2026-12-21T19:03:50Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Kidustadesse256/glioma-grade-classifier",
@@ -1719,6 +2081,19 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:LEGENDFTW19/Cancer_Genomics_Variant_Analysis",
+    "kind": "github",
+    "title": "LEGENDFTW19/Cancer_Genomics_Variant_Analysis",
+    "url": "https://github.com/LEGENDFTW19/Cancer_Genomics_Variant_Analysis",
+    "updated": "2026-12-22T10:52:55Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:LMToniolo/Bleaching_2024_Maldives",
     "kind": "github",
     "title": "LMToniolo/Bleaching_2024_Maldives",
@@ -1730,6 +2105,19 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-21"
+  },
+  {
+    "id": "github:LYY20080906/scRNAseq-system-immunology-demo-2026104575",
+    "kind": "github",
+    "title": "LYY20080906/scRNAseq-system-immunology-demo-2026104575",
+    "url": "https://github.com/LYY20080906/scRNAseq-system-immunology-demo-2026104575",
+    "updated": "2026-12-22T15:39:50Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:LeoMengTCM/PERSIST",
@@ -1788,14 +2176,14 @@
     "kind": "github",
     "title": "LieberInstitute/spatialLIBD",
     "url": "https://github.com/LieberInstitute/spatialLIBD",
-    "updated": "2026-12-21T16:29:14Z",
+    "updated": "2026-12-21T19:35:34Z",
     "stars": 118,
     "default_branch": "devel",
     "package": "spatialLIBD",
-    "description_checked": "2026-12-21",
+    "description_checked": "2026-12-23",
     "status": "review_required",
-    "last_seen": "2026-12-21",
-    "package_version": "1.27.8",
+    "last_seen": "2026-12-23",
+    "package_version": "1.27.9",
     "license": "Artistic-2.0"
   },
   {
@@ -1812,6 +2200,19 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:Linda-Crnic-Institute-for-Down-Syndrome/ds-alzheimers-biomarkers-nulisa",
+    "kind": "github",
+    "title": "Linda-Crnic-Institute-for-Down-Syndrome/ds-alzheimers-biomarkers-nulisa",
+    "url": "https://github.com/Linda-Crnic-Institute-for-Down-Syndrome/ds-alzheimers-biomarkers-nulisa",
+    "updated": "2026-12-21T23:09:12Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:Lingyun-Luo/nos3-hfpef-c5ar1-transcriptomics",
     "kind": "github",
     "title": "Lingyun-Luo/nos3-hfpef-c5ar1-transcriptomics",
@@ -1822,7 +2223,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Lizz-tsm/scRNAseq-system-immunology-demo-2026103022",
@@ -1836,6 +2237,32 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-21"
+  },
+  {
+    "id": "github:LotharukpongJS/phylomapr",
+    "kind": "github",
+    "title": "LotharukpongJS/phylomapr",
+    "url": "https://github.com/LotharukpongJS/phylomapr",
+    "updated": "2026-12-22T16:33:57Z",
+    "stars": 3,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:LucaMastrantoni/endometriosis_spoiler",
+    "kind": "github",
+    "title": "LucaMastrantoni/endometriosis_spoiler",
+    "url": "https://github.com/LucaMastrantoni/endometriosis_spoiler",
+    "updated": "2026-12-22T03:06:31Z",
+    "stars": 1,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:LuckyEze/single-cell-pbmc-analysis",
@@ -1861,7 +2288,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:M-304/GBA-PD-T2D-Transcriptomics",
@@ -1887,7 +2314,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:MKou90019/CNS-biomarkers-and-cognition-in-MESA",
@@ -1900,7 +2327,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:MManee/tomato-hind-omics-review",
@@ -1926,7 +2353,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:MacaulayWinter/seq-triage",
@@ -1965,7 +2392,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:Maher199/ScRNA-NOX5-Redox-Testis",
+    "kind": "github",
+    "title": "Maher199/ScRNA-NOX5-Redox-Testis",
+    "url": "https://github.com/Maher199/ScRNA-NOX5-Redox-Testis",
+    "updated": "2026-12-21T22:12:19Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Maize-Genetics-and-Genomics-Database/pangenome_viewer",
@@ -1981,17 +2421,32 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:MangiolaLaboratory/HPCell",
+    "kind": "github",
+    "title": "MangiolaLaboratory/HPCell",
+    "url": "https://github.com/MangiolaLaboratory/HPCell",
+    "updated": "2026-12-23T06:58:21Z",
+    "stars": 19,
+    "default_branch": "master",
+    "package": "HPCell",
+    "description_checked": "2026-12-23",
+    "status": "review_required",
+    "last_seen": "2026-12-23",
+    "package_version": "0.8.0 role = c(\"aut\")), person(\"Mengyuan\", \"Shen\", email = \"shen.m@wehi.edu.au\", role = c(\"aut\", \"cre\")), person(\"Jiayi\", \"Si\", email = \"si.j@wehi.edu.au\", role = c(\"aut\")) )",
+    "license": "GPL-3"
+  },
+  {
     "id": "github:MarcElosua/SPOTlight",
     "kind": "github",
     "title": "MarcElosua/SPOTlight",
     "url": "https://github.com/MarcElosua/SPOTlight",
-    "updated": "2026-12-20T21:27:24Z",
+    "updated": "2026-12-22T21:11:12Z",
     "stars": 218,
     "default_branch": "devel",
     "package": "SPOTlight",
-    "description_checked": "2026-12-21",
+    "description_checked": "2026-12-23",
     "status": "review_required",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "package_version": "1.19.6",
     "license": "GPL-3"
   },
@@ -2019,7 +2474,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:MichaelTerrain/eco_genomics_2026",
@@ -2035,17 +2490,30 @@
     "last_seen": "2026-12-18"
   },
   {
-    "id": "github:Minkakaku/Omics-Codons",
+    "id": "github:MiguelCos/proteomics-complex-iii",
     "kind": "github",
-    "title": "Minkakaku/Omics-Codons",
-    "url": "https://github.com/Minkakaku/Omics-Codons",
-    "updated": "2026-12-17T10:31:26Z",
+    "title": "MiguelCos/proteomics-complex-iii",
+    "url": "https://github.com/MiguelCos/proteomics-complex-iii",
+    "updated": "2026-12-21T17:32:43Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:Minkakaku/Omics-Codons",
+    "kind": "github",
+    "title": "Minkakaku/Omics-Codons",
+    "url": "https://github.com/Minkakaku/Omics-Codons",
+    "updated": "2026-12-22T10:06:22Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:MoTrPAC/MotrpacBicQC",
@@ -2097,7 +2565,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:NDavidsonLab/hgsc-composition-subtypes",
+    "kind": "github",
+    "title": "NDavidsonLab/hgsc-composition-subtypes",
+    "url": "https://github.com/NDavidsonLab/hgsc-composition-subtypes",
+    "updated": "2026-12-21T21:48:43Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:NIH-CARD/ProtPipe2",
@@ -2126,17 +2607,45 @@
     "last_seen": "2026-12-18"
   },
   {
-    "id": "github:Nytingale/scRNAEditing_pipeline",
+    "id": "github:Nataliamolinav/Thesis-code-NMV",
     "kind": "github",
-    "title": "Nytingale/scRNAEditing_pipeline",
-    "url": "https://github.com/Nytingale/scRNAEditing_pipeline",
-    "updated": "2026-12-18T04:22:10Z",
+    "title": "Nataliamolinav/Thesis-code-NMV",
+    "url": "https://github.com/Nataliamolinav/Thesis-code-NMV",
+    "updated": "2026-12-21T17:16:11Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:Novartis/tinydenseR",
+    "kind": "github",
+    "title": "Novartis/tinydenseR",
+    "url": "https://github.com/Novartis/tinydenseR",
+    "updated": "2026-12-23T02:15:37Z",
+    "stars": 7,
+    "default_branch": "main",
+    "package": "tinydenseR",
+    "description_checked": "2026-12-23",
+    "status": "review_required",
+    "last_seen": "2026-12-23",
+    "package_version": "0.1.3.0000 person(\"Pedro\", \"Milanez-Almeida\", , \"pedro.milanez@novartis.com\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0001-8285-957X\"))",
+    "license": "MIT + file LICENSE"
+  },
+  {
+    "id": "github:Nytingale/scRNAEditing_pipeline",
+    "kind": "github",
+    "title": "Nytingale/scRNAEditing_pipeline",
+    "url": "https://github.com/Nytingale/scRNAEditing_pipeline",
+    "updated": "2026-12-23T06:27:26Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:OMOPHub/omophub-R",
@@ -2156,13 +2665,13 @@
     "kind": "github",
     "title": "OncoRNALab/Systematic_review_harmonized_reanalysis_sST",
     "url": "https://github.com/OncoRNALab/Systematic_review_harmonized_reanalysis_sST",
-    "updated": "2026-12-21T13:35:16Z",
+    "updated": "2026-12-23T08:09:52Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Pantera901/m2-module-coexpression",
@@ -2176,6 +2685,19 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-21"
+  },
+  {
+    "id": "github:PaoloDalena/RedKinNet",
+    "kind": "github",
+    "title": "PaoloDalena/RedKinNet",
+    "url": "https://github.com/PaoloDalena/RedKinNet",
+    "updated": "2026-12-21T19:20:38Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:PaplomatasP/scGenesFinder",
@@ -2214,7 +2736,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Peng8520/scRNAseq-system-immunology-demo-2026101499",
@@ -2253,7 +2775,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:RMP-deb/introTree",
@@ -2266,7 +2788,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:RNABioUSA/ONT-Long-Read-cDNA-Transcriptomics-",
@@ -2331,7 +2853,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:Rou0123/scRNAseq-system-immunology-demo-2026101545",
+    "kind": "github",
+    "title": "Rou0123/scRNAseq-system-immunology-demo-2026101545",
+    "url": "https://github.com/Rou0123/scRNAseq-system-immunology-demo-2026101545",
+    "updated": "2026-12-22T05:36:45Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:SDUELISUN123/Monocytic-Responses-to-Lecanemab",
@@ -2357,7 +2892,7 @@
     "package": "SignalingProfiler",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:SamSaSaM/breast-cancer-spatial-transcriptomics-R",
@@ -2370,7 +2905,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Sean-Guo-Xu/scLRcomm",
@@ -2386,6 +2921,19 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:Sefi196/Cortical_Organoid_scLR_Isoforms",
+    "kind": "github",
+    "title": "Sefi196/Cortical_Organoid_scLR_Isoforms",
+    "url": "https://github.com/Sefi196/Cortical_Organoid_scLR_Isoforms",
+    "updated": "2026-12-23T07:41:16Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:Seonghyeon-Jeong/LungOrganoid_AT1_scRNAseq",
     "kind": "github",
     "title": "Seonghyeon-Jeong/LungOrganoid_AT1_scRNAseq",
@@ -2397,6 +2945,32 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-18"
+  },
+  {
+    "id": "github:SharuPaul/Porcine_SingleCell_RNAseq_sal_FS27",
+    "kind": "github",
+    "title": "SharuPaul/Porcine_SingleCell_RNAseq_sal_FS27",
+    "url": "https://github.com/SharuPaul/Porcine_SingleCell_RNAseq_sal_FS27",
+    "updated": "2026-12-22T15:16:22Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:ShirleyGu612/scRNAseq-system-immunology-demo-2026102545",
+    "kind": "github",
+    "title": "ShirleyGu612/scRNAseq-system-immunology-demo-2026102545",
+    "url": "https://github.com/ShirleyGu612/scRNAseq-system-immunology-demo-2026102545",
+    "updated": "2026-12-22T04:09:26Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:ShixiangWang/sigminer",
@@ -2414,6 +2988,45 @@
     "license": "MIT + file LICENSE"
   },
   {
+    "id": "github:Shunsuke-1994/proDAflash",
+    "kind": "github",
+    "title": "Shunsuke-1994/proDAflash",
+    "url": "https://github.com/Shunsuke-1994/proDAflash",
+    "updated": "2026-12-22T06:43:22Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:ShuoCheng-codeupload/FHL2-vSMC-scRNAseq",
+    "kind": "github",
+    "title": "ShuoCheng-codeupload/FHL2-vSMC-scRNAseq",
+    "url": "https://github.com/ShuoCheng-codeupload/FHL2-vSMC-scRNAseq",
+    "updated": "2026-12-23T08:12:59Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:Slam222/scRNAseq-system-immunology-demo-2026101574",
+    "kind": "github",
+    "title": "Slam222/scRNAseq-system-immunology-demo-2026101574",
+    "url": "https://github.com/Slam222/scRNAseq-system-immunology-demo-2026101574",
+    "updated": "2026-12-22T04:25:52Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:StaceyKeenan/Dysferlinopathy-Serum-Biomarker",
     "kind": "github",
     "title": "StaceyKeenan/Dysferlinopathy-Serum-Biomarker",
@@ -2424,7 +3037,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Steph0522/MicroBioMeta",
@@ -2440,6 +3053,19 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:SuQing0720/Repository-name-scRNAseq-system-immunology-demo-2026104280",
+    "kind": "github",
+    "title": "SuQing0720/Repository-name-scRNAseq-system-immunology-demo-2026104280",
+    "url": "https://github.com/SuQing0720/Repository-name-scRNAseq-system-immunology-demo-2026104280",
+    "updated": "2026-12-22T04:38:57Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:SuperAmazingMatt/Transcriptomics",
     "kind": "github",
     "title": "SuperAmazingMatt/Transcriptomics",
@@ -2453,6 +3079,19 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:TIMAO-bai/scRNAseq-system-immunology-demo-2026104754",
+    "kind": "github",
+    "title": "TIMAO-bai/scRNAseq-system-immunology-demo-2026104754",
+    "url": "https://github.com/TIMAO-bai/scRNAseq-system-immunology-demo-2026104754",
+    "updated": "2026-12-22T16:38:41Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:TOTO-git-q/omicstat",
     "kind": "github",
     "title": "TOTO-git-q/omicstat",
@@ -2464,6 +3103,32 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-21"
+  },
+  {
+    "id": "github:TOTO-git-q/sci-infra",
+    "kind": "github",
+    "title": "TOTO-git-q/sci-infra",
+    "url": "https://github.com/TOTO-git-q/sci-infra",
+    "updated": "2026-12-22T09:04:37Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:Tami-Akinmade/deseq2-comparative-rnaseq-pipeline",
+    "kind": "github",
+    "title": "Tami-Akinmade/deseq2-comparative-rnaseq-pipeline",
+    "url": "https://github.com/Tami-Akinmade/deseq2-comparative-rnaseq-pipeline",
+    "updated": "2026-12-22T00:04:58Z",
+    "stars": 1,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:TheBoutrosLab/package-ProteoVaultR",
@@ -2489,7 +3154,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Thing322/scRNAseq-system-immunology-demo-2026101522",
@@ -2583,17 +3248,30 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:UF-Diabetes/Newman_2027_UFDIchip_QC",
+    "kind": "github",
+    "title": "UF-Diabetes/Newman_2027_UFDIchip_QC",
+    "url": "https://github.com/UF-Diabetes/Newman_2027_UFDIchip_QC",
+    "updated": "2026-12-22T15:31:40Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:UzunLab/scMultiPreDICT",
     "kind": "github",
     "title": "UzunLab/scMultiPreDICT",
     "url": "https://github.com/UzunLab/scMultiPreDICT",
-    "updated": "2026-12-16T21:40:01Z",
+    "updated": "2026-12-22T22:11:34Z",
     "stars": 2,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Vitek-Lab/MSstatsPTM",
@@ -2606,9 +3284,20 @@
     "package": "MSstatsPTM",
     "description_checked": "2026-12-21",
     "status": "review_required",
-    "last_seen": "2026-12-21",
-    "package_version": "2.17.0",
-    "license": "Artistic-2.0"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:WFT123WRD/scRNAseq-system-immunology-demo-2026103240",
+    "kind": "github",
+    "title": "WFT123WRD/scRNAseq-system-immunology-demo-2026103240",
+    "url": "https://github.com/WFT123WRD/scRNAseq-system-immunology-demo-2026103240",
+    "updated": "2026-12-22T04:35:17Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:WaltRL/eco_genomics_2026",
@@ -2624,6 +3313,71 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:Wasatch-Biolabs-Bfx/ModSeqR",
+    "kind": "github",
+    "title": "Wasatch-Biolabs-Bfx/ModSeqR",
+    "url": "https://github.com/Wasatch-Biolabs-Bfx/ModSeqR",
+    "updated": "2026-12-21T21:04:36Z",
+    "stars": 5,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:Weiran-Wang777/plate-identifiability",
+    "kind": "github",
+    "title": "Weiran-Wang777/plate-identifiability",
+    "url": "https://github.com/Weiran-Wang777/plate-identifiability",
+    "updated": "2026-12-23T07:14:57Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:Wlx110222/scRNAseq-system-immunology-demo-2026103340",
+    "kind": "github",
+    "title": "Wlx110222/scRNAseq-system-immunology-demo-2026103340",
+    "url": "https://github.com/Wlx110222/scRNAseq-system-immunology-demo-2026103340",
+    "updated": "2026-12-22T08:16:14Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:XRQ-middlecat/scRNAseq-system-immunology-demo-2026101503",
+    "kind": "github",
+    "title": "XRQ-middlecat/scRNAseq-system-immunology-demo-2026101503",
+    "url": "https://github.com/XRQ-middlecat/scRNAseq-system-immunology-demo-2026101503",
+    "updated": "2026-12-22T05:44:08Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:XUAN-98-L/MAXOMOD_NULISA",
+    "kind": "github",
+    "title": "XUAN-98-L/MAXOMOD_NULISA",
+    "url": "https://github.com/XUAN-98-L/MAXOMOD_NULISA",
+    "updated": "2026-12-22T07:47:34Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:XinyangYu918/Proteomics_ED_MDD_AUD",
     "kind": "github",
     "title": "XinyangYu918/Proteomics_ED_MDD_AUD",
@@ -2634,20 +3388,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Xiuling-Wang/chile-soil-metagenomics",
     "kind": "github",
     "title": "Xiuling-Wang/chile-soil-metagenomics",
     "url": "https://github.com/Xiuling-Wang/chile-soil-metagenomics",
-    "updated": "2026-12-20T04:37:45Z",
+    "updated": "2026-12-22T20:44:29Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:YHZhang1992/Longitudinal-Clinical-Biomarker-Analysis",
@@ -2660,7 +3414,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Yan-Lab-MSU/SigDoTS",
@@ -2691,6 +3445,32 @@
     "license": "`use_mit_license()`, `use_gpl3_license()` or friends to pick a license"
   },
   {
+    "id": "github:Yang-Agent-Lab/ap-bulk-scrna-ml-pipeline",
+    "kind": "github",
+    "title": "Yang-Agent-Lab/ap-bulk-scrna-ml-pipeline",
+    "url": "https://github.com/Yang-Agent-Lab/ap-bulk-scrna-ml-pipeline",
+    "updated": "2026-12-22T09:42:42Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:Yang-Agent-Lab/pkd-graphban-drug-screening",
+    "kind": "github",
+    "title": "Yang-Agent-Lab/pkd-graphban-drug-screening",
+    "url": "https://github.com/Yang-Agent-Lab/pkd-graphban-drug-screening",
+    "updated": "2026-12-22T09:42:38Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:Yangzhen-Li/tongue-sole-growth-genomics",
     "kind": "github",
     "title": "Yangzhen-Li/tongue-sole-growth-genomics",
@@ -2702,6 +3482,19 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-21"
+  },
+  {
+    "id": "github:YaoxiangLi/deepbatch",
+    "kind": "github",
+    "title": "YaoxiangLi/deepbatch",
+    "url": "https://github.com/YaoxiangLi/deepbatch",
+    "updated": "2026-12-23T06:36:24Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:YiboZhaoOmics/DoddieMNDProject26",
@@ -2717,6 +3510,19 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:Yongjin-Gil/Cochlear_Duct",
+    "kind": "github",
+    "title": "Yongjin-Gil/Cochlear_Duct",
+    "url": "https://github.com/Yongjin-Gil/Cochlear_Duct",
+    "updated": "2026-12-22T04:08:52Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:YuL029/DKD-transcriptomic-analysis",
     "kind": "github",
     "title": "YuL029/DKD-transcriptomic-analysis",
@@ -2727,7 +3533,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:YuLab-SMU/clusterProfiler",
@@ -2760,13 +3566,15 @@
     "kind": "github",
     "title": "YuLab-SMU/sclet",
     "url": "https://github.com/YuLab-SMU/sclet",
-    "updated": "2026-12-16T11:53:59Z",
+    "updated": "2026-12-23T03:28:14Z",
     "stars": 25,
     "default_branch": "devel",
     "package": "sclet",
-    "description_checked": "2026-12-18",
+    "description_checked": "2026-12-23",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23",
+    "package_version": "1.3.1 person(given = \"Guangchuang\", family = \"Yu\", email = \"guangchuangyu@gmail.com\", role  = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0002-6485-8781\")), person(given = \"Kaijia\", family = \"Huang\", email = \"2947569391@qq.com\", role  = \"ctb\"), person(given = \"Nan\", family = \"He\", email = \"hinna@i.smu.edu.cn\", role  = \"ctb\"), person(given = \"Ming\", family = \"Li\", email = \"limiang929@gmail.com\", role = \"ctb\"), person(given = \"Junrui\", family = \"Li\", email = \"1523467190@qq.com\", role = \"ctb\") )",
+    "license": "Artistic-2.0"
   },
   {
     "id": "github:ZengZichao/Rclade",
@@ -2792,7 +3600,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Zhao-SHOU100/Grass_carp_FE_GWAS",
@@ -2818,7 +3626,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:ZhenZhao-xjtlu/heartpred",
@@ -2831,20 +3639,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Zhiky-08/scRNAseq-system-immunology-demo-2026101538",
     "kind": "github",
     "title": "Zhiky-08/scRNAseq-system-immunology-demo-2026101538",
     "url": "https://github.com/Zhiky-08/scRNAseq-system-immunology-demo-2026101538",
-    "updated": "2026-12-21T13:15:12Z",
+    "updated": "2026-12-22T04:46:44Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:Zjl198Hathaway/scRNAseq-system-immunology-demo-2026101500",
@@ -2873,30 +3681,43 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:Zuldazar1/MN-IgAN-Proteomics",
+    "kind": "github",
+    "title": "Zuldazar1/MN-IgAN-Proteomics",
+    "url": "https://github.com/Zuldazar1/MN-IgAN-Proteomics",
+    "updated": "2026-12-23T02:57:01Z",
+    "stars": 1,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:aadityageddam-ux/senolytic-trial-outcomes",
     "kind": "github",
     "title": "aadityageddam-ux/senolytic-trial-outcomes",
     "url": "https://github.com/aadityageddam-ux/senolytic-trial-outcomes",
-    "updated": "2026-12-17T23:59:55Z",
+    "updated": "2026-12-21T20:40:54Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:aaron-oz/a-s-omics",
     "kind": "github",
     "title": "aaron-oz/a-s-omics",
     "url": "https://github.com/aaron-oz/a-s-omics",
-    "updated": "2026-12-16T03:57:07Z",
+    "updated": "2026-12-22T19:35:17Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:adelelbadry528/ALS-transcriptome",
@@ -2922,7 +3743,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:adelelbadry528/depression-metabolomics",
@@ -2935,7 +3756,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:agriworldx/genomics-software-tutorials",
@@ -2961,7 +3782,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:akhmadtaufiq2003-web/indonesia-ecoli-genomics",
@@ -2974,7 +3795,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:alba-pintado/alzheimer_tn",
@@ -3013,7 +3834,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:alexander-th-nguyen/Idlett-Ali-Nguyen-",
@@ -3026,7 +3847,33 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:alexdulepov/covid-ev-biomarker-prediction",
+    "kind": "github",
+    "title": "alexdulepov/covid-ev-biomarker-prediction",
+    "url": "https://github.com/alexdulepov/covid-ev-biomarker-prediction",
+    "updated": "2026-12-21T22:49:52Z",
+    "stars": 15,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:alicefornasiero/DatePalm_NCPD",
+    "kind": "github",
+    "title": "alicefornasiero/DatePalm_NCPD",
+    "url": "https://github.com/alicefornasiero/DatePalm_NCPD",
+    "updated": "2026-12-21T19:11:46Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:almeidasilvaf/bioc-pkgdev",
@@ -3078,7 +3925,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:anin90/CALERIE-metabolomics",
@@ -3094,6 +3941,19 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:anishraja1/sirt5-molecular-docking",
+    "kind": "github",
+    "title": "anishraja1/sirt5-molecular-docking",
+    "url": "https://github.com/anishraja1/sirt5-molecular-docking",
+    "updated": "2026-12-21T23:30:40Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:annusawarkar-sys/BreedReliabR",
     "kind": "github",
     "title": "annusawarkar-sys/BreedReliabR",
@@ -3104,7 +3964,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:apanhui/hsa_17_scRNA_analysis",
@@ -3159,17 +4019,30 @@
     "last_seen": "2026-12-21"
   },
   {
-    "id": "github:arunhoradi/scRNA_seq_assessment",
+    "id": "github:arunabha-compbio/Enzyme-kinetics-plots-MM-LB-EH",
     "kind": "github",
-    "title": "arunhoradi/scRNA_seq_assessment",
-    "url": "https://github.com/arunhoradi/scRNA_seq_assessment",
-    "updated": "2026-12-21T13:29:36Z",
+    "title": "arunabha-compbio/Enzyme-kinetics-plots-MM-LB-EH",
+    "url": "https://github.com/arunabha-compbio/Enzyme-kinetics-plots-MM-LB-EH",
+    "updated": "2026-12-22T15:29:21Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:arunhoradi/scRNA_seq_assessment",
+    "kind": "github",
+    "title": "arunhoradi/scRNA_seq_assessment",
+    "url": "https://github.com/arunhoradi/scRNA_seq_assessment",
+    "updated": "2026-12-22T15:58:08Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:arunkumaran07/Metabolomics",
@@ -3182,7 +4055,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:arunkumaran07/claude-skills",
@@ -3208,7 +4081,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:aschwalbc/RxBM",
@@ -3221,7 +4094,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:astamr/bayesReact",
+    "kind": "github",
+    "title": "astamr/bayesReact",
+    "url": "https://github.com/astamr/bayesReact",
+    "updated": "2026-12-21T18:58:19Z",
+    "stars": 4,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:asuzuki-asuzuki/LCNEC-WGS-Spatial_2026",
@@ -3260,7 +4146,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:baysalo/Genomic-kinetic-modeling-Tuta-absoluta",
@@ -3273,20 +4159,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:bbgao/OrganelleScopeR",
     "kind": "github",
     "title": "bbgao/OrganelleScopeR",
     "url": "https://github.com/bbgao/OrganelleScopeR",
-    "updated": "2026-12-15T05:34:19Z",
+    "updated": "2026-12-23T07:29:30Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:bbgao/ProteoScopeR",
@@ -3300,6 +4186,21 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-21"
+  },
+  {
+    "id": "github:bczech/ggwas",
+    "kind": "github",
+    "title": "bczech/ggwas",
+    "url": "https://github.com/bczech/ggwas",
+    "updated": "2026-12-22T16:15:34Z",
+    "stars": 40,
+    "default_branch": "main",
+    "package": "ggwas",
+    "description_checked": "2026-12-23",
+    "status": "review_required",
+    "last_seen": "2026-12-23",
+    "package_version": "0.99.17 role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0002-9908-3007\"))",
+    "license": "MIT + file LICENSE"
   },
   {
     "id": "github:bellazeng121/r-21-days",
@@ -3325,7 +4226,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:benjjneb/dada2",
@@ -3338,7 +4239,7 @@
     "package": "dada2",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:benson960922fan-ai/IF-cortex-multiomics",
@@ -3351,33 +4252,35 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:bhanukorra/GBM_GeoMx_Spatial_Analysis",
     "kind": "github",
     "title": "bhanukorra/GBM_GeoMx_Spatial_Analysis",
     "url": "https://github.com/bhanukorra/GBM_GeoMx_Spatial_Analysis",
-    "updated": "2026-12-18T05:33:20Z",
+    "updated": "2026-12-22T06:53:13Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:bigomics/omicsplayground",
     "kind": "github",
     "title": "bigomics/omicsplayground",
     "url": "https://github.com/bigomics/omicsplayground",
-    "updated": "2026-12-16T20:28:43Z",
+    "updated": "2026-12-23T00:16:26Z",
     "stars": 133,
     "default_branch": "master",
     "package": "omicsplayground",
-    "description_checked": "2026-12-18",
+    "description_checked": "2026-12-23",
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-23",
+    "package_version": "{VERSION}",
+    "license": "Dual Commercial and Non-Commercial"
   },
   {
     "id": "github:biobirds9/NPC_ST_scRNA",
@@ -3390,7 +4293,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:bioc/tidySingleCellExperiment",
@@ -3462,13 +4365,13 @@
     "kind": "github",
     "title": "bixverse/manifoldsR",
     "url": "https://github.com/bixverse/manifoldsR",
-    "updated": "2026-12-21T10:07:02Z",
+    "updated": "2026-12-22T09:41:54Z",
     "stars": 5,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:biz007/NPLANTS-211112076-CSIRO",
@@ -3481,7 +4384,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:boyiguo1/delphi-spatial-workshop",
@@ -3574,7 +4477,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:carpentries-incubator/multiomics-data-analysis",
@@ -3613,7 +4516,7 @@
     "package": "PAMES",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:chen090307302a/scRNAseq-system-immunology-demo-2026101598",
@@ -3646,13 +4549,26 @@
     "kind": "github",
     "title": "chiaraherzog/MultiOmics_SmokingCessation",
     "url": "https://github.com/chiaraherzog/MultiOmics_SmokingCessation",
-    "updated": "2026-12-19T13:28:31Z",
+    "updated": "2026-12-22T17:07:34Z",
     "stars": 1,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:chingyaousf/PHGDH-Deletion-in-Tumors-Single-Cell-Transcriptomic-Analysis-of-Coding-and-Non-Coding-RNAs",
+    "kind": "github",
+    "title": "chingyaousf/PHGDH-Deletion-in-Tumors-Single-Cell-Transcriptomic-Analysis-of-Coding-and-Non-Coding-RNAs",
+    "url": "https://github.com/chingyaousf/PHGDH-Deletion-in-Tumors-Single-Cell-Transcriptomic-Analysis-of-Coding-and-Non-Coding-RNAs",
+    "updated": "2026-12-22T14:42:30Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:chloe-shard/Shard_et_al_2027_glioblastoma_metabolism",
@@ -3720,6 +4636,19 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:cl0626-clnb/scRNAseq-system-immunology-demo-2026104894",
+    "kind": "github",
+    "title": "cl0626-clnb/scRNAseq-system-immunology-demo-2026104894",
+    "url": "https://github.com/cl0626-clnb/scRNAseq-system-immunology-demo-2026104894",
+    "updated": "2026-12-22T06:58:25Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:compbiolover/CCSinglecell",
     "kind": "github",
     "title": "compbiolover/CCSinglecell",
@@ -3731,6 +4660,19 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-21"
+  },
+  {
+    "id": "github:coriell-research/TEDEdb-app",
+    "kind": "github",
+    "title": "coriell-research/TEDEdb-app",
+    "url": "https://github.com/coriell-research/TEDEdb-app",
+    "updated": "2026-12-23T02:38:15Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:coriell-research/rmskProfiler",
@@ -3795,7 +4737,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:cran/iPEB",
@@ -3808,20 +4750,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:cran/lineagefreq",
     "kind": "github",
     "title": "cran/lineagefreq",
     "url": "https://github.com/cran/lineagefreq",
-    "updated": "2026-12-21T02:21:45Z",
+    "updated": "2026-12-21T19:16:31Z",
     "stars": 0,
     "default_branch": "master",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:cran/sigminer",
@@ -3837,6 +4779,19 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:crisgomezp/epigenomic_PSO_RA_analysis",
+    "kind": "github",
+    "title": "crisgomezp/epigenomic_PSO_RA_analysis",
+    "url": "https://github.com/crisgomezp/epigenomic_PSO_RA_analysis",
+    "updated": "2026-12-21T19:47:41Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:dada6124357/TCellBoundary",
     "kind": "github",
     "title": "dada6124357/TCellBoundary",
@@ -3847,7 +4802,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:danglab2026/SLCAtlas",
@@ -3873,35 +4828,50 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:davetang/muse",
     "kind": "github",
     "title": "davetang/muse",
     "url": "https://github.com/davetang/muse",
-    "updated": "2026-12-18T06:44:58Z",
+    "updated": "2026-12-23T08:09:00Z",
     "stars": 4,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:david-priest/GateLabR",
     "kind": "github",
     "title": "david-priest/GateLabR",
     "url": "https://github.com/david-priest/GateLabR",
-    "updated": "2026-12-17T08:10:05Z",
+    "updated": "2026-12-22T01:48:23Z",
     "stars": 6,
     "default_branch": "main",
     "package": "GateLabR",
-    "description_checked": "2026-12-18",
+    "description_checked": "2026-12-23",
     "status": "review_required",
-    "last_seen": "2026-12-18",
-    "package_version": "1.6.11 person(\"David\", \"Priest\", email = \"david.priest898@gmail.com\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0003-0095-6718\"))",
+    "last_seen": "2026-12-23",
+    "package_version": "1.6.12 person(\"David\", \"Priest\", email = \"david.priest898@gmail.com\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0003-0095-6718\"))",
     "license": "MIT + file LICENSE"
+  },
+  {
+    "id": "github:dayoonkwon/BioAge",
+    "kind": "github",
+    "title": "dayoonkwon/BioAge",
+    "url": "https://github.com/dayoonkwon/BioAge",
+    "updated": "2026-12-23T02:20:16Z",
+    "stars": 200,
+    "default_branch": "master",
+    "package": "BioAge",
+    "description_checked": "2026-12-23",
+    "status": "review_required",
+    "last_seen": "2026-12-23",
+    "package_version": "0.2.1 person(\"Dayoon\", \"Kwon\", email = \"dayoonk@ucla.edu\", role = c(\"aut\", \"cre\")), person(\"Daniel\", \"Belsky\", role = \"aut\"))",
+    "license": "GPL-3"
   },
   {
     "id": "github:dchatterjee1597/Hif1a-macrophage-transcriptomics",
@@ -3915,6 +4885,19 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-21"
+  },
+  {
+    "id": "github:dddai13/Mincognita-population-genomics",
+    "kind": "github",
+    "title": "dddai13/Mincognita-population-genomics",
+    "url": "https://github.com/dddai13/Mincognita-population-genomics",
+    "updated": "2026-12-22T21:57:27Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:depaulats/Genomica",
@@ -3995,6 +4978,19 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:drEmanuelMatos/neuropathic-pain-scrna-seq",
+    "kind": "github",
+    "title": "drEmanuelMatos/neuropathic-pain-scrna-seq",
+    "url": "https://github.com/drEmanuelMatos/neuropathic-pain-scrna-seq",
+    "updated": "2026-12-22T03:10:22Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:drieslab/spatialDWLS",
     "kind": "github",
     "title": "drieslab/spatialDWLS",
@@ -4047,6 +5043,32 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:dvespasiani/savi",
+    "kind": "github",
+    "title": "dvespasiani/savi",
+    "url": "https://github.com/dvespasiani/savi",
+    "updated": "2026-12-22T00:57:58Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:dyh250419/scRNAseq-system-immunology-demo-2026104067",
+    "kind": "github",
+    "title": "dyh250419/scRNAseq-system-immunology-demo-2026104067",
+    "url": "https://github.com/dyh250419/scRNAseq-system-immunology-demo-2026104067",
+    "updated": "2026-12-22T07:15:28Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:ecanteri/Burials",
     "kind": "github",
     "title": "ecanteri/Burials",
@@ -4058,6 +5080,19 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-18"
+  },
+  {
+    "id": "github:edisonsong2007/scRNAseq-system-immunology-demo-2026103535",
+    "kind": "github",
+    "title": "edisonsong2007/scRNAseq-system-immunology-demo-2026103535",
+    "url": "https://github.com/edisonsong2007/scRNAseq-system-immunology-demo-2026103535",
+    "updated": "2026-12-22T05:59:55Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:edrinekrasniqi/cancer_genomics_sv_cnv",
@@ -4083,7 +5118,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:ejh243/BrainFANS",
@@ -4148,7 +5183,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:emregezer00/Scacaoi-DoE-metabolomics",
@@ -4187,7 +5222,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:f1521845/Select-then-Fit-or-Shrink-Survival-Models-for-High-Dimensional-Biomarkers-and-Rare-Events",
@@ -4200,7 +5235,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:faizan-microbio/mpxv-phylogeny",
@@ -4281,6 +5316,34 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:fgcz/prolfqua",
+    "kind": "github",
+    "title": "fgcz/prolfqua",
+    "url": "https://github.com/fgcz/prolfqua",
+    "updated": "2026-12-22T17:44:08Z",
+    "stars": 48,
+    "default_branch": "main",
+    "package": "prolfqua",
+    "description_checked": "2026-12-23",
+    "status": "review_required",
+    "last_seen": "2026-12-23",
+    "package_version": "1.34.1 person(\"Witold\", \"Wolski\", email = \"witold.wolski@fgcz.uzh.ch\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0002-6468-120X\")), person(\"Christian\", \"Panse\", email = \"cp@fgcz.ethz.ch\", role = \"ctb\", comment = c(ORCID = \"0000-0003-1975-3064\")), person(\"Jonas\", \"Grossmann\", role = \"ctb\", comment = c(ORCID = \"0000-0002-6899-9020\")), person(\"Functional Genomics Center Zurich\", role = \"fnd\", comment = c(ROR = \"04tgr1802\")), person(\"University of Zurich\", role = \"cph\", comment = c(ROR = \"02crff812\")))",
+    "license": "MIT + file LICENSE"
+  },
+  {
+    "id": "github:filonico/sycon_singlecell_analysis",
+    "kind": "github",
+    "title": "filonico/sycon_singlecell_analysis",
+    "url": "https://github.com/filonico/sycon_singlecell_analysis",
+    "updated": "2026-12-22T11:28:01Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:fmicompbio/SingleMoleculeGenomicsIO",
     "kind": "github",
     "title": "fmicompbio/SingleMoleculeGenomicsIO",
@@ -4292,6 +5355,19 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-21"
+  },
+  {
+    "id": "github:franckahpine-ui/spatial-crc248",
+    "kind": "github",
+    "title": "franckahpine-ui/spatial-crc248",
+    "url": "https://github.com/franckahpine-ui/spatial-crc248",
+    "updated": "2026-12-22T01:42:10Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:fzs1412/ARC-sepsis-mortality-multi-cohort",
@@ -4337,13 +5413,13 @@
     "kind": "github",
     "title": "gaynorr/AlphaSimR",
     "url": "https://github.com/gaynorr/AlphaSimR",
-    "updated": "2026-12-21T02:44:52Z",
+    "updated": "2026-12-23T03:46:53Z",
     "stars": 85,
     "default_branch": "master",
     "package": "AlphaSimR",
-    "description_checked": "2026-12-21",
+    "description_checked": "2026-12-23",
     "status": "review_required",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "package_version": "3.0.2",
     "license": "MIT + file LICENSE"
   },
@@ -4358,7 +5434,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:githubrudramani/HNC_MultiOmics",
@@ -4438,7 +5514,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:glycoverse/glysmith",
@@ -4516,7 +5592,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:h7nian/IntegMultiReg",
@@ -4529,7 +5605,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:hadexversum/HRaDeX",
@@ -4542,7 +5618,33 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:hakshayapurushothaman-bot/A3B-TCGA-UCEC-analysis",
+    "kind": "github",
+    "title": "hakshayapurushothaman-bot/A3B-TCGA-UCEC-analysis",
+    "url": "https://github.com/hakshayapurushothaman-bot/A3B-TCGA-UCEC-analysis",
+    "updated": "2026-12-23T10:24:52Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:hamaiza-nadee/cardiovascular-transcriptomics",
+    "kind": "github",
+    "title": "hamaiza-nadee/cardiovascular-transcriptomics",
+    "url": "https://github.com/hamaiza-nadee/cardiovascular-transcriptomics",
+    "updated": "2026-12-22T18:09:32Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:han123zi/scRNAseq-system-immunology-demo-2026103423",
@@ -4571,6 +5673,32 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:hannesbecher/shiny-k-mers",
+    "kind": "github",
+    "title": "hannesbecher/shiny-k-mers",
+    "url": "https://github.com/hannesbecher/shiny-k-mers",
+    "updated": "2026-12-22T21:20:48Z",
+    "stars": 16,
+    "default_branch": "master",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:harijai2004/SUM159-scRNAseq-Chemoresistance-",
+    "kind": "github",
+    "title": "harijai2004/SUM159-scRNAseq-Chemoresistance-",
+    "url": "https://github.com/harijai2004/SUM159-scRNAseq-Chemoresistance-",
+    "updated": "2026-12-23T03:50:33Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:harounadebakin/optimal_duration_for_digital_cgm_biomarker",
     "kind": "github",
     "title": "harounadebakin/optimal_duration_for_digital_cgm_biomarker",
@@ -4588,13 +5716,13 @@
     "kind": "github",
     "title": "hase62/Neoantimon2",
     "url": "https://github.com/hase62/Neoantimon2",
-    "updated": "2026-12-21T00:42:44Z",
+    "updated": "2026-12-23T03:50:17Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:hbctraining/single_cell_multiomics",
@@ -4607,7 +5735,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:helixnet-future/paired-nuclei",
+    "kind": "github",
+    "title": "helixnet-future/paired-nuclei",
+    "url": "https://github.com/helixnet-future/paired-nuclei",
+    "updated": "2026-12-22T17:22:45Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:helloctsbm/BSQDD-metabolomics-data-code",
@@ -4685,7 +5826,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:hongpan-z/PDAC_PDX_scMultiomics_analysis",
@@ -4727,6 +5868,19 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:huaitian1129/CPG_NSCLC_RNAseq",
+    "kind": "github",
+    "title": "huaitian1129/CPG_NSCLC_RNAseq",
+    "url": "https://github.com/huaitian1129/CPG_NSCLC_RNAseq",
+    "updated": "2026-12-22T22:02:30Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:ibaidiez/ROSMAP-AD-Resilience-Transcriptomics",
     "kind": "github",
     "title": "ibaidiez/ROSMAP-AD-Resilience-Transcriptomics",
@@ -4763,7 +5917,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:inerw3991-code/scRNAseq-system-immunology-demo-2026105163",
@@ -4783,13 +5937,13 @@
     "kind": "github",
     "title": "ipb-halle/MetFamily",
     "url": "https://github.com/ipb-halle/MetFamily",
-    "updated": "2026-12-21T13:09:43Z",
+    "updated": "2026-12-22T19:26:00Z",
     "stars": 13,
     "default_branch": "devel",
     "package": "MetFamily",
-    "description_checked": "2026-12-21",
+    "description_checked": "2026-12-23",
     "status": "review_required",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "package_version": "0.99.16",
     "license": "GPL (>= 2)"
   },
@@ -4830,9 +5984,20 @@
     "package": "pato",
     "description_checked": "2026-12-21",
     "status": "review_required",
-    "last_seen": "2026-12-21",
-    "package_version": "1.0.6",
-    "license": "CC0"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:isaacambrogetti/Cancer_Genomics-2_AS26",
+    "kind": "github",
+    "title": "isaacambrogetti/Cancer_Genomics-2_AS26",
+    "url": "https://github.com/isaacambrogetti/Cancer_Genomics-2_AS26",
+    "updated": "2026-12-22T16:38:38Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:ivanek/Gviz",
@@ -4858,7 +6023,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:jaime1112/RNAseq-PSC-analysis",
@@ -4887,6 +6052,45 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:jamesboot/RNAseq",
+    "kind": "github",
+    "title": "jamesboot/RNAseq",
+    "url": "https://github.com/jamesboot/RNAseq",
+    "updated": "2026-12-22T16:01:19Z",
+    "stars": 1,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:jamesboot/shape",
+    "kind": "github",
+    "title": "jamesboot/shape",
+    "url": "https://github.com/jamesboot/shape",
+    "updated": "2026-12-22T16:11:52Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:jamesboot/spatial",
+    "kind": "github",
+    "title": "jamesboot/spatial",
+    "url": "https://github.com/jamesboot/spatial",
+    "updated": "2026-12-22T16:01:33Z",
+    "stars": 4,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:jamesjiadazhan/massmatcher",
     "kind": "github",
     "title": "jamesjiadazhan/massmatcher",
@@ -4897,7 +6101,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:jamezloz/cpKp-Maldi-Vitek",
@@ -4910,7 +6114,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:jdreyf/DirectionalMaxPTest",
@@ -4943,13 +6147,13 @@
     "kind": "github",
     "title": "jdreyf/ezlimmaplot",
     "url": "https://github.com/jdreyf/ezlimmaplot",
-    "updated": "2026-12-21T02:41:45Z",
+    "updated": "2026-12-22T05:53:27Z",
     "stars": 3,
     "default_branch": "master",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:jianhong/scRNAseqApp",
@@ -4977,7 +6181,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:jimadan/telomerase_multiomics_project",
+    "kind": "github",
+    "title": "jimadan/telomerase_multiomics_project",
+    "url": "https://github.com/jimadan/telomerase_multiomics_project",
+    "updated": "2026-12-21T16:07:57Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:jinalshah05/SpaGMD",
@@ -4990,7 +6207,33 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:jkissing/Sarcocystis_neurona-SN3",
+    "kind": "github",
+    "title": "jkissing/Sarcocystis_neurona-SN3",
+    "url": "https://github.com/jkissing/Sarcocystis_neurona-SN3",
+    "updated": "2026-12-23T03:30:01Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:jkitaygorodsky/mTORview",
+    "kind": "github",
+    "title": "jkitaygorodsky/mTORview",
+    "url": "https://github.com/jkitaygorodsky/mTORview",
+    "updated": "2026-12-22T00:59:44Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:jllcalorio/dimsprepr",
@@ -5003,7 +6246,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:jmgs7/SCutils",
@@ -5042,7 +6285,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:jpurzner/phosphositeMapper",
@@ -5081,33 +6324,33 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:jungsoo3436-jpg/aeromicrobiome-mags",
     "kind": "github",
     "title": "jungsoo3436-jpg/aeromicrobiome-mags",
     "url": "https://github.com/jungsoo3436-jpg/aeromicrobiome-mags",
-    "updated": "2026-12-17T20:00:32Z",
+    "updated": "2026-12-23T04:07:52Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:jwgroves/NSHD-proteomic-organ-ageing",
     "kind": "github",
     "title": "jwgroves/NSHD-proteomic-organ-ageing",
     "url": "https://github.com/jwgroves/NSHD-proteomic-organ-ageing",
-    "updated": "2026-12-19T21:28:54Z",
+    "updated": "2026-12-23T10:04:56Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:kairobersspeaker/eco_genomics_2026",
@@ -5179,13 +6422,13 @@
     "kind": "github",
     "title": "kim-yunna/Single-Cell-Gene-Expression-in-T-Cells-in-Chronic-Rhinosinusitis",
     "url": "https://github.com/kim-yunna/Single-Cell-Gene-Expression-in-T-Cells-in-Chronic-Rhinosinusitis",
-    "updated": "2026-12-17T03:15:15Z",
+    "updated": "2026-12-23T01:57:50Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:kkamieniecka/ewas-crossarray-harmonise",
@@ -5211,9 +6454,46 @@
     "package": "vcfR",
     "description_checked": "2026-12-21",
     "status": "review_required",
-    "last_seen": "2026-12-21",
-    "package_version": "1.17.0 person(c(\"Brian\", \"J.\"), \"Knaus\", role = c(\"cre\", \"aut\"), email = \"briank.lists@gmail.com\", comment = c(ORCID = \"0000-0003-1665-4343\")), person(c(\"Niklaus\", \"J.\"), \"Grunwald\", role = \"aut\", email = \"grunwaln@science.oregonstate.edu\", comment = c(ORCID = \"0000-0003-1656-7602\")), person(c(\"Eric\", \"C.\"), \"Anderson\", role = \"ctb\", email = \"eric.anderson@noaa.gov\", comment = c(ORCID = \"0000-0003-1326-0840\")), person(c(\"David\", \"J.\"), \"Winter\", role = \"ctb\", email = \"david.winter@gmail.com\"), person(c(\"Zhian\", \"N.\"), \"Kamvar\", role = \"ctb\", email = \"zkamvar@gmail.com\", comment = c(ORCID = \"0000-0003-1458-7108\")), person(c(\"Javier\", \"F.\"), \"Tabima\", role = \"ctb\", email = \"caifaz01@gmail.com\", comment = c(ORCID = \"0000-0002-3603-2691\")) )",
-    "license": "GPL-3"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:koefoeden/multiomeR",
+    "kind": "github",
+    "title": "koefoeden/multiomeR",
+    "url": "https://github.com/koefoeden/multiomeR",
+    "updated": "2026-12-22T11:52:20Z",
+    "stars": 4,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:kozo2/RIKEN_LIPIDOMICS",
+    "kind": "github",
+    "title": "kozo2/RIKEN_LIPIDOMICS",
+    "url": "https://github.com/kozo2/RIKEN_LIPIDOMICS",
+    "updated": "2026-12-23T08:38:43Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:krisrs1128/multimedia",
+    "kind": "github",
+    "title": "krisrs1128/multimedia",
+    "url": "https://github.com/krisrs1128/multimedia",
+    "updated": "2026-12-23T06:25:08Z",
+    "stars": 4,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:kstawiski/OmicSelector",
@@ -5233,13 +6513,13 @@
     "kind": "github",
     "title": "lavauxt/SPARKS",
     "url": "https://github.com/lavauxt/SPARKS",
-    "updated": "2026-12-21T11:12:15Z",
+    "updated": "2026-12-22T10:26:37Z",
     "stars": 2,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:leogg738/lpe18-1-endometrioma-omics",
@@ -5272,14 +6552,14 @@
     "kind": "github",
     "title": "lgatto/MSnbase",
     "url": "https://github.com/lgatto/MSnbase",
-    "updated": "2026-12-21T13:08:39Z",
-    "stars": 142,
+    "updated": "2026-12-22T15:39:54Z",
+    "stars": 143,
     "default_branch": "master",
     "package": "MSnbase",
-    "description_checked": "2026-12-21",
+    "description_checked": "2026-12-23",
     "status": "review_required",
-    "last_seen": "2026-12-21",
-    "package_version": "2.41.2",
+    "last_seen": "2026-12-23",
+    "package_version": "2.41.3",
     "license": "Artistic-2.0"
   },
   {
@@ -5298,6 +6578,21 @@
     "license": "GPL-2"
   },
   {
+    "id": "github:libscran/scrapper",
+    "kind": "github",
+    "title": "libscran/scrapper",
+    "url": "https://github.com/libscran/scrapper",
+    "updated": "2026-12-22T06:27:07Z",
+    "stars": 11,
+    "default_branch": "master",
+    "package": "scrapper",
+    "description_checked": "2026-12-23",
+    "status": "review_required",
+    "last_seen": "2026-12-23",
+    "package_version": "1.9.2",
+    "license": "MIT + file LICENSE"
+  },
+  {
     "id": "github:linzh513/AH_atlas",
     "kind": "github",
     "title": "linzh513/AH_atlas",
@@ -5309,6 +6604,32 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-18"
+  },
+  {
+    "id": "github:liuchuan111/diffrhyshiny",
+    "kind": "github",
+    "title": "liuchuan111/diffrhyshiny",
+    "url": "https://github.com/liuchuan111/diffrhyshiny",
+    "updated": "2026-12-23T08:50:52Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:liuhongwei2018/OncoModal-Atlas",
+    "kind": "github",
+    "title": "liuhongwei2018/OncoModal-Atlas",
+    "url": "https://github.com/liuhongwei2018/OncoModal-Atlas",
+    "updated": "2026-12-23T00:24:14Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:liuxuefei99/SYS6010",
@@ -5337,6 +6658,19 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:lixintian07210721/scRNAseq-system-immunology-demo-2026100042",
+    "kind": "github",
+    "title": "lixintian07210721/scRNAseq-system-immunology-demo-2026100042",
+    "url": "https://github.com/lixintian07210721/scRNAseq-system-immunology-demo-2026100042",
+    "updated": "2026-12-22T18:47:13Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:lizer-hub/scRNAseq-system-immunology-demo-2026101605",
     "kind": "github",
     "title": "lizer-hub/scRNAseq-system-immunology-demo-2026101605",
@@ -5354,13 +6688,13 @@
     "kind": "github",
     "title": "ljwharbers/lasco",
     "url": "https://github.com/ljwharbers/lasco",
-    "updated": "2026-12-21T16:18:16Z",
+    "updated": "2026-12-23T08:26:00Z",
     "stars": 2,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:ljy617545/scRNAseq-system-immunology-demo-2026101498",
@@ -5399,20 +6733,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:louantunes/omicsproject",
     "kind": "github",
     "title": "louantunes/omicsproject",
     "url": "https://github.com/louantunes/omicsproject",
-    "updated": "2026-12-21T14:23:45Z",
+    "updated": "2026-12-22T16:50:51Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:loukesio/ggvolc",
@@ -5438,7 +6772,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:lukeschaffer99/SexSpecificASD",
@@ -5464,7 +6798,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:luoshihan0505-arch/A2780-proteomics-review-20261222",
+    "kind": "github",
+    "title": "luoshihan0505-arch/A2780-proteomics-review-20261222",
+    "url": "https://github.com/luoshihan0505-arch/A2780-proteomics-review-20261222",
+    "updated": "2026-12-22T06:52:59Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:luziyi123448-gif/spatopic-pdac-reproduction",
@@ -5523,13 +6870,13 @@
     "kind": "github",
     "title": "mankiddyman/reproducible_phd",
     "url": "https://github.com/mankiddyman/reproducible_phd",
-    "updated": "2026-12-21T08:00:14Z",
+    "updated": "2026-12-23T08:50:48Z",
     "stars": 1,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:mariagiuliamartinelli/kraken2-krakenuniq-comparison",
@@ -5545,6 +6892,19 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:marius44/genomics",
+    "kind": "github",
+    "title": "marius44/genomics",
+    "url": "https://github.com/marius44/genomics",
+    "updated": "2026-12-22T07:56:32Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:marowa-labs/deseq2-lfcshrink-check",
     "kind": "github",
     "title": "marowa-labs/deseq2-lfcshrink-check",
@@ -5555,7 +6915,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:mdgasgatehuintle/prostate-rwe-delayed-entry",
+    "kind": "github",
+    "title": "mdgasgatehuintle/prostate-rwe-delayed-entry",
+    "url": "https://github.com/mdgasgatehuintle/prostate-rwe-delayed-entry",
+    "updated": "2026-12-23T06:24:35Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:mdrelichman/pfbs-placental-transcriptomics",
@@ -5571,6 +6944,19 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:mehtaky/MS-MBAP",
+    "kind": "github",
+    "title": "mehtaky/MS-MBAP",
+    "url": "https://github.com/mehtaky/MS-MBAP",
+    "updated": "2026-12-23T05:02:46Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:meltemktn/Bsub-omics",
     "kind": "github",
     "title": "meltemktn/Bsub-omics",
@@ -5584,30 +6970,58 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:mengjx855/mengr",
+    "kind": "github",
+    "title": "mengjx855/mengr",
+    "url": "https://github.com/mengjx855/mengr",
+    "updated": "2026-12-23T04:16:22Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:mengxu98/inferCSN",
+    "kind": "github",
+    "title": "mengxu98/inferCSN",
+    "url": "https://github.com/mengxu98/inferCSN",
+    "updated": "2026-12-23T08:18:52Z",
+    "stars": 6,
+    "default_branch": "main",
+    "package": "inferCSN",
+    "description_checked": "2026-12-23",
+    "status": "review_required",
+    "last_seen": "2026-12-23",
+    "package_version": "1.2.6",
+    "license": "MIT + file LICENSE"
+  },
+  {
     "id": "github:mengxu98/multiCSN",
     "kind": "github",
     "title": "mengxu98/multiCSN",
     "url": "https://github.com/mengxu98/multiCSN",
-    "updated": "2026-12-20T04:48:57Z",
+    "updated": "2026-12-23T08:19:21Z",
     "stars": 2,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:mengxu98/scop",
     "kind": "github",
     "title": "mengxu98/scop",
     "url": "https://github.com/mengxu98/scop",
-    "updated": "2026-12-20T03:43:05Z",
-    "stars": 322,
+    "updated": "2026-12-23T08:11:24Z",
+    "stars": 323,
     "default_branch": "main",
     "package": "scop",
-    "description_checked": "2026-12-21",
+    "description_checked": "2026-12-23",
     "status": "review_required",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "package_version": "0.9.2",
     "license": "GPL (>= 3)"
   },
@@ -5638,6 +7052,21 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:mihem/CerebroNexus",
+    "kind": "github",
+    "title": "mihem/CerebroNexus",
+    "url": "https://github.com/mihem/CerebroNexus",
+    "updated": "2026-12-22T23:46:41Z",
+    "stars": 6,
+    "default_branch": "master",
+    "package": "CerebroNexus",
+    "description_checked": "2026-12-23",
+    "status": "review_required",
+    "last_seen": "2026-12-23",
+    "package_version": "8.5.24 person(\"Michael\", \"Heming\", email = \"mhem@mailbox.org\", role = c(\"aut\", \"cre\", \"cph\"), comment = c(ORCID = \"0000-0002-9568-2790\")), person(\"Roman\", \"Hillje\", email = \"roman.hillje@googlemail.com\", role = c(\"ctb\", \"cph\"), comment = \"Author of the original Cerebro\"), person(\"Xuesong\", \"Wang\", email = \"wangxuesong29@gmail.com\", role = c(\"aut\", \"cph\")) )",
+    "license": "MIT + file LICENSE"
+  },
+  {
     "id": "github:millerian0/BIO589_Proteomics",
     "kind": "github",
     "title": "millerian0/BIO589_Proteomics",
@@ -5648,7 +7077,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:minisingh-Bio/scRNA-seq-COVID19-PBMC",
+    "kind": "github",
+    "title": "minisingh-Bio/scRNA-seq-COVID19-PBMC",
+    "url": "https://github.com/minisingh-Bio/scRNA-seq-COVID19-PBMC",
+    "updated": "2026-12-22T19:27:55Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:mirteheijden/UrobiomeProject",
@@ -5662,6 +7104,32 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-18"
+  },
+  {
+    "id": "github:mmalisanobar/ouroboros-network",
+    "kind": "github",
+    "title": "mmalisanobar/ouroboros-network",
+    "url": "https://github.com/mmalisanobar/ouroboros-network",
+    "updated": "2026-12-21T18:11:32Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:mmangalea/PROTECTS",
+    "kind": "github",
+    "title": "mmangalea/PROTECTS",
+    "url": "https://github.com/mmangalea/PROTECTS",
+    "updated": "2026-12-21T20:12:01Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:molonc-lab/LUAD_Genomics_R_Analysis",
@@ -5700,7 +7168,33 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:mquinodo/Opsin-Miner",
+    "kind": "github",
+    "title": "mquinodo/Opsin-Miner",
+    "url": "https://github.com/mquinodo/Opsin-Miner",
+    "updated": "2026-12-23T08:30:52Z",
+    "stars": 1,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:mrshad77/HD-Stage-Specific-Biomarker-Discovery",
+    "kind": "github",
+    "title": "mrshad77/HD-Stage-Specific-Biomarker-Discovery",
+    "url": "https://github.com/mrshad77/HD-Stage-Specific-Biomarker-Discovery",
+    "updated": "2026-12-23T08:09:32Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:msrishiva534-sys/SingleCell-Interactive",
@@ -5739,20 +7233,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:multiomics-center-Israel/multiomics-core",
     "kind": "github",
     "title": "multiomics-center-Israel/multiomics-core",
     "url": "https://github.com/multiomics-center-Israel/multiomics-core",
-    "updated": "2026-12-21T12:56:39Z",
+    "updated": "2026-12-23T10:17:13Z",
     "stars": 1,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:mvadamos/APM",
@@ -5765,7 +7259,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:myles-lewis/locuszoomr",
@@ -5798,13 +7292,13 @@
     "kind": "github",
     "title": "neuhausi/canvasXpress",
     "url": "https://github.com/neuhausi/canvasXpress",
-    "updated": "2026-12-18T21:03:40Z",
+    "updated": "2026-12-22T22:35:07Z",
     "stars": 317,
     "default_branch": "master",
     "package": "canvasXpress",
-    "description_checked": "2026-12-21",
+    "description_checked": "2026-12-23",
     "status": "review_required",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "package_version": "1.76.0",
     "license": "GPL-3"
   },
@@ -5819,9 +7313,33 @@
     "package": "orthogene",
     "description_checked": "2026-12-21",
     "status": "review_required",
-    "last_seen": "2026-12-21",
-    "package_version": "1.21.2 c( person(given = \"Brian\", family = \"Schilder\", role = c(\"cre\",\"fnd\"), email = \"brian_schilder@alumni.brown.edu\", comment = c(ORCID = \"0000-0001-5949-2191\")) )",
-    "license": "GPL-3"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:neuron-angelin/bioinformatics",
+    "kind": "github",
+    "title": "neuron-angelin/bioinformatics",
+    "url": "https://github.com/neuron-angelin/bioinformatics",
+    "updated": "2026-12-21T20:21:17Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:neuron-angelin/r-loop-genomics",
+    "kind": "github",
+    "title": "neuron-angelin/r-loop-genomics",
+    "url": "https://github.com/neuron-angelin/r-loop-genomics",
+    "updated": "2026-12-22T22:50:03Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:nfdi4health/dsBiomarker",
@@ -5873,7 +7391,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:nicodero55/PAH_fire_exposure.Genomics",
@@ -5902,6 +7420,19 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:nikiagasthya/OLINK_Oh_JASN_2026",
+    "kind": "github",
+    "title": "nikiagasthya/OLINK_Oh_JASN_2026",
+    "url": "https://github.com/nikiagasthya/OLINK_Oh_JASN_2026",
+    "updated": "2026-12-21T23:38:13Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:nourabdelfattah/scSidekick",
     "kind": "github",
     "title": "nourabdelfattah/scSidekick",
@@ -5919,13 +7450,13 @@
     "kind": "github",
     "title": "nzkermani/LongOmicsTraj",
     "url": "https://github.com/nzkermani/LongOmicsTraj",
-    "updated": "2026-12-15T08:21:46Z",
+    "updated": "2026-12-22T21:23:00Z",
     "stars": 1,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:oasisbeatle/multiplex-object",
@@ -5979,7 +7510,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:omicsai-lab/Omics16S",
@@ -6005,22 +7536,20 @@
     "package": "spacedeconv",
     "description_checked": "2026-12-21",
     "status": "review_required",
-    "last_seen": "2026-12-21",
-    "package_version": "1.0.0",
-    "license": "GPL-3 + file LICENSE"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:ou-ou-oss/scRNAseq-system-immunology-demo-2026101416",
     "kind": "github",
     "title": "ou-ou-oss/scRNAseq-system-immunology-demo-2026101416",
     "url": "https://github.com/ou-ou-oss/scRNAseq-system-immunology-demo-2026101416",
-    "updated": "2026-12-21T13:06:07Z",
+    "updated": "2026-12-22T08:02:05Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:overfitandchilll/parkinsons-voice-classification",
@@ -6075,6 +7604,19 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:petal-code/casper_rt_paper",
+    "kind": "github",
+    "title": "petal-code/casper_rt_paper",
+    "url": "https://github.com/petal-code/casper_rt_paper",
+    "updated": "2026-12-22T21:11:43Z",
+    "stars": 1,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:phylobrain/R_Tools",
     "kind": "github",
     "title": "phylobrain/R_Tools",
@@ -6086,6 +7628,19 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-18"
+  },
+  {
+    "id": "github:pigggggcc-netizen/scRNAseq-system-immunology-demo-2024153494",
+    "kind": "github",
+    "title": "pigggggcc-netizen/scRNAseq-system-immunology-demo-2024153494",
+    "url": "https://github.com/pigggggcc-netizen/scRNAseq-system-immunology-demo-2024153494",
+    "updated": "2026-12-23T00:31:03Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:plyush1993/MetaboCensoR",
@@ -6166,6 +7721,19 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:pufferfishjones/2025-lupus-transcriptomics",
+    "kind": "github",
+    "title": "pufferfishjones/2025-lupus-transcriptomics",
+    "url": "https://github.com/pufferfishjones/2025-lupus-transcriptomics",
+    "updated": "2026-12-23T03:07:01Z",
+    "stars": 0,
+    "default_branch": "RNAseq-analysis",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:putriimnida/bioinfo-journal",
     "kind": "github",
     "title": "putriimnida/bioinfo-journal",
@@ -6233,6 +7801,19 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:qjx20081124/scRNAseq-system-immunology-demo-2026103021",
+    "kind": "github",
+    "title": "qjx20081124/scRNAseq-system-immunology-demo-2026103021",
+    "url": "https://github.com/qjx20081124/scRNAseq-system-immunology-demo-2026103021",
+    "updated": "2026-12-22T06:25:12Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:qzhang503/proteoQ",
     "kind": "github",
     "title": "qzhang503/proteoQ",
@@ -6243,9 +7824,7 @@
     "package": "proteoQ",
     "description_checked": "2026-12-21",
     "status": "review_required",
-    "last_seen": "2026-12-21",
-    "package_version": "2.1.5 person(given = \"Qiang\", family = \"Zhang\", role = c(\"aut\", \"cre\"), email = \"qzhang503@gmail.com\", comment = c(ORCID = \"0000-0001-7046-4378\"))",
-    "license": "MIT + file LICENSE"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:r-hub2/electric-marsupial-OmicsBag",
@@ -6261,31 +7840,57 @@
     "last_seen": "2026-12-21"
   },
   {
-    "id": "github:raymondotoo/Cloud-Based-NGS-Pipeline-Development",
+    "id": "github:rafaelroesler/HTR-TCGA-LGG",
     "kind": "github",
-    "title": "raymondotoo/Cloud-Based-NGS-Pipeline-Development",
-    "url": "https://github.com/raymondotoo/Cloud-Based-NGS-Pipeline-Development",
-    "updated": "2026-12-21T03:46:51Z",
+    "title": "rafaelroesler/HTR-TCGA-LGG",
+    "url": "https://github.com/rafaelroesler/HTR-TCGA-LGG",
+    "updated": "2026-12-21T15:35:39Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:ranielmonton/Dengue-Happiness",
+    "kind": "github",
+    "title": "ranielmonton/Dengue-Happiness",
+    "url": "https://github.com/ranielmonton/Dengue-Happiness",
+    "updated": "2026-12-22T15:43:14Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:raymondotoo/Cloud-Based-NGS-Pipeline-Development",
+    "kind": "github",
+    "title": "raymondotoo/Cloud-Based-NGS-Pipeline-Development",
+    "url": "https://github.com/raymondotoo/Cloud-Based-NGS-Pipeline-Development",
+    "updated": "2026-12-23T04:37:41Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:rcastelo/GSVA",
     "kind": "github",
     "title": "rcastelo/GSVA",
     "url": "https://github.com/rcastelo/GSVA",
-    "updated": "2026-12-21T15:57:39Z",
+    "updated": "2026-12-21T16:48:44Z",
     "stars": 249,
     "default_branch": "devel",
     "package": "GSVA",
-    "description_checked": "2026-12-21",
+    "description_checked": "2026-12-23",
     "status": "review_required",
-    "last_seen": "2026-12-21",
-    "package_version": "3.1.11",
+    "last_seen": "2026-12-23",
+    "package_version": "3.1.12",
     "license": "Artistic-2.0"
   },
   {
@@ -6293,26 +7898,41 @@
     "kind": "github",
     "title": "redlat2git/plasma-proteomics-pipeline",
     "url": "https://github.com/redlat2git/plasma-proteomics-pipeline",
-    "updated": "2026-12-16T00:53:43Z",
+    "updated": "2026-12-21T18:17:49Z",
     "stars": 1,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:rezakj/iCellR",
+    "kind": "github",
+    "title": "rezakj/iCellR",
+    "url": "https://github.com/rezakj/iCellR",
+    "updated": "2026-12-22T17:59:30Z",
+    "stars": 127,
+    "default_branch": "main",
+    "package": "iCellR",
+    "description_checked": "2026-12-23",
+    "status": "review_required",
+    "last_seen": "2026-12-23",
+    "package_version": "2.0.36 person(given = 'Alireza', family = 'Khodadadi-Jamayran',role = c('aut','cre'), email = 'alireza.khodadadi.j@gmail.com', comment = c(ORCID = '0000-0003-2495-7504')), person(given = \"Aristotelis\", family = \"Tsirigos\",role = c('aut','ctb'), comment = c(ORCID = '0000-0002-7512-8477')) )",
+    "license": "GPL-3"
   },
   {
     "id": "github:rformassspectrometry/MsBackendMetaboLights",
     "kind": "github",
     "title": "rformassspectrometry/MsBackendMetaboLights",
     "url": "https://github.com/rformassspectrometry/MsBackendMetaboLights",
-    "updated": "2026-12-18T14:43:55Z",
+    "updated": "2026-12-23T07:53:35Z",
     "stars": 2,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:rformassspectrometry/MsExperiment",
@@ -6366,20 +7986,61 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:rg2u17/Recurrence_genomics",
+    "kind": "github",
+    "title": "rg2u17/Recurrence_genomics",
+    "url": "https://github.com/rg2u17/Recurrence_genomics",
+    "updated": "2026-12-23T09:37:45Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:rii233333/scRNAseq-system-immunology-demo-2026104696",
+    "kind": "github",
+    "title": "rii233333/scRNAseq-system-immunology-demo-2026104696",
+    "url": "https://github.com/rii233333/scRNAseq-system-immunology-demo-2026104696",
+    "updated": "2026-12-22T06:23:03Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:rinaden/endometriosis-ECM",
+    "kind": "github",
+    "title": "rinaden/endometriosis-ECM",
+    "url": "https://github.com/rinaden/endometriosis-ECM",
+    "updated": "2026-12-22T21:53:41Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:robertdouglasmorrison/DuffyTools",
     "kind": "github",
     "title": "robertdouglasmorrison/DuffyTools",
     "url": "https://github.com/robertdouglasmorrison/DuffyTools",
-    "updated": "2026-12-18T17:56:19Z",
+    "updated": "2026-12-22T18:16:05Z",
     "stars": 9,
     "default_branch": "master",
     "package": "DuffyTools",
-    "description_checked": null,
+    "description_checked": "2026-12-23",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23",
+    "package_version": "1.9.3",
+    "license": "GPL (>= 2)"
   },
   {
     "id": "github:robievasquez/probiotics_HA114",
@@ -6392,7 +8053,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:rotsl/biotrace-r",
+    "kind": "github",
+    "title": "rotsl/biotrace-r",
+    "url": "https://github.com/rotsl/biotrace-r",
+    "updated": "2026-12-22T21:09:42Z",
+    "stars": 1,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:sajadshahbaz/NM2_instability_signal",
@@ -6412,13 +8086,13 @@
     "kind": "github",
     "title": "samsiljee/MS_sonification",
     "url": "https://github.com/samsiljee/MS_sonification",
-    "updated": "2026-12-17T08:12:18Z",
+    "updated": "2026-12-23T00:36:00Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:samuelbharti/biocohort",
@@ -6457,7 +8131,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:sara-mousa/multiomics-lmm",
@@ -6470,7 +8144,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:saschajung/Clock",
@@ -6512,6 +8186,19 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:sasiykan/scRNAseq-system-immunology-demo-2026104581",
+    "kind": "github",
+    "title": "sasiykan/scRNAseq-system-immunology-demo-2026104581",
+    "url": "https://github.com/sasiykan/scRNAseq-system-immunology-demo-2026104581",
+    "updated": "2026-12-22T03:57:57Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:satosamo/statgen-2026",
     "kind": "github",
     "title": "satosamo/statgen-2026",
@@ -6551,6 +8238,19 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:scanozcan/proMotif",
+    "kind": "github",
+    "title": "scanozcan/proMotif",
+    "url": "https://github.com/scanozcan/proMotif",
+    "updated": "2026-12-23T09:04:12Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:seandavi/HTAN",
     "kind": "github",
     "title": "seandavi/HTAN",
@@ -6561,7 +8261,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:seandavi/obor",
+    "kind": "github",
+    "title": "seandavi/obor",
+    "url": "https://github.com/seandavi/obor",
+    "updated": "2026-12-22T13:28:30Z",
+    "stars": 1,
+    "default_branch": "devel",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:sechung2023/urinary-cpg-analysis",
@@ -6574,7 +8287,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:sepidenassirzadeh/MS-Transcriptomic-Analysis",
@@ -6652,7 +8365,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:shanefalcinelli/Falcinelli_Peluso_elite_controllers",
+    "kind": "github",
+    "title": "shanefalcinelli/Falcinelli_Peluso_elite_controllers",
+    "url": "https://github.com/shanefalcinelli/Falcinelli_Peluso_elite_controllers",
+    "updated": "2026-12-22T23:09:45Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:shenx098/Shen-et-al-GPR17-ABA",
@@ -6693,7 +8419,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:shuragc/beyond-ipssm-mds-multiomics",
@@ -6758,7 +8484,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:shweta-rai11/TRANSCRIPTOMICS",
@@ -6785,6 +8511,19 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-18"
+  },
+  {
+    "id": "github:simeonpetrinin/transcriptomic_clin_benchmark",
+    "kind": "github",
+    "title": "simeonpetrinin/transcriptomic_clin_benchmark",
+    "url": "https://github.com/simeonpetrinin/transcriptomic_clin_benchmark",
+    "updated": "2026-12-22T19:45:57Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:simoncouillard/ORACLE2_indigenous",
@@ -6823,7 +8562,7 @@
     "package": "hdWGCNA",
     "description_checked": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:sofiaengl/Applied-Bioinformatics",
@@ -6849,7 +8588,20 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:spectra-to-knowledge/SpectraToQueries",
+    "kind": "github",
+    "title": "spectra-to-knowledge/SpectraToQueries",
+    "url": "https://github.com/spectra-to-knowledge/SpectraToQueries",
+    "updated": "2026-12-23T10:34:00Z",
+    "stars": 2,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:sta-Create/scRNAseq-system-immunology-demo-2026104767",
@@ -6921,13 +8673,13 @@
     "kind": "github",
     "title": "stone-shi100701/scRNAseq-system-immunology-demo-2026102605",
     "url": "https://github.com/stone-shi100701/scRNAseq-system-immunology-demo-2026102605",
-    "updated": "2026-12-21T13:45:57Z",
+    "updated": "2026-12-22T02:58:37Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:stufield/pcapkg",
@@ -6940,7 +8692,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:stufield/wranglr",
@@ -6953,7 +8705,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:subramanian-group/Lyme",
@@ -7005,7 +8757,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:sysbio-bioinf/geneticumap",
@@ -7034,6 +8786,19 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:t-welton/BAG_TWAS",
+    "kind": "github",
+    "title": "t-welton/BAG_TWAS",
+    "url": "https://github.com/t-welton/BAG_TWAS",
+    "updated": "2026-12-22T03:41:19Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:tailorjohann1/Tailor_et_al_2026_proteomics",
     "kind": "github",
     "title": "tailorjohann1/Tailor_et_al_2026_proteomics",
@@ -7045,6 +8810,19 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-21"
+  },
+  {
+    "id": "github:tanaylab/misha",
+    "kind": "github",
+    "title": "tanaylab/misha",
+    "url": "https://github.com/tanaylab/misha",
+    "updated": "2026-12-23T10:23:17Z",
+    "stars": 5,
+    "default_branch": "master",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:tanishkaverma9289/Salmonella-Typhi-macrophage-transcriptomics",
@@ -7064,26 +8842,26 @@
     "kind": "github",
     "title": "tanopereira/claris",
     "url": "https://github.com/tanopereira/claris",
-    "updated": "2026-12-21T00:50:50Z",
-    "stars": 1,
+    "updated": "2026-12-22T21:39:04Z",
+    "stars": 2,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:taxonomicallyinformedannotation/tima",
     "kind": "github",
     "title": "taxonomicallyinformedannotation/tima",
     "url": "https://github.com/taxonomicallyinformedannotation/tima",
-    "updated": "2026-12-21T11:21:40Z",
+    "updated": "2026-12-23T10:23:50Z",
     "stars": 17,
     "default_branch": "main",
     "package": "tima",
-    "description_checked": "2026-12-21",
+    "description_checked": "2026-12-23",
     "status": "review_required",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-23",
     "package_version": "2.13.0.9000 person( given = \"Adriano\", family = \"Rutz\", email = \"adafede@gmail.com\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0003-0443-9902\") ), person( given = \"Pierre-Marie\", family = \"Allard\", email = \"pierre-marie.allard@unifr.ch\", role = \"ctb\", comment = c(ORCID = \"0000-0003-3389-2191\") ) )",
     "license": "AGPL (>= 3)"
   },
@@ -7127,6 +8905,19 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:tessatten/singlecell-cercariae",
+    "kind": "github",
+    "title": "tessatten/singlecell-cercariae",
+    "url": "https://github.com/tessatten/singlecell-cercariae",
+    "updated": "2026-12-22T21:30:36Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:theodora-papadopoulou/scRNAseq_reanalysis_GSE110746",
     "kind": "github",
     "title": "theodora-papadopoulou/scRNAseq_reanalysis_GSE110746",
@@ -7164,6 +8955,21 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-18"
+  },
+  {
+    "id": "github:tidyomics/plyranges",
+    "kind": "github",
+    "title": "tidyomics/plyranges",
+    "url": "https://github.com/tidyomics/plyranges",
+    "updated": "2026-12-23T03:34:12Z",
+    "stars": 155,
+    "default_branch": "devel",
+    "package": "plyranges",
+    "description_checked": "2026-12-23",
+    "status": "review_required",
+    "last_seen": "2026-12-23",
+    "package_version": "1.35.3 person(\"Stuart\", \"Lee\", role = c(\"aut\"), comment = c(ORCID = \"0000-0003-1179-8436\")), person(\"Michael\", \"Lawrence\", role = c(\"aut\", \"ctb\")), person(\"Dianne\", \"Cook\", role = c(\"aut\", \"ctb\")), person(\"Spencer\", \"Nystrom\", role = c(\"ctb\"), comment = c(ORCID = \"0000-0003-1000-1579\")), person(\"Pierre-Paul\", \"Axisa\", role=c(\"ctb\")), person(\"Stevie\", \"Pederson\", role=c(\"ctb\")), person(\"Chen-Yang\", \"Su\", role = c(\"ctb\"), email = \"cysu@stanford.edu\", comment = c(ORCID = \"0000-0001-6071-4660\")), person(\"Michael\", \"Love\", role = c(\"ctb\",\"cre\"), email = \"michaelisaiahlove@gmail.com\") )",
+    "license": "Artistic-2.0"
   },
   {
     "id": "github:tidyomics/tidySingleCellExperiment",
@@ -7207,6 +9013,19 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:tidywf/nemo",
+    "kind": "github",
+    "title": "tidywf/nemo",
+    "url": "https://github.com/tidywf/nemo",
+    "updated": "2026-12-23T08:43:42Z",
+    "stars": 2,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:timghaly/Soybean_drought_microbiome",
     "kind": "github",
     "title": "timghaly/Soybean_drought_microbiome",
@@ -7217,7 +9036,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:tmjq/Microbiome-ML-BiomarkerPipeline",
@@ -7230,7 +9049,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:tomaccc111/PancreasPredR",
@@ -7243,33 +9062,46 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:tomwenseleers/GCMSprime",
     "kind": "github",
     "title": "tomwenseleers/GCMSprime",
     "url": "https://github.com/tomwenseleers/GCMSprime",
-    "updated": "2026-12-20T23:02:29Z",
+    "updated": "2026-12-23T09:04:10Z",
     "stars": 3,
     "default_branch": "master",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:tomwenseleers/autoGRRR",
+    "kind": "github",
+    "title": "tomwenseleers/autoGRRR",
+    "url": "https://github.com/tomwenseleers/autoGRRR",
+    "updated": "2026-12-23T05:59:21Z",
+    "stars": 1,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:tomwenseleers/logconNMF",
     "kind": "github",
     "title": "tomwenseleers/logconNMF",
     "url": "https://github.com/tomwenseleers/logconNMF",
-    "updated": "2026-12-20T13:55:17Z",
+    "updated": "2026-12-23T06:04:02Z",
     "stars": 1,
     "default_branch": "master",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:towsifa-bioinfo/reproducible_paper_omyk_transcriptomic_meta",
@@ -7298,6 +9130,19 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:trishamani1018/pd-figure-reproductions",
+    "kind": "github",
+    "title": "trishamani1018/pd-figure-reproductions",
+    "url": "https://github.com/trishamani1018/pd-figure-reproductions",
+    "updated": "2026-12-22T22:43:58Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:tristanewells/Bison_AMF_methods",
     "kind": "github",
     "title": "tristanewells/Bison_AMF_methods",
@@ -7321,7 +9166,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:uconn-scs/msDiaLogue",
@@ -7334,7 +9179,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:uncrazy1018/scRNAseq-system-immunology-demo-2026100038",
@@ -7376,6 +9221,19 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "github:vickycherry0816-bit/scRNAseq-system-immunology-demo-2024160413",
+    "kind": "github",
+    "title": "vickycherry0816-bit/scRNAseq-system-immunology-demo-2024160413",
+    "url": "https://github.com/vickycherry0816-bit/scRNAseq-system-immunology-demo-2024160413",
+    "updated": "2026-12-22T05:26:48Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:vidushibansal1/PSC-Paper-Omics",
     "kind": "github",
     "title": "vidushibansal1/PSC-Paper-Omics",
@@ -7389,6 +9247,19 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:vikkyak/FMLE",
+    "kind": "github",
+    "title": "vikkyak/FMLE",
+    "url": "https://github.com/vikkyak/FMLE",
+    "updated": "2026-12-23T03:09:34Z",
+    "stars": 1,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:violetliaoxy/breast-cancer-nac-metabolomics",
     "kind": "github",
     "title": "violetliaoxy/breast-cancer-nac-metabolomics",
@@ -7399,20 +9270,48 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:vjcitn/spatialDataJourneys",
     "kind": "github",
     "title": "vjcitn/spatialDataJourneys",
     "url": "https://github.com/vjcitn/spatialDataJourneys",
-    "updated": "2026-12-18T11:59:17Z",
+    "updated": "2026-12-22T15:52:20Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:waldronlab/cBioPortalData",
+    "kind": "github",
+    "title": "waldronlab/cBioPortalData",
+    "url": "https://github.com/waldronlab/cBioPortalData",
+    "updated": "2026-12-22T23:26:59Z",
+    "stars": 36,
+    "default_branch": "devel",
+    "package": "cBioPortalData",
+    "description_checked": "2026-12-23",
+    "status": "review_required",
+    "last_seen": "2026-12-23",
+    "package_version": "2.27.6 person(\"Levi\", \"Waldron\", , \"lwaldron.research@gmail.com\", role = \"aut\"), person(\"Marcel\", \"Ramos\", , \"marcel.ramos@sph.cuny.edu\", role = c(\"aut\", \"cre\"), comment = c(ORCID = \"0000-0002-3242-0582\")), person(\"Karim\", \"Mezhoud\", , \"kmezhoud@gmail.com\", role = \"ctb\"), person(\"NCI\", role = \"fnd\", comment = c(GrantNo. = \"U24CA289073\")) )",
+    "license": "AGPL-3"
+  },
+  {
+    "id": "github:wangdian-PKU/MurineMatchTx",
+    "kind": "github",
+    "title": "wangdian-PKU/MurineMatchTx",
+    "url": "https://github.com/wangdian-PKU/MurineMatchTx",
+    "updated": "2026-12-22T08:43:07Z",
+    "stars": 2,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:wanshichao/Piper-longum-MASH-Multiomics",
@@ -7425,7 +9324,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:weiengezhekegemo/scRNAseq-system-immunology-demo-2026103949",
@@ -7445,13 +9344,13 @@
     "kind": "github",
     "title": "weilexie/tb-family-locked-transcriptomic-benchmark",
     "url": "https://github.com/weilexie/tb-family-locked-transcriptomic-benchmark",
-    "updated": "2026-12-20T15:50:03Z",
+    "updated": "2026-12-22T14:19:49Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:wilsonzhang-spec/Longitudinal-Biomarker-Analysis",
@@ -7477,20 +9376,33 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:wiming1/scRNAseq-system-immunology-demo-2026105150",
+    "kind": "github",
+    "title": "wiming1/scRNAseq-system-immunology-demo-2026105150",
+    "url": "https://github.com/wiming1/scRNAseq-system-immunology-demo-2026105150",
+    "updated": "2026-12-22T08:32:06Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:workflow4metabolomics/tools-metabolomics",
     "kind": "github",
     "title": "workflow4metabolomics/tools-metabolomics",
     "url": "https://github.com/workflow4metabolomics/tools-metabolomics",
-    "updated": "2026-12-21T08:29:52Z",
+    "updated": "2026-12-21T16:56:49Z",
     "stars": 35,
     "default_branch": "master",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:wrli1215/NO2-Omics-Project",
@@ -7523,13 +9435,26 @@
     "kind": "github",
     "title": "wubanhui/qcsc-panel-code",
     "url": "https://github.com/wubanhui/qcsc-panel-code",
-    "updated": "2026-12-17T10:46:43Z",
+    "updated": "2026-12-22T05:36:44Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-18"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:wwwcccsj-design/pancan-coex-null",
+    "kind": "github",
+    "title": "wwwcccsj-design/pancan-coex-null",
+    "url": "https://github.com/wwwcccsj-design/pancan-coex-null",
+    "updated": "2026-12-22T05:58:00Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:wyu611310-rgb/koa-dtjb-transcriptomics",
@@ -7614,6 +9539,32 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:xiaoyang-geek/16s-analysis",
+    "kind": "github",
+    "title": "xiaoyang-geek/16s-analysis",
+    "url": "https://github.com/xiaoyang-geek/16s-analysis",
+    "updated": "2026-12-22T07:54:51Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "github:xiaoyang-geek/rnaseq-analysis",
+    "kind": "github",
+    "title": "xiaoyang-geek/rnaseq-analysis",
+    "url": "https://github.com/xiaoyang-geek/rnaseq-analysis",
+    "updated": "2026-12-22T08:54:51Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:xl240109/scRNAseq-system-immunology-demo-2026104771",
     "kind": "github",
     "title": "xl240109/scRNAseq-system-immunology-demo-2026104771",
@@ -7696,13 +9647,13 @@
     "kind": "github",
     "title": "yinhongwei4079/canine-behavior-multiomics",
     "url": "https://github.com/yinhongwei4079/canine-behavior-multiomics",
-    "updated": "2026-12-21T02:12:38Z",
+    "updated": "2026-12-22T07:21:03Z",
     "stars": 0,
     "default_branch": "main",
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:yj-zheng/ESCC_Lipidomics",
@@ -7728,7 +9679,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:youy401/Forage-metabolomics-lipidomics",
@@ -7741,7 +9692,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:yujuan-zhang/ProtLoc-mex1",
@@ -7767,7 +9718,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:zanderiam/exposim-ssc-proteomics",
@@ -7796,6 +9747,19 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:zhangdahao111/scRNAseq-system-immunology-demo-2026103159",
+    "kind": "github",
+    "title": "zhangdahao111/scRNAseq-system-immunology-demo-2026103159",
+    "url": "https://github.com/zhangdahao111/scRNAseq-system-immunology-demo-2026103159",
+    "updated": "2026-12-22T12:54:32Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:zhanghongman-huzhouxia/ijms-spp1-bladder",
     "kind": "github",
     "title": "zhanghongman-huzhouxia/ijms-spp1-bladder",
@@ -7806,7 +9770,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:zhanghy123456/CRC-Bcell-Spatial-MultiOmics",
@@ -7819,7 +9783,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:zhangzmr/autoimmune-ebv-lcl",
@@ -7848,6 +9812,19 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:zhaofeng-zyh/field-multiomics-sample-identity",
+    "kind": "github",
+    "title": "zhaofeng-zyh/field-multiomics-sample-identity",
+    "url": "https://github.com/zhaofeng-zyh/field-multiomics-sample-identity",
+    "updated": "2026-12-23T06:56:04Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:zhaoqlab/OmicsBag",
     "kind": "github",
     "title": "zhaoqlab/OmicsBag",
@@ -7859,6 +9836,19 @@
     "description_checked": null,
     "status": "review_required",
     "last_seen": "2026-12-18"
+  },
+  {
+    "id": "github:zhaoya0929/Subgingival-Microbiome-Single-Cell-Reanalysis",
+    "kind": "github",
+    "title": "zhaoya0929/Subgingival-Microbiome-Single-Cell-Reanalysis",
+    "url": "https://github.com/zhaoya0929/Subgingival-Microbiome-Single-Cell-Reanalysis",
+    "updated": "2026-12-23T05:55:46Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:zhuzhitong-2007/scRNAseq-system-immunology-demo-2026104995",
@@ -7897,7 +9887,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:zqzneptune/CGExplorer",
@@ -7910,7 +9900,7 @@
     "package": null,
     "description_checked": null,
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "github:zrs920/scRNAseq-system-immunology-demo-2026104766",
@@ -7952,6 +9942,19 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "github:zxdawang666/scRNAseq-system-immunology-demo-2026104276",
+    "kind": "github",
+    "title": "zxdawang666/scRNAseq-system-immunology-demo-2026104276",
+    "url": "https://github.com/zxdawang666/scRNAseq-system-immunology-demo-2026104276",
+    "updated": "2026-12-22T05:24:57Z",
+    "stars": 0,
+    "default_branch": "main",
+    "package": null,
+    "description_checked": null,
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "github:zyq-glitch/scRNAseq-system-immunology-demo-2026102607",
     "kind": "github",
     "title": "zyq-glitch/scRNAseq-system-immunology-demo-2026102607",
@@ -7976,6 +9979,17 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "paper:10.1002/advs.79129",
+    "kind": "literature",
+    "title": "Premature Accumulation of Senescent Fibroblasts in Early-Onset Colorectal Cancer Promotes Progression via METTL1-Dependent m&lt;sup&gt;7&lt;/sup&gt;G Reprogramming.",
+    "url": "https://doi.org/10.1002/advs.79129",
+    "doi": "10.1002/advs.79129",
+    "pmid": "43218185",
+    "published": "2026-12-20",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "paper:10.1002/advs.79139",
     "kind": "literature",
     "title": "CSBF Protects the Ocular Surface Through SUSD2 in Experimental Dry Eye and Epithelial Injury.",
@@ -7984,7 +9998,7 @@
     "pmid": "43194702",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1002/advs.79181",
@@ -7995,7 +10009,7 @@
     "pmid": "43196148",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1002/advs.79221",
@@ -8006,7 +10020,18 @@
     "pmid": "43196179",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:10.1002/advs.79228",
+    "kind": "literature",
+    "title": "Informational Architecture in the Aging Brain: Tracking ΦID-Derived Neural Synergy and Redundancy in 34 910 UK Biobank Participants.",
+    "url": "https://doi.org/10.1002/advs.79228",
+    "doi": "10.1002/advs.79228",
+    "pmid": "43218810",
+    "published": "2026-12-20",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1002/advs.79243",
@@ -8028,7 +10053,7 @@
     "pmid": "43196171",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1002/advs.79342",
@@ -8039,7 +10064,51 @@
     "pmid": "43194685",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:10.1002/advs.79348",
+    "kind": "literature",
+    "title": "Tissue-Specific and Haplotype-Resolved Enhancer Landscape Uncovered by Cross One-Body All-Tissues H3K27ac Assays in Pigs.",
+    "url": "https://doi.org/10.1002/advs.79348",
+    "doi": "10.1002/advs.79348",
+    "pmid": "43218808",
+    "published": "2026-12-20",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:10.1002/advs.79354",
+    "kind": "literature",
+    "title": "Bulk Transcriptomic Foundation Modeling for Predictive Transfer and Gene-Level Interpretation.",
+    "url": "https://doi.org/10.1002/advs.79354",
+    "doi": "10.1002/advs.79354",
+    "pmid": "43218852",
+    "published": "2026-12-20",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:10.1002/advs.79383",
+    "kind": "literature",
+    "title": "Hypobaric Hypoxia Suppresses Tumor Growth Associated With Tricarboxylic Acid Cycle Remodeling and HIF-1α Suppression.",
+    "url": "https://doi.org/10.1002/advs.79383",
+    "doi": "10.1002/advs.79383",
+    "pmid": "43218262",
+    "published": "2026-12-20",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:10.1002/ece3.74712",
+    "kind": "literature",
+    "title": "Variation in Seed Traits of a Marine Angiosperm (&lt;i&gt;Zostera marina&lt;/i&gt;) Across Geography.",
+    "url": "https://doi.org/10.1002/ece3.74712",
+    "doi": "10.1002/ece3.74712",
+    "pmid": "43213855",
+    "published": "2026-12-17",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1002/ece3.74811",
@@ -8061,7 +10130,7 @@
     "pmid": "43213848",
     "published": "2026-12-17",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1002/ece3.74919",
@@ -8083,7 +10152,7 @@
     "pmid": "43217050",
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1002/fsn3.72700",
@@ -8097,6 +10166,28 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "paper:10.1002/hcs2.70120",
+    "kind": "literature",
+    "title": "Risk Prediction and Key Factor Identification in Type 2 Diabetic Nephropathy: A Mendelian Randomization and Machine Learning Approach.",
+    "url": "https://doi.org/10.1002/hcs2.70120",
+    "doi": "10.1002/hcs2.70120",
+    "pmid": "43217062",
+    "published": "2026-12-18",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:10.1002/kjm2.70336",
+    "kind": "literature",
+    "title": "Endothelial Activation and Stress Index and Adverse Outcomes After Successful Percutaneous Coronary Intervention for Chronic Total Occlusion: A Cohort Study.",
+    "url": "https://doi.org/10.1002/kjm2.70336",
+    "doi": "10.1002/kjm2.70336",
+    "pmid": "43218962",
+    "published": "2026-12-20",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "paper:10.1007/s00128-026-04360-6",
     "kind": "literature",
     "title": "A Mesocosm Study to Examine How Different Water Oxygen Conditions and the Addition of Aquaculture Fish Wastes Influence Emamectin Benzoate (EMB) Degradation to Desmethyl EMB over Time.",
@@ -8106,6 +10197,17 @@
     "published": "2026-12-15",
     "status": "review_required",
     "last_seen": "2026-12-21"
+  },
+  {
+    "id": "paper:10.1007/s00701-026-07116-7",
+    "kind": "literature",
+    "title": "Aqueductal CSF flow in clinical practice: limited value for predicting shunt response in idiopathic normal pressure hydrocephalus.",
+    "url": "https://doi.org/10.1007/s00701-026-07116-7",
+    "doi": "10.1007/s00701-026-07116-7",
+    "pmid": "43216057",
+    "published": "2026-12-18",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1007/s12035-026-06359-w",
@@ -8149,7 +10251,7 @@
     "pmid": "43203415",
     "published": "2026-12-17",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1016/j.crmeth.2026.101678",
@@ -8163,6 +10265,17 @@
     "last_seen": "2026-12-21"
   },
   {
+    "id": "paper:10.1016/j.mcpro.2026.101736",
+    "kind": "literature",
+    "title": "gamdid: generalized additive models for differential distributions in single-cell proteomics experiments.",
+    "url": "https://doi.org/10.1016/j.mcpro.2026.101736",
+    "doi": "10.1016/j.mcpro.2026.101736",
+    "pmid": "43223373",
+    "published": "2026-12-21",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "paper:10.1016/j.neuron.2026.11.012",
     "kind": "literature",
     "title": "Human MGE organoids generate parvalbumin fast-spiking cortical interneurons and reveal SLC6A1-associated migration deficits.",
@@ -8172,6 +10285,17 @@
     "published": "2026-12-14",
     "status": "review_required",
     "last_seen": "2026-12-21"
+  },
+  {
+    "id": "paper:10.1038/s41422-026-01327-4",
+    "kind": "literature",
+    "title": "The transcription factor THAP11 is a general regulator of early embryonic polarization.",
+    "url": "https://doi.org/10.1038/s41422-026-01327-4",
+    "doi": "10.1038/s41422-026-01327-4",
+    "pmid": "43206495",
+    "published": "2026-12-18",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1038/s41467-026-78663-x",
@@ -8215,7 +10339,7 @@
     "pmid": "43199424",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1038/s41467-026-79869-9",
@@ -8226,7 +10350,7 @@
     "pmid": "43206386",
     "published": "2026-12-17",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1038/s41467-026-80101-x",
@@ -8270,7 +10394,51 @@
     "pmid": "43212310",
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:10.1038/s41467-026-81177-1",
+    "kind": "literature",
+    "title": "Three compartment protein quality control surveillance for mitochondrial β-barrel membrane protein biogenesis.",
+    "url": "https://doi.org/10.1038/s41467-026-81177-1",
+    "doi": "10.1038/s41467-026-81177-1",
+    "pmid": "43216901",
+    "published": "2026-12-16",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:10.1038/s41597-026-08381-y",
+    "kind": "literature",
+    "title": "AGBref: A global reference dataset of above-ground forest biomass.",
+    "url": "https://doi.org/10.1038/s41597-026-08381-y",
+    "doi": "10.1038/s41597-026-08381-y",
+    "pmid": "43216925",
+    "published": "2026-12-19",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:10.1038/s41746-026-03703-1",
+    "kind": "literature",
+    "title": "Vision transformer based assessment of echocardiographic image suitability improves prediction of outcomes in heart failure.",
+    "url": "https://doi.org/10.1038/s41746-026-03703-1",
+    "doi": "10.1038/s41746-026-03703-1",
+    "pmid": "43218590",
+    "published": "2026-12-18",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:10.1038/s44185-026-00180-3",
+    "kind": "literature",
+    "title": "Recorder height matters for comparable acoustic biodiversity monitoring in urban forests.",
+    "url": "https://doi.org/10.1038/s44185-026-00180-3",
+    "doi": "10.1038/s44185-026-00180-3",
+    "pmid": "43218652",
+    "published": "2026-12-20",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1080/15384047.2026.2772699",
@@ -8303,7 +10471,7 @@
     "pmid": "43199797",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1093/nargab/lqag152",
@@ -8316,6 +10484,17 @@
     "status": "review_required",
     "last_seen": "2026-12-21",
     "linked_package": "gVenn"
+  },
+  {
+    "id": "paper:10.1099/acmi.0.001247.v4",
+    "kind": "literature",
+    "title": "Salmonella in Mexican retail ground beef: a pervasive food safety challenge driven by multidrug-resistant lineages.",
+    "url": "https://doi.org/10.1099/acmi.0.001247.v4",
+    "doi": "10.1099/acmi.0.001247.v4",
+    "pmid": "43201947",
+    "published": "2026-12-16",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1111/bpa.70176",
@@ -8337,7 +10516,7 @@
     "pmid": "43210868",
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1126/sciadv.aeb7781",
@@ -8370,7 +10549,7 @@
     "pmid": "43197832",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1126/sciadv.aef8743",
@@ -8381,7 +10560,7 @@
     "pmid": "43197851",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1126/sciadv.aef9922",
@@ -8392,7 +10571,7 @@
     "pmid": "43197847",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1126/sciadv.aeg7107",
@@ -8403,7 +10582,7 @@
     "pmid": "43210872",
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1126/sciadv.aeg7656",
@@ -8436,7 +10615,7 @@
     "pmid": "43210896",
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1126/sciadv.aeh9008",
@@ -8458,7 +10637,7 @@
     "pmid": "43197865",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1126/sciadv.aei8611",
@@ -8469,7 +10648,18 @@
     "pmid": "43210895",
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:10.1126/sciadv.aej1796",
+    "kind": "literature",
+    "title": "The genomic basis of evolutionary stasis in the 500-million-year-old red seaweed genus &lt;i&gt;Ahnfeltia&lt;/i&gt;.",
+    "url": "https://doi.org/10.1126/sciadv.aej1796",
+    "doi": "10.1126/sciadv.aej1796",
+    "pmid": "43197858",
+    "published": "2026-12-16",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1126/sciadv.aej4208",
@@ -8491,7 +10681,18 @@
     "pmid": "43210862",
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:10.1126/sciadv.aem9401",
+    "kind": "literature",
+    "title": "Tree rings show global CO&lt;sub&gt;2&lt;/sub&gt;-driven rise in leaf photosynthesis and decrease in stomatal conductance since 1901.",
+    "url": "https://doi.org/10.1126/sciadv.aem9401",
+    "doi": "10.1126/sciadv.aem9401",
+    "pmid": "43210899",
+    "published": "2026-12-18",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1136/jitc-2026-015494",
@@ -8502,7 +10703,7 @@
     "pmid": "43199072",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1136/jitc-2026-016058",
@@ -8513,7 +10714,7 @@
     "pmid": "43199075",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1136/jitc-2026-016479",
@@ -8535,7 +10736,7 @@
     "pmid": "43210095",
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1161/atvbaha.125.324810",
@@ -8546,7 +10747,7 @@
     "pmid": "43202376",
     "published": "2026-12-17",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1172/jci203683",
@@ -8590,7 +10791,7 @@
     "pmid": "42562587",
     "published": "2026-12-17",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1186/s11671-026-05210-4",
@@ -8623,7 +10824,7 @@
     "pmid": "43216937",
     "published": "2026-12-17",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1186/s12870-026-09961-1",
@@ -8634,7 +10835,18 @@
     "pmid": "43206679",
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:10.1186/s12902-026-02408-6",
+    "kind": "literature",
+    "title": "Regulatory role of AMPH in type 2 diabetes-related acute ocular inflammation: animal model and clinical relevance studies.",
+    "url": "https://doi.org/10.1186/s12902-026-02408-6",
+    "doi": "10.1186/s12902-026-02408-6",
+    "pmid": "43218430",
+    "published": "2026-12-21",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1186/s13020-026-01530-w",
@@ -8689,7 +10901,7 @@
     "pmid": "43207087",
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1186/s43556-026-00683-2",
@@ -8711,7 +10923,7 @@
     "pmid": "43070244",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.12688/wellcomeopenres.27413.2",
@@ -8733,7 +10945,7 @@
     "pmid": null,
     "published": "2026-12-20",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1302/2046-3758.1512.bjr-2025-0351.r4",
@@ -8755,7 +10967,7 @@
     "pmid": "43204634",
     "published": "2026-12-17",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1371/journal.pcbi.1015021",
@@ -8766,7 +10978,7 @@
     "pmid": "43204643",
     "published": "2026-12-17",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1371/journal.pgen.1012387",
@@ -8788,7 +11000,7 @@
     "pmid": "43204540",
     "published": "2026-12-17",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1371/journal.pone.0356301",
@@ -8821,7 +11033,7 @@
     "pmid": "43210814",
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1371/journal.pone.0364185",
@@ -8832,7 +11044,7 @@
     "pmid": "43197744",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1371/journal.pone.0364337",
@@ -8854,7 +11066,7 @@
     "pmid": "43197722",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1371/journal.pone.0364504",
@@ -8887,7 +11099,7 @@
     "pmid": "43197723",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1371/journal.pone.0364745",
@@ -8898,7 +11110,7 @@
     "pmid": "43210836",
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.1523/eneuro.0192-26.2026",
@@ -8920,7 +11132,7 @@
     "pmid": "43209728",
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.18240/ijo.2026.12.04",
@@ -8931,7 +11143,7 @@
     "pmid": "43080575",
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.21203/rs.3.rs-12072330/v1",
@@ -9019,7 +11231,7 @@
     "pmid": "43214019",
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.34133/cancomm.0079",
@@ -9030,7 +11242,7 @@
     "pmid": "43201496",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.34133/cancomm.0085",
@@ -9041,7 +11253,7 @@
     "pmid": "43201466",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.34133/research.1495",
@@ -9052,7 +11264,18 @@
     "pmid": "43201425",
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:10.5797/jnet.oa.2026-0039",
+    "kind": "literature",
+    "title": "Evaluation of Anti-Scatter Grid Use in Head and Neck Interventional Radiology for Infants and Young Children: A Phantom Study.",
+    "url": "https://doi.org/10.5797/jnet.oa.2026-0039",
+    "doi": "10.5797/jnet.oa.2026-0039",
+    "pmid": "43219628",
+    "published": "2026-12-17",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.64898/2026.12.10.771662",
@@ -9097,7 +11320,7 @@
     "pmid": null,
     "published": "2026-12-20",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:10.7554/elife.110437",
@@ -9251,7 +11474,7 @@
     "pmid": null,
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13869545",
@@ -9262,7 +11485,7 @@
     "pmid": null,
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13869576",
@@ -9273,7 +11496,18 @@
     "pmid": null,
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:PMC13869737",
+    "kind": "literature",
+    "title": "Development of gut microbiota signature for colorectal cancer status of patients",
+    "url": "https://europepmc.org/article/PMC/PMC13869737",
+    "doi": null,
+    "pmid": null,
+    "published": "2026-12-16",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13872498",
@@ -9298,6 +11532,17 @@
     "last_seen": "2026-12-18"
   },
   {
+    "id": "paper:PMC13873596",
+    "kind": "literature",
+    "title": "Memory B cells and relapse risk in patients with neuromyelitis optica spectrum disorder receiving low-dose rituximab",
+    "url": "https://europepmc.org/article/PMC/PMC13873596",
+    "doi": null,
+    "pmid": null,
+    "published": "2026-12-17",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
     "id": "paper:PMC13873614",
     "kind": "literature",
     "title": "Prognostic and predictive value of a stemness-based classification in anaplastic oligodendroglial tumors of the EORTC 26951 clinical trial",
@@ -9306,7 +11551,7 @@
     "pmid": null,
     "published": "2026-12-17",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13877344",
@@ -9317,7 +11562,7 @@
     "pmid": null,
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13877357",
@@ -9328,7 +11573,7 @@
     "pmid": null,
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13877367",
@@ -9339,7 +11584,7 @@
     "pmid": null,
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13877370",
@@ -9350,7 +11595,7 @@
     "pmid": null,
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13877400",
@@ -9361,7 +11606,7 @@
     "pmid": null,
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13877440",
@@ -9372,7 +11617,7 @@
     "pmid": null,
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13877443",
@@ -9383,7 +11628,7 @@
     "pmid": null,
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13877536",
@@ -9394,7 +11639,7 @@
     "pmid": null,
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13877551",
@@ -9405,7 +11650,18 @@
     "pmid": null,
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:PMC13877552",
+    "kind": "literature",
+    "title": "Whole–transcriptome analysis of FAdV−4–infected LMH cells reveals metabolic reprogramming providing molecular clues for hydropericardium-hepatitis syndrome",
+    "url": "https://europepmc.org/article/PMC/PMC13877552",
+    "doi": null,
+    "pmid": null,
+    "published": "2026-12-18",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13877564",
@@ -9416,7 +11672,7 @@
     "pmid": null,
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13877575",
@@ -9427,7 +11683,7 @@
     "pmid": null,
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13877610",
@@ -9438,7 +11694,7 @@
     "pmid": null,
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13877731",
@@ -9449,7 +11705,18 @@
     "pmid": null,
     "published": "2026-12-16",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:PMC13877823",
+    "kind": "literature",
+    "title": "Depression, psychological pain, and self-injurious thoughts and behaviors among university students: a cross-lagged panel network analysis of urban-rural and male-female comparisons",
+    "url": "https://europepmc.org/article/PMC/PMC13877823",
+    "doi": null,
+    "pmid": null,
+    "published": "2026-12-18",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13877837",
@@ -9460,7 +11727,7 @@
     "pmid": null,
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13878385",
@@ -9471,7 +11738,18 @@
     "pmid": null,
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:PMC13878575",
+    "kind": "literature",
+    "title": "A bibliometric and visualization analysis of traditional Chinese medicine for bacillary dysentery (Shigella infection): research hotspots and future trends",
+    "url": "https://europepmc.org/article/PMC/PMC13878575",
+    "doi": null,
+    "pmid": null,
+    "published": "2026-12-18",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   },
   {
     "id": "paper:PMC13879486",
@@ -9493,6 +11771,105 @@
     "pmid": null,
     "published": "2026-12-18",
     "status": "review_required",
-    "last_seen": "2026-12-21"
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:PMC13889761",
+    "kind": "literature",
+    "title": "Plastic-related chemical exposures remodel the tumor microenvironment in triple-negative breast cancer: an integrative network toxicology, multi-omics, machine-learning, and mechanistic study",
+    "url": "https://europepmc.org/article/PMC/PMC13889761",
+    "doi": null,
+    "pmid": null,
+    "published": "2026-12-22",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:PMC13889805",
+    "kind": "literature",
+    "title": "POMHEX-mediated ENO2 inhibition promotes ferroptosis-associated antitumor effects in clear cell renal cell carcinoma by modulating lactylation and SLC7A11",
+    "url": "https://europepmc.org/article/PMC/PMC13889805",
+    "doi": null,
+    "pmid": null,
+    "published": "2026-12-22",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:PMC13890077",
+    "kind": "literature",
+    "title": "Truecell reproduces R Seurat’s single-cell analysis outputs natively in the Python ecosystem",
+    "url": "https://europepmc.org/article/PMC/PMC13890077",
+    "doi": null,
+    "pmid": null,
+    "published": "2026-12-22",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:PMC13890080",
+    "kind": "literature",
+    "title": "FusionAR-KB: a multi-layered knowledgebase for transcript-specific architecture and clinical interpretation of gene fusions in cancer",
+    "url": "https://europepmc.org/article/PMC/PMC13890080",
+    "doi": null,
+    "pmid": null,
+    "published": "2026-12-22",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:PMC13890081",
+    "kind": "literature",
+    "title": "Cell-free DNA methylation versus microRNAs for the diagnosis of ovarian cancer: a meta-analysis and adjusted indirect comparison of diagnostic test accuracy",
+    "url": "https://europepmc.org/article/PMC/PMC13890081",
+    "doi": null,
+    "pmid": null,
+    "published": "2026-12-22",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:PMC13890116",
+    "kind": "literature",
+    "title": "Identification of TXNDC16 Expression Pattern in Small Cell Lung Cancer",
+    "url": "https://europepmc.org/article/PMC/PMC13890116",
+    "doi": null,
+    "pmid": null,
+    "published": "2026-12-22",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:PMC13890258",
+    "kind": "literature",
+    "title": "Spatial Transcriptomic Profiling Identifies Epithelial Heterogeneity and a Potential Lineage-Associated Marker in Breast Mucinous Cystadenocarcinoma",
+    "url": "https://europepmc.org/article/PMC/PMC13890258",
+    "doi": null,
+    "pmid": null,
+    "published": "2026-12-22",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:PMC13892397",
+    "kind": "literature",
+    "title": "Multi-tissue metabolic profiling combined with transcriptomics uncovers the genetic basis of terpenoid biosynthesis in Rosa roxburghii Tratt",
+    "url": "https://europepmc.org/article/PMC/PMC13892397",
+    "doi": null,
+    "pmid": null,
+    "published": "2026-12-22",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
+  },
+  {
+    "id": "paper:PMC13892857",
+    "kind": "literature",
+    "title": "The SmaSR two-component system modulates biofilm formation, bacterial motility, and stress responses in Stenotrophomonas maltophilia CYZ",
+    "url": "https://europepmc.org/article/PMC/PMC13892857",
+    "doi": null,
+    "pmid": null,
+    "published": "2026-12-22",
+    "status": "review_required",
+    "last_seen": "2026-12-23"
   }
 ]
