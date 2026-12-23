@@ -18,6 +18,9 @@ class SetupTests(unittest.TestCase):
    install.assert_called_once_with("winget","install",True)
    run.assert_called_once_with(["winget","install","--id","Posit.RStudio","--exact","--source","winget"])
    self.assertEqual(result["RStudio"],"rstudio.exe")
+ def test_end_of_input(self):
+  with patch("builtins.input",side_effect=EOFError):
+   self.assertFalse(pre.ask_install("Install?",True))
  def test_declined(self):
   with patch.object(runtime,"choose",return_value=self.r),patch.object(pre,"find_studio",return_value=None),patch.object(pre,"manager",return_value="winget"),patch("builtins.input",return_value="n"),patch.object(pre.subprocess,"run") as run:
    pre.ensure(self.state,interactive=True)

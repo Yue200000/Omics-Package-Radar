@@ -55,7 +55,7 @@ Weekly updates discover official packages and research leads; automatically inst
 
 Use `catalog-refresh.json`, `research-leads.json`, `r-release.json`, `weekly-last-run.json` and per-generation reports to explain what happened. When the latest release is incompatible, retain the previous validated environment. Do not promise all packages will install on all OS/R versions; inspect package availability and system requirements and report unresolved dependencies. See [operations.md](references/operations.md).
 
-## Local compatibility fixes (rc17)
+## Local compatibility fixes (rc18)
 
 Before reporting success, verify the ordinary startup in a new R process. Look for r-startup.json and the final health report, then run Check-R.R in an ordinary R session. A custom R_PROFILE_USER or a project profile can suppress the shared startup. Keep renv isolation. See TROUBLESHOOTING.md. A Windows binary that loads at the current official binary version can lag the source release; record both versions. For an interrupted first shared installation, recover.py can revalidate the exact selected generation after repairing prerequisites. Never treat a partial report as activation. After recovery, verify scheduling separately.
 

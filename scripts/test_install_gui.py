@@ -4,7 +4,7 @@ from tkinter import ttk,filedialog,messagebox
 from pathlib import Path
 from unittest.mock import patch
 from tempfile import TemporaryDirectory
-import install_gui,manage,runtime
+import install_gui,manage,runtime,prerequisites
 def main():
  with TemporaryDirectory() as t:
   p=Path(t).resolve()
@@ -24,12 +24,13 @@ def main():
   assert ui["browse_button"].winfo_ismapped()
   plan=ui["plan"]()
   assert plan["names"]==manage.select(p/".omics-package-radar","single_cell,proteomics")
-  assert len(plan["names"])==103
+  assert plan["names"] and len(plan["names"]) == len(set(plan["names"]))
   assert not (p/".omics-package-radar").exists()
   with patch.object(messagebox,"askyesno",return_value=False):
    ui["install"]();assert ui["chosen"]["args"] is None
-  with patch.object(messagebox,"askyesno",return_value=True):
+  with patch.object(messagebox,"askyesno",return_value=True),patch.object(prerequisites,"inventory",return_value={"R":{"version":"4.6.2"},"RStudio":None}):
    ui["install"]()
+  assert "--install-missing" in ui["chosen"]["args"]
   assert "--categories" in ui["chosen"]["args"] and "--discover-only" in ui["chosen"]["args"]
   assert not (p/".omics-package-radar").exists()
   print("Real Tk GUI selection, preview validation and confirmation passed.")

@@ -56,6 +56,14 @@ def studio_command(tool):
         return ([] if os.geteuid()==0 else ["sudo"])+[tool,"install","rstudio"]
     return None
 
+def ask_install(prompt,interactive):
+    if not interactive:
+        return False
+    try:
+        return input(prompt).strip().lower() in ("y","yes")
+    except EOFError:
+        return False
+
 def ensure(state,explicit=None,install_r=None,install_missing=False,skip_studio=False,interactive=None):
     seen=inventory(state,explicit)
     tool=manager()
@@ -64,14 +72,14 @@ def ensure(state,explicit=None,install_r=None,install_missing=False,skip_studio=
     if not seen["R"]:
         use=install_r or tool
         if not use: raise RuntimeError("No compatible system package manager. Install R: "+CRAN)
-        if not (install_r or install_missing or (interactive and input("Install R via "+use+"? [y/N] ").strip().lower() in ("y","yes"))):
+        if not (install_r or install_missing or ask_install("Install R via "+use+"? [y/N] ",interactive)):
             raise RuntimeError("R is required. Install R from "+CRAN+" or use --install-missing.")
         runtime.apply_runtime_change(use,"install",True)
         seen["R"]=runtime.choose(state)
     print("R",seen["R"]["version"],seen["R"]["rscript"])
     if not seen["RStudio"] and not skip_studio:
         cmd=studio_command(tool)
-        consent=install_missing or (cmd and interactive and input("RStudio Desktop missing. Install via "+tool+"? [y/N] ").strip().lower() in ("y","yes"))
+        consent=install_missing or (cmd and ask_install("RStudio Desktop missing. Install via "+tool+"? [y/N] ",interactive))
         if consent:
             if not cmd:raise RuntimeError("No installer available for RStudio Desktop. "+POSIT)
             if cmd[0]=="sudo" and not interactive:

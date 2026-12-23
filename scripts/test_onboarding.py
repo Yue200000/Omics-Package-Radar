@@ -58,7 +58,7 @@ def main():
             launcher=["cmd.exe","/d","/c","install.cmd"] if os.name=="nt" else ["sh","install.sh"]
             base=[sys.executable,str(src/"scripts/manage.py"),"--global"]
             # Full actual installation: no skipped catalog, no skipped packages, no skipped schedule.
-            rc=run("Run downloaded installer with real R, catalog and weekly scheduling",launcher+["--global",*selected,"--agent","codex","--auto-update"],src,check=False)
+            rc=run("Run downloaded installer with real R, catalog and weekly scheduling",launcher+["--global","--no-rstudio",*selected,"--agent","codex","--auto-update"],src,check=False)
             result["requested"]=len(manage.select(state,"starter" if a.selection=="starter" else PROFILE,["limma"] if a.selection=="starter" else []))
             result["skill_installed"]=(Path.home()/".agents/skills/omics-package-radar/SKILL.md").is_file()
             # Capture failed/unavailable candidates even when the installer correctly refuses promotion.

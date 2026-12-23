@@ -69,7 +69,7 @@ message("Omics Package Radar library: ",current)
  discover.atomic_text(state/"activate.R",src)
 def backend(r,mode,lib,names,report):
  req=report.with_suffix(".requested.txt");discover.atomic_text(req,"\n".join(names)+"\n")
- env=dict(os.environ);env.update(R_LIBS_USER=str(lib),R_LIBS_SITE="")
+ env=dict(os.environ);env.update(R_LIBS_USER=str(lib),R_LIBS_SITE="",RADAR_SCRIPTS_DIR=str(HERE))
  result=run([r,"--vanilla",HERE/"manage.R",mode,lib,req,report],env=env)
  if result.returncode or not report.exists():raise RuntimeError(f"R {mode} exited with code {result.returncode}; see {report}.tests.tsv for progress. Active library unchanged.")
  return discover.csv_read(report)

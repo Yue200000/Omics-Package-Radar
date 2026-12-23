@@ -1,6 +1,6 @@
 # Omics Package Radar
 
-**RC17 · R / Python / RStudio prerequisite setup** · [安装与排错 / Setup and diagnostics](TROUBLESHOOTING.md) · [验证 R 启动 / Check R startup](Check-R.R)
+**RC18 · R / Python / RStudio prerequisite setup** · [安装与排错 / Setup and diagnostics](TROUBLESHOOTING.md) · [验证 R 启动 / Check R startup](Check-R.R)
 
 **An installable, agent-compatible R environment manager for omics and biomedical research.**
 
