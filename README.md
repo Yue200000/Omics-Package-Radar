@@ -7,7 +7,8 @@ Omics Package Radar locates R installations, builds isolated R package libraries
 ## Features
 - R runtime inventory: executable path, version, R_HOME, platform, system and user library paths; explicit runtime selection.
 - R runtime release check against official CRAN. Explicit OS-package-manager installation/upgrade, where supported.
-- 534 manually screened seed candidates across 17 domains, a dynamically expanded research catalog spanning complete Bioconductor indexes and 22 relevant CRAN Task Views, and a separate comprehensive official CRAN/Bioconductor registry, including proteomics and Olink, transcriptomics, metabolomics, spatial and single-cell, genomics, multi-omics, biostatistics and machine learning.
+- 450 retained seed candidates across 17 domains, a dynamically expanded research catalog spanning complete Bioconductor indexes and 22 relevant CRAN Task Views, and a separate comprehensive official CRAN/Bioconductor registry, including proteomics and Olink, transcriptomics, metabolomics, spatial and single-cell, genomics, multi-omics, biostatistics and machine learning.
+- RC16 excludes 84 RC15 audit failures/unavailable candidates by owner request (77 unavailable, 7 failed). See [historical exclusion record](references/excluded-packages.csv). The 450 retained seeds passed RC15 on its Ubuntu audit runner; RC16 is re-tested, not assumed passed. The full official registry remains metadata-only; removed candidates cannot re-enter automatic research catalog selection. The four selected domains now contain 127 candidates.
 - Bilingual graphical category selection, global or project-isolated installation, preview mode and skill-only installation; terminal fallback.
 - Profiles: minimal `starter`, `core`, category-based, and `all` (curated candidates and official CRAN Omics Task View).
 - CRAN/Bioconductor-compatible installation, per-generation package-version manifest and namespace health check, guarded promotion, rollback and R-minor-version migration.
@@ -164,7 +165,7 @@ Only package-search metadata is sent to discovery services. Do not put clinical 
 
 ## Validation
 
-Run `python scripts/test_smoke.py` for offline tests. GitHub Actions is configured to run Python tests on Windows, macOS and Linux, install R, and exercise an actual starter CRAN/Bioconductor installation and health check, and run a real one-shot native scheduler test. See the [CI runs](https://github.com/Yue200000/Omics-Package-Radar/actions). These workflows must run successfully in the published repository before claiming cross-platform verification; they are not a guarantee of all 534 seed candidates. A separate workflow tests priority Olink, differential-expression and single-cell packages; installation/MD5 checks alone do not prove package loading. See [operations.md](references/operations.md) for troubleshooting.
+Run `python scripts/test_smoke.py` for offline tests. GitHub Actions is configured to run Python tests on Windows, macOS and Linux, install R, and exercise an actual starter CRAN/Bioconductor installation and health check, and run a real one-shot native scheduler test. See the [CI runs](https://github.com/Yue200000/Omics-Package-Radar/actions). These workflows must run successfully in the published repository before claiming cross-platform verification; they are not a guarantee of all 450 retained seed candidates. A separate workflow tests priority Olink, differential-expression and single-cell packages; installation/MD5 checks alone do not prove package loading. See [operations.md](references/operations.md) for troubleshooting.
 
 ## License
 

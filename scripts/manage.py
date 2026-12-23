@@ -41,9 +41,13 @@ def select(state,profile,packages=()):
   known={c for r in rows for c in r["categories"].split(";")}
   if cats-known:raise RuntimeError("Unknown profile: "+", ".join(sorted(cats-known)))
   names={r["package"] for r in rows if cats.intersection(r["categories"].split(";"))}
+ excluded=discover.excluded_packages()
+ rejected=set(packages or [])&excluded
+ if rejected:raise RuntimeError("Excluded from this release by owner: "+", ".join(sorted(rejected)))
  names.update(packages or [])
+ names-=excluded
  if any(not discover.PKG_RE.fullmatch(p) for p in names):raise RuntimeError("Invalid package name")
- return sorted(names,key=str.lower)
+ return sorted(names,key=lambda p:(p.lower(),p))
 def save_selected(state,info):
  discover.atomic_text(state/"r-selected.json",json.dumps(info,indent=2))
 def activate_file(state):
@@ -188,7 +192,7 @@ def main():
  if a.command!="r-info":state.mkdir(parents=True,exist_ok=True)
  if a.command=="catalog":return discover.refresh(state,a.fixture_dir,a.days,a.skip_leads)
  if a.command=="list":
-  rows=discover.csv_read(state/"catalog.csv") or seed_rows()
+  rows=[r for r in (discover.csv_read(state/"catalog.csv") or seed_rows()) if r["package"] not in discover.excluded_packages()]
   registry=discover.csv_read(state/"registry.csv")
   print("Research catalog:",len(rows),"Full registry unique current names:",len({r["package"] for r in registry if r["status"]=="official_index"}),"Active library:",active(state) or "not initialized")
   if a.query:

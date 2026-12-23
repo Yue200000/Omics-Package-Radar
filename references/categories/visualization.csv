@@ -7,7 +7,6 @@ EnhancedVolcano,visualization,extended,unresolved,curated_seed
 enrichplot,pathways_networks;visualization,core,unresolved,curated_seed
 ggalluvial,visualization,extended,unresolved,curated_seed
 ggbeeswarm,visualization,extended,unresolved,curated_seed
-ggcoverage,visualization;genomics_variants,extended,unresolved,curated_seed;GPTomics_bioSkills_primary_tools
 ggdist,visualization,extended,unresolved,curated_seed
 ggforce,visualization,extended,unresolved,curated_seed
 ggfortify,visualization,extended,unresolved,curated_seed

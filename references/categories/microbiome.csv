@@ -9,10 +9,6 @@ metagenomeSeq,microbiome,extended,unresolved,curated_seed
 mia,microbiome,extended,unresolved,curated_seed
 miaViz,microbiome,extended,unresolved,curated_seed
 microbiome,microbiome,extended,unresolved,curated_seed
-microbiomeMarker,microbiome,extended,unresolved,curated_seed
-microbiomeutilities,microbiome,extended,unresolved,curated_seed
-microViz,microbiome,extended,unresolved,curated_seed
 phyloseq,microbiome,core,unresolved,curated_seed
 picante,microbiome,extended,unresolved,curated_seed
-qiime2R,microbiome,extended,unresolved,curated_seed
 vegan,biomarker_ml;microbiome,core,unresolved,curated_seed

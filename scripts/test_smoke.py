@@ -8,10 +8,18 @@ from subprocess import CompletedProcess
 class Smoke(unittest.TestCase):
  def test_seed_sharding_exact_case_sensitive_union(self):
   names=audit_packages.seed_names()
-  self.assertIn("lipidR",names); self.assertIn("lipidr",names)
-  self.assertEqual(len(names),534)
-  self.assertEqual(len([p for i in range(8) for p in audit_packages.shard_names(i,8)]),534)
+  self.assertNotIn("lipidR",names); self.assertIn("lipidr",names)
+  self.assertEqual(len(names),450)
+  self.assertEqual(len([p for i in range(8) for p in audit_packages.shard_names(i,8)]),450)
   self.assertEqual(set(p for i in range(8) for p in audit_packages.shard_names(i,8)),set(names))
+ def test_excluded_packages_cannot_reenter_install_catalog(self):
+  excluded=discover.excluded_packages();self.assertEqual(len(excluded),84)
+  self.assertFalse(excluded & set(audit_packages.seed_names()))
+  with tempfile.TemporaryDirectory() as t:
+   state=Path(t); discover.write_csv(state/"catalog.csv",[dict(package="scClassify",tier="taskview",origin="cran",status="official_index")])
+   self.assertNotIn("scClassify",manage.select(state,"all"))
+   with self.assertRaises(RuntimeError):manage.select(state,"none",["scClassify"])
+   self.assertEqual(len(manage.select(state,"proteomics,single_cell,spatial_omics,bulk_transcriptomics")),127)
  def test_seed_aggregate_rejects_duplicate_and_missing(self):
   with tempfile.TemporaryDirectory() as t, patch.object(audit_packages,"seed_names",return_value=["lipidR","lipidr"]):
    root=Path(t)
@@ -43,11 +51,11 @@ class Smoke(unittest.TestCase):
   with tempfile.TemporaryDirectory() as t:
    root=Path(t);f=root/"fixture";f.mkdir();state=root/"state"
    sources={
-    "cran":"Package: OlinkAnalyze\nVersion: 5.1.0\n\nPackage: NewOmics\nVersion: 1.0.0\n\nPackage: SupportPkg\nVersion: 1.2\nImports: stats,\n utils\n\nPackage: UnrelatedPkg\nVersion: 1.0\n",
+    "cran":"Package: OlinkAnalyze\nVersion: 5.1.0\n\nPackage: scClassify\nVersion: 1.0.0\n\nPackage: NewOmics\nVersion: 1.0.0\n\nPackage: SupportPkg\nVersion: 1.2\nImports: stats,\n utils\n\nPackage: UnrelatedPkg\nVersion: 1.0\n",
     "bioc_software":"Package: limma\nVersion: 3.64.1\n\nPackage: NewBioc\nVersion: 1.0\n",
     "bioc_annotation":"Package: org.Hs.eg.db\nVersion: 3.21\n",
     "bioc_experiment":"Package: DemoData\nVersion: 1.2\n",
-    "omics_taskview":'<a href="https://CRAN.R-project.org/package=NewOmics">NewOmics</a>',
+    "omics_taskview":'<a href="https://CRAN.R-project.org/package=NewOmics">NewOmics</a><a href="https://CRAN.R-project.org/package=scClassify">scClassify</a>',
     "taskview_MachineLearning":'<a href="https://CRAN.R-project.org/package=SupportPkg">SupportPkg</a>',
     "europepmc":json.dumps({"resultList":{"result":[{"id":"123","doi":"10.1234/fixture","title":"NewOmics: A fixture R package"}]}})
    }
@@ -60,6 +68,7 @@ class Smoke(unittest.TestCase):
    self.assertEqual(rows["OlinkAnalyze"]["origin"],"cran")
    self.assertEqual(rows["SupportPkg"]["tier"],"related_taskview")
    self.assertNotIn("UnrelatedPkg",rows)
+   self.assertNotIn("scClassify",rows)
    registry={r["package"]:r for r in discover.csv_read(state/"registry.csv")}
    self.assertEqual(registry["SupportPkg"]["imports"],"stats, utils")
    self.assertIn("UnrelatedPkg",registry)
@@ -78,7 +87,7 @@ class Smoke(unittest.TestCase):
    self.assertEqual(rows["FixtureOmics"]["status"],"github_candidate")
  def test_catalog_seed(self):
   rows=manage.seed_rows()
-  self.assertEqual(len(rows),534)
+  self.assertEqual(len(rows),450)
   self.assertEqual(len({r["package"] for r in rows}),len(rows))
   self.assertTrue(all(discover.PKG_RE.fullmatch(r["package"]) for r in rows))
   selected=manage.select(Path("/nonexistent"),"proteomics")

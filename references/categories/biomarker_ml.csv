@@ -1,7 +1,6 @@
 package,categories,tier,origin,evidence
 Boruta,biomarker_ml,core,unresolved,curated_seed
 caret,biomarker_ml,core,unresolved,curated_seed
-catboost,biomarker_ml,extended,unresolved,curated_seed
 cluster,biomarker_ml,extended,unresolved,curated_seed
 clValid,biomarker_ml,extended,unresolved,curated_seed
 ConsensusClusterPlus,biomarker_ml,extended,unresolved,curated_seed
@@ -9,7 +8,6 @@ DALEX,biomarker_ml,extended,unresolved,curated_seed
 dbscan,biomarker_ml,extended,unresolved,curated_seed
 e1071,biomarker_ml,core,unresolved,curated_seed
 FactoMineR,biomarker_ml;quality_control,core,unresolved,curated_seed
-fastshap,biomarker_ml,extended,unresolved,curated_seed
 flexmix,biomarker_ml,extended,unresolved,curated_seed
 fpc,biomarker_ml,extended,unresolved,curated_seed
 FSelector,biomarker_ml,extended,unresolved,curated_seed
@@ -43,7 +41,6 @@ themis,biomarker_ml,extended,unresolved,curated_seed
 tidymodels,biomarker_ml,core,unresolved,curated_seed
 tune,biomarker_ml,extended,unresolved,curated_seed
 vegan,biomarker_ml;microbiome,core,unresolved,curated_seed
-vip,biomarker_ml,extended,unresolved,curated_seed
 workflows,biomarker_ml,extended,unresolved,curated_seed
 xgboost,biomarker_ml,core,unresolved,curated_seed
 yardstick,biomarker_ml,extended,unresolved,curated_seed

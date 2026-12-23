@@ -22,7 +22,6 @@ gtsummary,clinical_statistics,extended,unresolved,curated_seed
 Hmisc,clinical_statistics,extended,unresolved,curated_seed
 JM,clinical_statistics,extended,unresolved,curated_seed
 JMbayes2,clinical_statistics,extended,unresolved,curated_seed
-JointAI,clinical_statistics,extended,unresolved,curated_seed
 lcmm,clinical_statistics,extended,unresolved,curated_seed
 lme4,clinical_statistics,core,unresolved,curated_seed
 lmtest,clinical_statistics,core,unresolved,curated_seed

@@ -1,18 +1,12 @@
 package,categories,tier,origin,evidence
-BANKSY,spatial_omics,extended,unresolved,curated_seed
 BayesSpace,spatial_omics,extended,unresolved,curated_seed
-CARD,spatial_omics,extended,unresolved,curated_seed
 cytomapper,spatial_omics,extended,unresolved,curated_seed
-Giotto,spatial_omics,extended,unresolved,curated_seed
-GiottoClass,spatial_omics,extended,unresolved,curated_seed
 imcRtools,spatial_omics,extended,unresolved,curated_seed
 lisaClust,spatial_omics,extended,unresolved,curated_seed
 miloR,spatial_omics,extended,unresolved,curated_seed
 nnSVG,spatial_omics,extended,unresolved,curated_seed
-scSpatialExperiment,spatial_omics,extended,unresolved,curated_seed
 Seurat,single_cell;spatial_omics,core,unresolved,curated_seed
 spacexr,spatial_omics,extended,unresolved,curated_seed
-SPARK,spatial_omics,extended,unresolved,curated_seed
 SpatialExperiment,spatial_omics,core,unresolved,curated_seed
 SpatialExperimentIO,spatial_omics,extended,unresolved,curated_seed
 SpatialFeatureExperiment,spatial_omics,extended,unresolved,curated_seed
@@ -20,6 +14,4 @@ spatialHeatmap,spatial_omics,extended,unresolved,curated_seed
 spatialLIBD,spatial_omics,extended,unresolved,curated_seed
 SPIAT,spatial_omics,extended,unresolved,curated_seed
 spicyR,spatial_omics,extended,unresolved,curated_seed
-STdeconvolve,spatial_omics,extended,unresolved,curated_seed
-STutility,spatial_omics,extended,unresolved,curated_seed
 Voyager,spatial_omics,extended,unresolved,curated_seed

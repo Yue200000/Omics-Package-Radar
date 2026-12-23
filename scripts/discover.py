@@ -34,6 +34,8 @@ def write_csv(p,rows,fields=FIELDS):
 def csv_read(p):
  if not p.exists():return []
  with p.open(encoding="utf-8",newline="") as f:return list(csv.DictReader(f))
+def excluded_packages():
+ return {r["package"] for r in csv_read(HERE.parent/"references/excluded-packages.csv")}
 def fetch(url,fixture=None,key=None,token=False):
  if fixture:
   p=fixture/(key or "")
@@ -76,7 +78,8 @@ def refresh(state,fixture=None,days=7,skip_leads=False):
  state.mkdir(parents=True,exist_ok=True)
  stamp=now().date().isoformat()
  seed={r["package"]:r for r in csv_read(HERE.parent/"references/catalog-seed.csv")}
- old={r["package"]:r for r in csv_read(state/"catalog.csv")}
+ excluded=excluded_packages()
+ old={r["package"]:r for r in csv_read(state/"catalog.csv") if r["package"] not in excluded}
  catalog=dict(old); idx={}; errors={}; results={}; views={}
  def load_source(item):
   key,url=item
@@ -115,7 +118,7 @@ def refresh(state,fixture=None,days=7,skip_leads=False):
  allpkgs=set(seed)|tv|set(related)|set(old)
  for key in ["bioc_software","bioc_annotation","bioc_experiment"]:
   allpkgs|=set(idx.get(key,{}))
- for p in sorted(allpkgs,key=str.lower):
+ for p in sorted(allpkgs-excluded,key=lambda p:(p.lower(),p)):
   s=seed.get(p,{})
   prev=old.get(p,{})
   cat=s.get("categories","") or prev.get("categories","")
@@ -195,6 +198,7 @@ def refresh(state,fixture=None,days=7,skip_leads=False):
     package,meta=next(iter(info.items()))
     if not meta.get("Version") or not meta.get("Title"):continue
     i["package"]=package;i["description_checked"]=stamp
+    if package in excluded:continue
     i["package_version"]=meta.get("Version");i["license"]=meta.get("License")
     e=catalog.get(package)
     if e and e.get("status")=="official_index":
