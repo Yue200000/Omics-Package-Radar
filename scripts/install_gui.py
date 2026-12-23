@@ -97,6 +97,10 @@ def create_window(root,tk,ttk,filedialog,messagebox):
   if p["mode"]!="skill-only" and p["scope"]=="global":text+="\nR startup / R 启动配置：Register validated shared library in user R profile; keep existing settings and backup. / 自动注册共享包库，保留原配置及备份。"
   if p["mode"]!="skill-only":text+="\nDependencies and refreshed indexes may change the final installation count / 实际安装数量含依赖并取决于最新目录。"
   if p["mode"]=="all":text+="\nFull installation may take many hours and substantial disk space / 完整安装可能耗时数小时并占用大量空间。"
+  if set(p["names"]) & {"iClusterPlus","velociraptor"}:
+   text+="\nWindows: install the matching Rtools first for source builds. / 部分包需从源码安装，请准备与 R 版本匹配的 Rtools。"
+  if set(p["names"]) & {"FSelector","rJava","RWeka"}:
+   text+="\nJava packages require a matching JDK. / 此选择包含 Java 依赖，请安装匹配的 JDK。"
   return text
  def refresh(*_):
   if scope.get()=="project":
@@ -116,6 +120,17 @@ def create_window(root,tk,ttk,filedialog,messagebox):
   try:
    p=plan()
    if messagebox.askyesno("Confirm installation / 确认安装",plan_text(p)+"\n\nInstall now? / 确认开始安装？",parent=root):
+    if p["mode"]!="skill-only":
+     import prerequisites
+     tools=prerequisites.inventory(Path(p["state"]))
+     missing=[name for name in ("R","RStudio") if not tools[name]]
+     if missing:
+      prompt="Missing / 缺少 "+", ".join(missing)+"\nInstall now with your system package manager? / 现在使用系统软件管理器安装吗？"
+      if messagebox.askyesno("Setup / 环境检测",prompt,parent=root):p["args"].append("--install-missing")
+      elif "R" in missing:
+       messagebox.showinfo("R required / 需要 R","Install R before continuing. / 请先安装 R。",parent=root)
+       return
+      else:p["args"].append("--no-rstudio")
     chosen["args"]=p["args"];root.destroy()
   except (RuntimeError,ValueError) as err:messagebox.showerror("Check selection / 检查选择",str(err),parent=root)
  ttk.Label(footer,textvariable=summary,wraplength=max(400,width-55)).pack(anchor="w",fill="x",pady=(0,6))

@@ -39,3 +39,16 @@ def register(state, info):
         finally:
             Path(tmp).unlink(missing_ok=True)
     return {"registered":True,"profile":str(profile),"activation":str(state/"activate.R")}
+def verify_startup(state,info):
+    """Confirm automatic activation in a new R process, outside projects."""
+    import subprocess
+    expected=(state/"current-library.txt").read_text(encoding="utf-8").strip()
+    env=dict(os.environ)
+    env.pop("RENV_PROJECT",None)
+    env["RADAR_EXPECTED_LIB"]=expected
+    expr='stopifnot(identical(normalizePath(.libPaths()[1],winslash="/"),normalizePath(Sys.getenv("RADAR_EXPECTED_LIB"),winslash="/")));cat("RADAR_PROFILE_OK")'
+    with tempfile.TemporaryDirectory() as tmp:
+        result=subprocess.run([info["rscript"],"--no-restore","-e",expr],cwd=tmp,env=env,timeout=90,capture_output=True,text=True,errors="replace")
+    if result.returncode or "RADAR_PROFILE_OK" not in result.stdout:
+        raise RuntimeError("New R session did not activate the selected library. Run source() on "+str(state/"activate.R")+" and inspect your R startup profile. "+result.stderr[-500:])
+    return True

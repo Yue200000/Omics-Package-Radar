@@ -29,10 +29,11 @@ function Find-OmicsPython {
   return $null
 }
 $p = Find-OmicsPython
+if (-not $p -and ($BootstrapArgs | Where-Object { $_ -in @('--check-tools','--dry-run','--list-categories') })) { throw 'Required Python 3.9+ not found. No changes were made.' }
 if (-not $p) {
   $winget = Get-Command winget.exe -ErrorAction SilentlyContinue
   if ($winget) {
-    $consent = $InstallPython
+    $consent = $InstallPython -or ($BootstrapArgs -contains '--install-missing')
     if (-not $consent) { $consent = ((Read-Host 'Python 3.9+ not found. Install Python 3.12 via Microsoft winget? [y/N]') -eq 'y') }
     if ($consent) {
       & $winget.Source install --id Python.Python.3.12 --exact --source winget

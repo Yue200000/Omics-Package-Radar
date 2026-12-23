@@ -2,7 +2,7 @@
 """Install Omics Package Radar globally or inside an individual research project."""
 import argparse,json,os,platform,shutil,subprocess,sys
 from pathlib import Path
-import manage,runtime,scheduler,install_scope,discover,startup
+import manage,runtime,scheduler,install_scope,discover,startup,prerequisites
 ROOT=Path(__file__).resolve().parent.parent
 def skill_paths(agent,project=None):
  base=install_scope.project_root(project) if project is not None else Path.home()
@@ -19,7 +19,7 @@ def register_skill(source,agent,project=None,state=None):
  for dest in paths:
   dest.mkdir(parents=True,exist_ok=True)
   if source.resolve()!=dest.resolve():
-   for name in ("SKILL.md","README.md","LICENSE","VERSION"):
+   for name in ("SKILL.md","README.md","LICENSE","VERSION","TROUBLESHOOTING.md","Check-R.R","install.cmd","install.ps1","install.sh"):
     if (source/name).is_file():shutil.copy2(source/name,dest/name)
    for name in ("scripts","references","agents"):
     shutil.copytree(source/name,dest/name,dirs_exist_ok=True,ignore=shutil.ignore_patterns("__pycache__","*.pyc"))
@@ -27,17 +27,30 @@ def register_skill(source,agent,project=None,state=None):
   discover.atomic_text(dest/install_scope.INSTALL_MARKER,json.dumps(metadata,indent=2))
   results.append(str(dest))
  return results
-def choose_manager():
- if os.name=="nt" and shutil.which("winget"):return "winget"
- if platform.system()=="Darwin" and shutil.which("brew"):return "brew"
- if platform.system()=="Linux":
-  for p in ("apt","dnf"):
-   if shutil.which(p):return p
- return None
 def invoke(installed,state,rscript,*args):
  cmd=[sys.executable,str(installed/"scripts/manage.py"),"--state",str(state)]
  if rscript:cmd+=["--rscript",rscript]
  return subprocess.run(cmd+list(args)).returncode
+def explain_failure(state):
+    reports=sorted((state/"reports").glob("*-install.csv"))
+    if not reports:
+        print("No completed install report. Check R, BiocManager and network access.",flush=True)
+        return
+    f=reports[-1]
+    health=f.with_name(f.stem+"-health.csv")
+    selected=discover.csv_read(f)
+    checked=discover.csv_read(health) if health.is_file() else []
+    issues={r["package"]:r for r in selected+checked if r["status"] in manage.BAD or r["status"]=="unavailable"}
+    print("Selected:",len(selected)," | Full library check:", "finished" if checked else "incomplete",flush=True)
+    for name,row in sorted(issues.items()):
+        detail=" ".join(row.get("detail","").split())
+        print(" -", name,row["status"],detail[:350],flush=True)
+    print("Installation report:",f,flush=True)
+    if not checked:print("If R ran out of memory, set RADAR_CHECK_BATCH=20 and use scripts/recover.py on an inactive first install.",flush=True)
+    if not manage.active(state) and json.loads((state/"installation.json").read_text(encoding="utf-8")).get("scope")=="global":
+        print("First install recovery after fixing dependencies: python scripts/recover.py --state "+json.dumps(str(state).replace(chr(92),"/"))+" --generation "+f.stem.split("-")[0]+" --register-startup",flush=True)
+    print("Windows: check matching Rtools for compiled packages, and a 64-bit JDK for rJava. See TROUBLESHOOTING.md.",flush=True)
+
 def main(argv=None):
  argv=list(sys.argv[1:] if argv is None else argv)
  if argv in (["--gui"],["--interactive"]) or (not argv and sys.stdin.isatty()):
@@ -65,6 +78,10 @@ def main(argv=None):
  p.add_argument("--skill-only",action="store_true",help="Install skill instructions and local CLI only, without R or network setup")
  p.add_argument("--no-schedule",action="store_true");p.add_argument("--no-packages",action="store_true");p.add_argument("--skip-catalog",action="store_true")
  sched=p.add_mutually_exclusive_group();sched.add_argument("--discover-only",action="store_true");sched.add_argument("--auto-update",action="store_true",help="Enable automatic package updates (opt-in for projects)")
+ p.add_argument("--tools-only",action="store_true",help="Only set up prerequisites without changing any package library or schedule")
+ p.add_argument("--check-tools",action="store_true",help="Report Python, R and RStudio without installing anything")
+ p.add_argument("--install-missing",action="store_true",help="Install missing R and RStudio using the OS package manager")
+ p.add_argument("--no-rstudio",action="store_true",help="R only, do not install RStudio Desktop")
  p.add_argument("--install-r",choices=["winget","brew","apt","dnf"])
  p.add_argument("--day",choices=scheduler.DAYS,default="Monday");p.add_argument("--hour",type=int,choices=range(24),default=8)
  a=p.parse_args(argv)
@@ -72,6 +89,12 @@ def main(argv=None):
  if a.list_categories:print(json.dumps(manage.category_counts(),indent=2));return 0
  project=install_scope.project_root(a.project) if a.project is not None else None
  state=install_scope.project_state(project) if project is not None else Path(a.state or manage.DEFAULT).expanduser().resolve()
+ if a.check_tools:return prerequisites.check(state,a.rscript)
+ if a.tools_only:
+  if a.dry_run:return prerequisites.check(state,a.rscript)
+  prerequisites.ensure(state,a.rscript,a.install_r,a.install_missing,a.no_rstudio)
+  return 0
+ if a.skill_only and a.install_missing:raise RuntimeError("Use --install-missing only for package installation.")
  profile=manage.normalize_profile(a.profile)
  names=manage.select(state,profile,a.package)
  if a.skill_only:
@@ -85,7 +108,11 @@ def main(argv=None):
        "skill_only":a.skill_only,"install_packages":not a.no_packages,
        "scheduler":"disabled" if a.no_schedule else "weekly-discovery" if discover_only else "weekly-update"}
  if a.dry_run:print(json.dumps(spec,indent=2));return 0
+ if not a.skill_only:
+  tools=prerequisites.ensure(state,a.rscript,a.install_r,a.install_missing,a.no_rstudio)
+  info=tools["R"]
  state.mkdir(parents=True,exist_ok=True)
+ if not a.skill_only:discover.atomic_text(state/"tools.json",json.dumps(tools,indent=2))
  # Never edit the project's .Rprofile, renv file, or root .gitignore.
  if project is not None and not (state/".gitignore").exists():discover.atomic_text(state/".gitignore","*\n")
  meta={k:v for k,v in spec.items() if k not in {"requested_packages","skill_paths","state"}}
@@ -94,19 +121,6 @@ def main(argv=None):
  if a.agent!="none":print("Agent skill path(s):",register_skill(ROOT,a.agent,project,state))
  if a.skill_only:
   print("Skill and local CLI installed (R, packages and scheduling were not checked):",state);return 0
- info=None
- try:info=runtime.choose(state,a.rscript)
- except RuntimeError as err:
-  manager=a.install_r
-  if not manager and sys.stdin.isatty():
-   candidate=choose_manager()
-   if candidate:
-    response=input(f"R was not found. Install R using {candidate}? This may need administrator permissions [y/N]: ")
-    if response.lower() in {"y","yes"}:manager=candidate
-  if manager:
-   runtime.apply_runtime_change(manager,"install",True);info=runtime.choose(state,a.rscript)
-  else:
-   raise RuntimeError(str(err)+"\nDetection applies only to this execution host. If this is cloud/CI, no conclusion about the user computer is possible. Run the installer on the target computer. If R is actually missing there, install from https://cran.r-project.org/ and retry.")
  print("Detected R:",json.dumps(info,indent=2))
  manage.save_selected(state,info)
  if not a.skip_catalog:
@@ -116,10 +130,12 @@ def main(argv=None):
   args=["install","--profile",profile]
   for pkg in a.package:args+=["--package",pkg]
   rc=invoke(runner,state,info["rscript"],*args)
-  if rc:raise RuntimeError("Package setup did not complete successfully. Read the report and rerun after resolving dependency/network errors. Weekly updates not yet enabled.")
+  if rc:explain_failure(state)
+  if rc:raise RuntimeError("Package setup did not complete successfully. See "+str(state/"reports")+" for package status and missing dependencies. Check Java and Rtools for packages that need them. Weekly updates not yet enabled.")
  if not a.no_packages and project is None and a.state is None and not a.no_r_startup:
   try:
    registration=startup.register(state,info)
+   if registration["registered"]:registration["verified"]=startup.verify_startup(state,info)
   except (OSError,ValueError) as err:
    registration={"registered":False,"reason":str(err)}
   discover.atomic_text(state/"r-startup.json",json.dumps(registration,indent=2))

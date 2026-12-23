@@ -62,6 +62,7 @@ current <- readLines(file.path(state,"current-library.txt"),warn=FALSE)[1]
 stopifnot(dir.exists(current))
 rv <- paste(R.version$major,strsplit(R.version$minor,".",fixed=TRUE)[[1]][1],sep=".")
 if (basename(dirname(current))!=paste0("R-",rv)) stop("R minor version differs; run Omics Package Radar migrate.")
+{(HERE/'java.R').read_text(encoding='utf-8')}
 {library_line}
 message("Omics Package Radar library: ",current)
 '''
@@ -70,7 +71,7 @@ def backend(r,mode,lib,names,report):
  req=report.with_suffix(".requested.txt");discover.atomic_text(req,"\n".join(names)+"\n")
  env=dict(os.environ);env.update(R_LIBS_USER=str(lib),R_LIBS_SITE="")
  result=run([r,"--vanilla",HERE/"manage.R",mode,lib,req,report],env=env)
- if result.returncode or not report.exists():raise RuntimeError("R backend failed; see console and report; active library unchanged")
+ if result.returncode or not report.exists():raise RuntimeError(f"R {mode} exited with code {result.returncode}; see {report}.tests.tsv for progress. Active library unchanged.")
  return discover.csv_read(report)
 def history(state):return json.loads((state/"promoted.json").read_text(encoding="utf-8")) if (state/"promoted.json").exists() else []
 def promote(state,lib,info,report,previous):
@@ -107,6 +108,15 @@ def action(state,command,info,profile="none",packages=(),allow_partial=False):
  os.write(fd,str(os.getpid()).encode());os.close(fd)
  lib=state/"libraries"/("R-"+version)/stamp()
  try:
+  if command=="install" and cur and names and all((cur/n/"DESCRIPTION").is_file() for n in names):
+   report=state/"reports"/(stamp()+"-reuse-check.csv")
+   rows=backend(r,"check",cur,names,report)
+   if set(names)<={row["package"] for row in rows} and all(row["status"]=="healthy" for row in rows):
+    activate_file(state)
+    print("Reused existing verified library without copying:",cur,"Report:",report)
+    return 0
+   print("Current library failed validation; see",report)
+   raise RuntimeError("Repair the failed packages before retrying. Active library unchanged.")
   if cur and command!="migrate":shutil.copytree(cur,lib,symlinks=False)
   else:lib.mkdir(parents=True)
   report=state/"reports"/(stamp()+"-"+command+".csv")
@@ -116,6 +126,8 @@ def action(state,command,info,profile="none",packages=(),allow_partial=False):
   failures=[x["package"] for x in rows if x["status"] in BAD]
   skipped=[x["package"] for x in rows if x["status"]=="unavailable"]
   if skipped:print("Unavailable in this R/Bioconductor release (skipped):",", ".join(skipped))
+  for x in rows:
+   if x["status"] in BAD or x.get("detail"):print(x["package"],x["status"],x.get("detail",""),flush=True)
   health=report.with_name(report.stem+"-health.csv")
   allrows=backend(r,"check",lib,[],health)
   unhealthy=[x["package"] for x in allrows if x["status"] in BAD]
@@ -138,7 +150,8 @@ def rollback(state,info):
  raise RuntimeError("No earlier successful generation for the selected R minor version. Select the corresponding old R runtime before restoring it.")
 def doctor(state,explicit=None,require_schedule=False,require_library=False):
  state.mkdir(parents=True,exist_ok=True)
- result={"python":sys.version.split()[0],"python_path":sys.executable,"state":str(state),"free_GB":round(shutil.disk_usage(state).free/1e9,2),"catalog_count":len(discover.csv_read(state/"catalog.csv") or seed_rows()),"active_library":str(active(state) or ""),"scheduler":scheduler.status(state)}
+ import prerequisites
+ result={"rstudio":prerequisites.find_studio(),"python":sys.version.split()[0],"python_path":sys.executable,"state":str(state),"free_GB":round(shutil.disk_usage(state).free/1e9,2),"catalog_count":len(discover.csv_read(state/"catalog.csv") or seed_rows()),"active_library":str(active(state) or ""),"scheduler":scheduler.status(state)}
  errors=[]
  try:
   result["selected_R"]=runtime.choose(state,explicit)

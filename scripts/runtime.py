@@ -117,7 +117,7 @@ def manager_command(manager,operation):
  if manager=="winget" and os.name=="nt":
   return ["winget","install" if operation=="install" else "upgrade","--id","RProject.R","--exact","--source","winget"]
  if manager=="brew" and platform.system()=="Darwin":
-  return ["brew","install" if operation=="install" else "upgrade","r"]
+  return ["brew","install","--cask","r-app"] if operation=="install" else ["brew","upgrade","r"]
  if manager in {"apt","dnf"} and platform.system()=="Linux":
   prefix=[] if hasattr(os,"geteuid") and os.geteuid()==0 else ["sudo"]
   if manager=="apt":return prefix+["apt","install"]+(["--only-upgrade"] if operation=="update" else [])+["r-base","r-base-dev"]

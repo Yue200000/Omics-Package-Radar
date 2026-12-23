@@ -23,7 +23,9 @@ jobs:
           r-version: release
           use-public-rspm: true
       - name: Offline logic tests
-        run: python scripts/test_smoke.py
+        run: |
+          python scripts/test_smoke.py
+          python scripts/test_prerequisites.py
       - name: Verify category exports
         run: python scripts/export_categories.py --check
       - name: Real Linux graphical installer test

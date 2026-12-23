@@ -1,5 +1,7 @@
 # Omics Package Radar
 
+**RC17 · R / Python / RStudio prerequisite setup** · [安装与排错 / Setup and diagnostics](TROUBLESHOOTING.md) · [验证 R 启动 / Check R startup](Check-R.R)
+
 **An installable, agent-compatible R environment manager for omics and biomedical research.**
 
 Omics Package Radar locates R installations, builds isolated R package libraries, checks software updates, discovers new packages and papers, and schedules recurring maintenance on the user's own computer. It works as a standalone command-line utility and as an Agent Skill for compatible assistants.
